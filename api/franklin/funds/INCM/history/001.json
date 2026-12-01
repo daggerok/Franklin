@@ -2,7 +2,7 @@
  "ticker": "INCM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 873,
+ "totalRows": 874,
  "headers": [
   "Date",
   "Close",
@@ -6120,6 +6120,13 @@
    "Adj Close": "28.58",
    "Volume": "277700",
    "searchIndex": "2026-11-30 28.579999923706055"
+  },
+  {
+   "Date": "Dec 1 2026",
+   "Close": "28.63",
+   "Adj Close": "28.63",
+   "Volume": "186373",
+   "searchIndex": "2026-12-01 28.6299991607666"
   }
  ]
 }
