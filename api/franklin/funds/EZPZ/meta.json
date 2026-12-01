@@ -28,9 +28,9 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$14.70",
-  "value": 14.7,
-  "asOfDate": "2026-11-27"
+  "display": "$14.30",
+  "value": 14.3,
+  "asOfDate": "2026-11-30"
  },
  "marketPrice": {
   "display": "$14.81",
@@ -39,16 +39,16 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.07%",
-  "value": 0.07,
-  "asOfDate": "2026-11-27",
+  "display": "0.49%",
+  "value": 0.49,
+  "asOfDate": "2026-11-30",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$12.49 M",
-  "value": 12490000,
-  "asOfDate": "2026-11-29",
+  "display": "$12.15 M",
+  "value": 12150000,
+  "asOfDate": "2026-11-30",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-10-31",
   "monthEnd": {
    "asOfDate": "Oct 31 2026",
-   "ytd": -35.1,
-   "ytdText": "-35.10%",
+   "ytd": -36.87,
+   "ytdText": "-36.87%",
    "yr1": -34.58,
    "yr1Text": "-34.58%",
    "yr3": null,
@@ -118,13 +118,13 @@
   "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-11-25)"
  },
  "history": {
-  "totalRows": 444,
+  "totalRows": 445,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Nov 27 2026",
+  "asOf": "Nov 30 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

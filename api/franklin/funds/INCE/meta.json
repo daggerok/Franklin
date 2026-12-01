@@ -28,27 +28,27 @@
   "net": 0.29
  },
  "nav": {
-  "display": "$67.60",
-  "value": 67.6,
-  "asOfDate": "2026-11-27"
+  "display": "$67.37",
+  "value": 67.37,
+  "asOfDate": "2026-11-30"
  },
  "marketPrice": {
-  "display": "$67.50",
-  "value": 67.5,
-  "asOfDate": "2026-11-27",
+  "display": "$67.48",
+  "value": 67.48,
+  "asOfDate": "2026-11-30",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.15%",
-  "value": -0.15,
-  "asOfDate": "2026-11-27",
+  "display": "0.16%",
+  "value": 0.16,
+  "asOfDate": "2026-11-30",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$361.68 M",
-  "value": 361680000,
-  "asOfDate": "2026-11-29",
+  "display": "$360.41 M",
+  "value": 360410000,
+  "asOfDate": "2026-11-30",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -103,6 +103,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Nov 30 2026",
+    "Dividend": "0.2800",
+    "searchIndex": "nov 30 2026 0.28"
+   },
    {
     "Ex-Date": "Oct 30 2026",
     "Dividend": "0.3000",
@@ -394,8 +399,8 @@
     "searchIndex": "mar 20 2017 0.049"
    }
   ],
-  "latestDividend": "0.3",
-  "exDate": "Oct 30 2026"
+  "latestDividend": "0.28",
+  "exDate": "Nov 30 2026"
  },
  "holdings": {
   "totalRows": 115,
@@ -409,7 +414,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047379, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2560,
+  "totalRows": 2561,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -417,7 +422,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Nov 27 2026",
+  "asOf": "Nov 30 2026",
   "source": "Yahoo Finance public chart API"
  }
 }
