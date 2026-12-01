@@ -33,9 +33,9 @@
   "asOfDate": "2026-11-30"
  },
  "marketPrice": {
-  "display": "$31.29",
-  "value": 31.29,
-  "asOfDate": "2026-11-25",
+  "display": "$31.40",
+  "value": 31.4,
+  "asOfDate": "2026-11-30",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
@@ -43,7 +43,7 @@
   "value": 0.38,
   "asOfDate": "2026-11-30",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
   "display": "$35.97 M",
@@ -52,9 +52,9 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 6.39,
-  "dividendYieldText": "6.39%",
-  "dividendYieldKind": "indicated: latest distribution 0.9990 x 2/year / market price 31.29",
+  "dividendYield": 6.36,
+  "dividendYieldText": "6.36%",
+  "dividendYieldKind": "indicated: latest distribution 0.9990 x 2/year / market price 31.40",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
