@@ -2,7 +2,7 @@
  "ticker": "FLJH",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2278,
+ "totalRows": 2279,
  "headers": [
   "Date",
   "Close",
@@ -1955,6 +1955,13 @@
    "Adj Close": "43.80",
    "Volume": "20800",
    "searchIndex": "2026-11-30 43.797000885009766"
+  },
+  {
+   "Date": "Dec 1 2026",
+   "Close": "44.58",
+   "Adj Close": "44.58",
+   "Volume": "12300",
+   "searchIndex": "2026-12-01 44.58100128173828"
   }
  ]
 }

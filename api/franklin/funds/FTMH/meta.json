@@ -52,10 +52,10 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 4.61,
-  "dividendYieldText": "4.61%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Nov 30 2026",
-  "dividendYieldAsOfDate": "2026-11-30",
+  "dividendYield": 4.34,
+  "dividendYieldText": "4.34%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 1 2026",
+  "dividendYieldAsOfDate": "2026-12-01",
   "secYield": 4.98,
   "secYieldText": "4.98%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Oct 31 2026"
@@ -181,13 +181,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-038559, report period 2026-07-31)"
  },
  "history": {
-  "totalRows": 275,
+  "totalRows": 276,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Nov 30 2026",
+  "asOf": "Dec 1 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

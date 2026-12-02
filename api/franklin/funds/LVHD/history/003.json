@@ -2,7 +2,7 @@
  "ticker": "LVHD",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2746,
+ "totalRows": 2747,
  "headers": [
   "Date",
   "Close",
@@ -5231,6 +5231,13 @@
    "Adj Close": "45.33",
    "Volume": "68300",
    "searchIndex": "2026-11-30 45.33000183105469"
+  },
+  {
+   "Date": "Dec 1 2026",
+   "Close": "45.19",
+   "Adj Close": "45.19",
+   "Volume": "127300",
+   "searchIndex": "2026-12-01 45.189998626708984"
   }
  ]
 }
