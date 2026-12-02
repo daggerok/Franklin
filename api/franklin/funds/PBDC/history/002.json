@@ -2,7 +2,7 @@
  "ticker": "PBDC",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1046,
+ "totalRows": 1047,
  "headers": [
   "Date",
   "Close",
@@ -331,6 +331,13 @@
    "Adj Close": "25.87",
    "Volume": "77600",
    "searchIndex": "2026-12-01 25.8700008392334"
+  },
+  {
+   "Date": "Dec 2 2026",
+   "Close": "25.88",
+   "Adj Close": "25.88",
+   "Volume": "77532",
+   "searchIndex": "2026-12-02 25.8799991607666"
   }
  ]
 }

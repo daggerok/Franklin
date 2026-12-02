@@ -33,9 +33,9 @@
   "asOfDate": "2026-12-01"
  },
  "marketPrice": {
-  "display": "$7.05",
-  "value": 7.05,
-  "asOfDate": "2026-11-30",
+  "display": "$6.99",
+  "value": 6.99,
+  "asOfDate": "2026-12-01",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
@@ -43,7 +43,7 @@
   "value": 0,
   "asOfDate": "2026-12-01",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
   "display": "$808.53 M",
@@ -180,13 +180,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047374, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 276,
+  "totalRows": 277,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 1 2026",
+  "asOf": "Dec 2 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

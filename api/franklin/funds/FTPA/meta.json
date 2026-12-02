@@ -22,15 +22,15 @@
   "benchmark": "Bloomberg Municipal Bond Index"
  },
  "expenseRatio": {
-  "display": "0.35%",
-  "value": 0.35,
+  "display": "0.36%",
+  "value": 0.36,
   "gross": 0.36,
-  "net": 0.35
+  "net": 0.36
  },
  "nav": {
-  "display": "$8.36",
-  "value": 8.36,
-  "asOfDate": "2026-11-30"
+  "display": "$8.29",
+  "value": 8.29,
+  "asOfDate": "2026-12-01"
  },
  "marketPrice": {
   "display": "$8.35",
@@ -41,14 +41,14 @@
  "premiumDiscount": {
   "display": "-0.12%",
   "value": -0.12,
-  "asOfDate": "2026-11-30",
+  "asOfDate": "2026-12-01",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$128.26 M",
-  "value": 128259999.99999999,
-  "asOfDate": "2026-11-30",
+  "display": "$127.14 M",
+  "value": 127140000,
+  "asOfDate": "2026-12-01",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-10-31",
   "monthEnd": {
    "asOfDate": "Oct 31 2026",
-   "ytd": -0.04,
-   "ytdText": "-0.04%",
+   "ytd": -0.56,
+   "ytdText": "-0.56%",
    "yr1": -0.14,
    "yr1Text": "-0.14%",
    "yr3": 5.5,
@@ -179,13 +179,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-041674, report period 2026-08-31)"
  },
  "history": {
-  "totalRows": 266,
+  "totalRows": 267,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 1 2026",
+  "asOf": "Dec 2 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

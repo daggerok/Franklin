@@ -52,9 +52,9 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 0.11,
-  "dividendYieldText": "0.11%",
-  "dividendYieldKind": "indicated: latest distribution 0.0940 x 1/year / market price 85.69",
+  "dividendYield": 0.22,
+  "dividendYieldText": "0.22%",
+  "dividendYieldKind": "indicated: latest distribution 0.0940 x 2/year / market price 85.69",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-10-31",
   "monthEnd": {
    "asOfDate": "Oct 31 2026",
-   "ytd": -5.2,
-   "ytdText": "-5.20%",
+   "ytd": -1.84,
+   "ytdText": "-1.84%",
    "yr1": -2.12,
    "yr1Text": "-2.12%",
    "yr3": 30.51,
@@ -95,9 +95,9 @@
   }
  },
  "distributions": {
-  "frequency": "Annually",
-  "frequencyCode": "12 - Annually",
-  "paymentsPerYear": 1,
+  "frequency": "Semi-annually",
+  "frequencyCode": "06 - Semi-annually",
+  "paymentsPerYear": 2,
   "headers": [
    "Ex-Date",
    "Dividend"
@@ -129,14 +129,14 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047372, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 1700,
+  "totalRows": 1701,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [
    "./history/001.json",
    "./history/002.json"
   ],
-  "asOf": "Dec 1 2026",
+  "asOf": "Dec 2 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

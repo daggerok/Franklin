@@ -2,7 +2,7 @@
  "ticker": "INCE",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2562,
+ "totalRows": 2563,
  "headers": [
   "Date",
   "Close",
@@ -3943,6 +3943,13 @@
    "Adj Close": "67.37",
    "Volume": "9900",
    "searchIndex": "2026-12-01 67.3740005493164"
+  },
+  {
+   "Date": "Dec 2 2026",
+   "Close": "68.00",
+   "Adj Close": "68.00",
+   "Volume": "9704",
+   "searchIndex": "2026-12-02 68"
   }
  ]
 }

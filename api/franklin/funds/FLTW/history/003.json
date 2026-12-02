@@ -2,7 +2,7 @@
  "ticker": "FLTW",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2250,
+ "totalRows": 2251,
  "headers": [
   "Date",
   "Close",
@@ -1759,6 +1759,13 @@
    "Adj Close": "89.89",
    "Volume": "362400",
    "searchIndex": "2026-12-01 89.88999938964844"
+  },
+  {
+   "Date": "Dec 2 2026",
+   "Close": "87.25",
+   "Adj Close": "87.25",
+   "Volume": "554579",
+   "searchIndex": "2026-12-02 87.25"
   }
  ]
 }

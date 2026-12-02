@@ -2,7 +2,7 @@
  "ticker": "IQM",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1700,
+ "totalRows": 1701,
  "headers": [
   "Date",
   "Close",
@@ -4909,6 +4909,13 @@
    "Adj Close": "85.69",
    "Volume": "1200",
    "searchIndex": "2026-12-01 85.69000244140625"
+  },
+  {
+   "Date": "Dec 2 2026",
+   "Close": "85.43",
+   "Adj Close": "85.43",
+   "Volume": "1213",
+   "searchIndex": "2026-12-02 85.42579650878906"
   }
  ]
 }

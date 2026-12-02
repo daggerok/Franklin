@@ -2,7 +2,7 @@
  "ticker": "FFOG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 770,
+ "totalRows": 771,
  "headers": [
   "Date",
   "Close",
@@ -5399,6 +5399,13 @@
    "Adj Close": "45.17",
    "Volume": "25900",
    "searchIndex": "2026-12-01 45.16999816894531"
+  },
+  {
+   "Date": "Dec 2 2026",
+   "Close": "45.14",
+   "Adj Close": "45.14",
+   "Volume": "168133",
+   "searchIndex": "2026-12-02 45.13999938964844"
   }
  ]
 }
