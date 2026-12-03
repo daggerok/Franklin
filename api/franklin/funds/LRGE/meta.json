@@ -28,9 +28,9 @@
   "net": 0.48
  },
  "nav": {
-  "display": "$82.89",
-  "value": 82.89,
-  "asOfDate": "2026-12-01"
+  "display": "$82.68",
+  "value": 82.68,
+  "asOfDate": "2026-12-02"
  },
  "marketPrice": {
   "display": "$82.88",
@@ -39,23 +39,23 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.01%",
-  "value": -0.01,
-  "asOfDate": "2026-12-01",
+  "display": "0.06%",
+  "value": 0.06,
+  "asOfDate": "2026-12-02",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$353.44 M",
-  "value": 353440000,
-  "asOfDate": "2026-12-01",
+  "display": "$352.52 M",
+  "value": 352520000,
+  "asOfDate": "2026-12-02",
   "source": "official product page Total Net Assets"
  },
  "yields": {
   "dividendYield": 0.13,
   "dividendYieldText": "0.13%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 1 2026",
-  "dividendYieldAsOfDate": "2026-12-01",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 2 2026",
+  "dividendYieldAsOfDate": "2026-12-02",
   "secYield": null,
   "secYieldText": "—",
   "secYieldKind": "not published by franklintempleton.com for this fund"
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-10-31",
   "monthEnd": {
    "asOfDate": "Oct 31 2026",
-   "ytd": -1.03,
-   "ytdText": "-1.03%",
+   "ytd": 0.44,
+   "ytdText": "0.44%",
    "yr1": -0.66,
    "yr1Text": "-0.66%",
    "yr3": 18.42,
@@ -174,7 +174,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-046509, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2391,
+  "totalRows": 2392,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -182,7 +182,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 2 2026",
+  "asOf": "Dec 3 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

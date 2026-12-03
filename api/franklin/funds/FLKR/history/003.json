@@ -2,7 +2,7 @@
  "ticker": "FLKR",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2251,
+ "totalRows": 2252,
  "headers": [
   "Date",
   "Close",
@@ -1764,8 +1764,15 @@
    "Date": "Dec 2 2026",
    "Close": "49.19",
    "Adj Close": "49.19",
-   "Volume": "235933",
+   "Volume": "235900",
    "searchIndex": "2026-12-02 49.189998626708984"
+  },
+  {
+   "Date": "Dec 3 2026",
+   "Close": "51.48",
+   "Adj Close": "51.48",
+   "Volume": "269153",
+   "searchIndex": "2026-12-03 51.47999954223633"
   }
  ]
 }

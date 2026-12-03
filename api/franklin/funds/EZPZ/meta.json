@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/41786/SINGLCLASS/franklin-crypto-index-etf/EZPZ",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-11-30)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-02)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EZPZ?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -28,9 +28,9 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$14.89",
-  "value": 14.89,
-  "asOfDate": "2026-12-01"
+  "display": "$14.69",
+  "value": 14.69,
+  "asOfDate": "2026-12-02"
  },
  "marketPrice": {
   "display": "$14.81",
@@ -41,14 +41,14 @@
  "premiumDiscount": {
   "display": "0.07%",
   "value": 0.07,
-  "asOfDate": "2026-12-01",
+  "asOfDate": "2026-12-02",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$12.65 M",
-  "value": 12650000,
-  "asOfDate": "2026-12-01",
+  "display": "$12.48 M",
+  "value": 12480000,
+  "asOfDate": "2026-12-02",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-10-31",
   "monthEnd": {
    "asOfDate": "Oct 31 2026",
-   "ytd": -34.26,
-   "ytdText": "-34.26%",
+   "ytd": -35.14,
+   "ytdText": "-35.14%",
    "yr1": -34.58,
    "yr1Text": "-34.58%",
    "yr3": null,
@@ -107,24 +107,24 @@
   "exDate": "—"
  },
  "holdings": {
-  "totalRows": 8,
+  "totalRows": 9,
   "pageSize": 250,
   "pageCount": 1,
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-11-30",
-  "asOf": "Nov 30 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-11-30)"
+  "asOfDate": "2026-12-02",
+  "asOf": "Dec 2 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-02)"
  },
  "history": {
-  "totalRows": 447,
+  "totalRows": 448,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 2 2026",
+  "asOf": "Dec 3 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

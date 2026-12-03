@@ -28,9 +28,9 @@
   "net": 0.25
  },
  "nav": {
-  "display": "$88.88",
-  "value": 88.88,
-  "asOfDate": "2026-12-01"
+  "display": "$88.85",
+  "value": 88.85,
+  "asOfDate": "2026-12-02"
  },
  "marketPrice": {
   "display": "$88.89",
@@ -39,23 +39,23 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.01%",
-  "value": 0.01,
-  "asOfDate": "2026-12-01",
+  "display": "-0.11%",
+  "value": -0.11,
+  "asOfDate": "2026-12-02",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$393.38 M",
-  "value": 393380000,
-  "asOfDate": "2026-12-01",
+  "display": "$393.24 M",
+  "value": 393240000,
+  "asOfDate": "2026-12-02",
   "source": "official product page Total Net Assets"
  },
  "yields": {
   "dividendYield": 3.83,
   "dividendYieldText": "3.83%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 1 2026",
-  "dividendYieldAsOfDate": "2026-12-01",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 2 2026",
+  "dividendYieldAsOfDate": "2026-12-02",
   "secYield": 4.45,
   "secYieldText": "4.45%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Oct 31 2026"
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-10-31",
   "monthEnd": {
    "asOfDate": "Oct 31 2026",
-   "ytd": 1.84,
-   "ytdText": "1.84%",
+   "ytd": 1.61,
+   "ytdText": "1.61%",
    "yr1": 2.55,
    "yr1Text": "2.55%",
    "yr3": 4.8,
@@ -875,7 +875,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047346, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 3288,
+  "totalRows": 3289,
   "pageSize": 1000,
   "pageCount": 4,
   "pages": [
@@ -884,7 +884,7 @@
    "./history/003.json",
    "./history/004.json"
   ],
-  "asOf": "Dec 2 2026",
+  "asOf": "Dec 3 2026",
   "source": "Yahoo Finance public chart API"
  }
 }
