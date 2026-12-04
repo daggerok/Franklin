@@ -30,7 +30,7 @@
  "nav": {
   "display": "$8.44",
   "value": 8.44,
-  "asOfDate": "2026-12-02"
+  "asOfDate": "2026-12-03"
  },
  "marketPrice": {
   "display": "$8.42",
@@ -179,13 +179,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-041662, report period 2026-08-31)"
  },
  "history": {
-  "totalRows": 268,
+  "totalRows": 267,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 3 2026",
+  "asOf": "Dec 2 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

@@ -28,20 +28,20 @@
   "net": 0.4
  },
  "nav": {
-  "display": "$23.24",
-  "value": 23.24,
-  "asOfDate": "2026-12-02"
+  "display": "$23.22",
+  "value": 23.22,
+  "asOfDate": "2026-12-03"
  },
  "marketPrice": {
   "display": "$23.25",
   "value": 23.25,
-  "asOfDate": "2026-12-02",
+  "asOfDate": "2026-12-03",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.04,
-  "asOfDate": "2026-12-02",
+  "display": "0.13%",
+  "value": 0.13,
+  "asOfDate": "2026-12-03",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
@@ -615,7 +615,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047348, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2130,
+  "totalRows": 2129,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -623,7 +623,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 3 2026",
+  "asOf": "Dec 2 2026",
   "source": "Yahoo Finance public chart API"
  }
 }
