@@ -33,29 +33,29 @@
   "asOfDate": "2026-12-03"
  },
  "marketPrice": {
-  "display": "$28.91",
-  "value": 28.91,
-  "asOfDate": "2026-12-02",
+  "display": "$28.82",
+  "value": 28.82,
+  "asOfDate": "2026-12-03",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.07%",
-  "value": 0.07,
-  "asOfDate": "2026-12-02",
+  "display": "-0.03%",
+  "value": -0.03,
+  "asOfDate": "2026-12-03",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$143.02 M",
-  "value": 143020000,
-  "asOfDate": "2026-12-02",
+  "display": "$142.71 M",
+  "value": 142710000,
+  "asOfDate": "2026-12-03",
   "source": "official product page Total Net Assets"
  },
  "yields": {
   "dividendYield": 0.4,
   "dividendYieldText": "0.40%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 2 2026",
-  "dividendYieldAsOfDate": "2026-12-02",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 3 2026",
+  "dividendYieldAsOfDate": "2026-12-03",
   "secYield": null,
   "secYieldText": "—",
   "secYieldKind": "not published by franklintempleton.com for this fund"
@@ -140,13 +140,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047364, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 244,
+  "totalRows": 246,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 2 2026",
+  "asOf": "Dec 4 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

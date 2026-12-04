@@ -2,7 +2,7 @@
  "ticker": "WABF",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 803,
+ "totalRows": 805,
  "headers": [
   "Date",
   "Close",
@@ -5630,6 +5630,20 @@
    "Adj Close": "23.75",
    "Volume": "100",
    "searchIndex": "2026-12-02 23.7450008392334"
+  },
+  {
+   "Date": "Dec 3 2026",
+   "Close": "23.75",
+   "Adj Close": "23.75",
+   "Volume": "100",
+   "searchIndex": "2026-12-03 23.753000259399414"
+  },
+  {
+   "Date": "Dec 4 2026",
+   "Close": "23.80",
+   "Adj Close": "23.80",
+   "Volume": "2478",
+   "searchIndex": "2026-12-04 23.795000076293945"
   }
  ]
 }

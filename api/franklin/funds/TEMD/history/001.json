@@ -2,7 +2,7 @@
  "ticker": "TEMD",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 218,
+ "totalRows": 220,
  "headers": [
   "Date",
   "Close",
@@ -1535,6 +1535,20 @@
    "Adj Close": "23.76",
    "Volume": "100",
    "searchIndex": "2026-12-02 23.764999389648438"
+  },
+  {
+   "Date": "Dec 3 2026",
+   "Close": "23.68",
+   "Adj Close": "23.68",
+   "Volume": "100",
+   "searchIndex": "2026-12-03 23.68000030517578"
+  },
+  {
+   "Date": "Dec 4 2026",
+   "Close": "23.70",
+   "Adj Close": "23.70",
+   "Volume": "134",
+   "searchIndex": "2026-12-04 23.704999923706055"
   }
  ]
 }

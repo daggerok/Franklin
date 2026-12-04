@@ -2,7 +2,7 @@
  "ticker": "FTMH",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 277,
+ "totalRows": 279,
  "headers": [
   "Date",
   "Close",
@@ -1948,6 +1948,20 @@
    "Adj Close": "11.05",
    "Volume": "845300",
    "searchIndex": "2026-12-02 11.050000190734863"
+  },
+  {
+   "Date": "Dec 3 2026",
+   "Close": "11.07",
+   "Adj Close": "11.07",
+   "Volume": "483700",
+   "searchIndex": "2026-12-03 11.069999694824219"
+  },
+  {
+   "Date": "Dec 4 2026",
+   "Close": "11.08",
+   "Adj Close": "11.08",
+   "Volume": "517839",
+   "searchIndex": "2026-12-04 11.079999923706055"
   }
  ]
 }

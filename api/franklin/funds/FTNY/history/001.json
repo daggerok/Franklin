@@ -2,7 +2,7 @@
  "ticker": "FTNY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 277,
+ "totalRows": 279,
  "headers": [
   "Date",
   "Close",
@@ -1948,6 +1948,20 @@
    "Adj Close": "7.50",
    "Volume": "532900",
    "searchIndex": "2026-12-02 7.5"
+  },
+  {
+   "Date": "Dec 3 2026",
+   "Close": "7.50",
+   "Adj Close": "7.50",
+   "Volume": "447800",
+   "searchIndex": "2026-12-03 7.5"
+  },
+  {
+   "Date": "Dec 4 2026",
+   "Close": "7.52",
+   "Adj Close": "7.52",
+   "Volume": "441765",
+   "searchIndex": "2026-12-04 7.519999980926514"
   }
  ]
 }

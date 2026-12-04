@@ -2,7 +2,7 @@
  "ticker": "EZET",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 594,
+ "totalRows": 596,
  "headers": [
   "Date",
   "Close",
@@ -4167,6 +4167,20 @@
    "Adj Close": "12.66",
    "Volume": "55300",
    "searchIndex": "2026-12-02 12.65999984741211"
+  },
+  {
+   "Date": "Dec 3 2026",
+   "Close": "12.22",
+   "Adj Close": "12.22",
+   "Volume": "98700",
+   "searchIndex": "2026-12-03 12.220000267028809"
+  },
+  {
+   "Date": "Dec 4 2026",
+   "Close": "11.62",
+   "Adj Close": "11.62",
+   "Volume": "74972",
+   "searchIndex": "2026-12-04 11.619999885559082"
   }
  ]
 }

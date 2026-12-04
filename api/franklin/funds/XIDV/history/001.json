@@ -2,7 +2,7 @@
  "ticker": "XIDV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 468,
+ "totalRows": 470,
  "headers": [
   "Date",
   "Close",
@@ -3285,6 +3285,20 @@
    "Adj Close": "38.12",
    "Volume": "1400",
    "searchIndex": "2026-12-02 38.11899948120117"
+  },
+  {
+   "Date": "Dec 3 2026",
+   "Close": "37.71",
+   "Adj Close": "37.71",
+   "Volume": "1700",
+   "searchIndex": "2026-12-03 37.70500183105469"
+  },
+  {
+   "Date": "Dec 4 2026",
+   "Close": "37.76",
+   "Adj Close": "37.76",
+   "Volume": "1638",
+   "searchIndex": "2026-12-04 37.75809860229492"
   }
  ]
 }

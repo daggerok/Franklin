@@ -2,7 +2,7 @@
  "ticker": "SOEZ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 251,
+ "totalRows": 253,
  "headers": [
   "Date",
   "Close",
@@ -1766,6 +1766,20 @@
    "Adj Close": "12.53",
    "Volume": "17600",
    "searchIndex": "2026-12-02 12.534000396728516"
+  },
+  {
+   "Date": "Dec 3 2026",
+   "Close": "11.78",
+   "Adj Close": "11.78",
+   "Volume": "20200",
+   "searchIndex": "2026-12-03 11.78499984741211"
+  },
+  {
+   "Date": "Dec 4 2026",
+   "Close": "10.73",
+   "Adj Close": "10.73",
+   "Volume": "5560",
+   "searchIndex": "2026-12-04 10.725899696350098"
   }
  ]
 }
