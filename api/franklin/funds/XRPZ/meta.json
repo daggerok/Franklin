@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/47318/SINGLCLASS/franklin-xrp-etf/XRPZ",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-03)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-04)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/XRPZ?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -28,27 +28,27 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$9.25",
-  "value": 9.25,
-  "asOfDate": "2026-12-03"
+  "display": "$8.34",
+  "value": 8.34,
+  "asOfDate": "2026-12-04"
  },
  "marketPrice": {
-  "display": "$9.28",
-  "value": 9.28,
-  "asOfDate": "2026-12-03",
+  "display": "$8.39",
+  "value": 8.39,
+  "asOfDate": "2026-12-04",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.32%",
-  "value": 0.32,
-  "asOfDate": "2026-12-03",
+  "display": "0.60%",
+  "value": 0.6,
+  "asOfDate": "2026-12-04",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$271.95 M",
-  "value": 271950000,
-  "asOfDate": "2026-12-03",
+  "display": "$248.08 M",
+  "value": 248080000,
+  "asOfDate": "2026-12-06",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -113,9 +113,9 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-03",
-  "asOf": "Dec 3 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-03)"
+  "asOfDate": "2026-12-04",
+  "asOf": "Dec 4 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-04)"
  },
  "history": {
   "totalRows": 259,

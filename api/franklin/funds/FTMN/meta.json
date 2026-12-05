@@ -22,40 +22,40 @@
   "benchmark": "Bloomberg Municipal Bond Index"
  },
  "expenseRatio": {
-  "display": "0.35%",
-  "value": 0.35,
+  "display": "0.36%",
+  "value": 0.36,
   "gross": 0.36,
-  "net": 0.35
+  "net": 0.36
  },
  "nav": {
-  "display": "$8.41",
-  "value": 8.41,
-  "asOfDate": "2026-12-03"
+  "display": "$8.42",
+  "value": 8.42,
+  "asOfDate": "2026-12-04"
  },
  "marketPrice": {
-  "display": "$8.40",
-  "value": 8.4,
-  "asOfDate": "2026-12-03",
+  "display": "$8.43",
+  "value": 8.43,
+  "asOfDate": "2026-12-04",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.12%",
-  "value": -0.12,
-  "asOfDate": "2026-12-03",
+  "display": "0.12%",
+  "value": 0.12,
+  "asOfDate": "2026-12-04",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$299.51 M",
-  "value": 299510000,
-  "asOfDate": "2026-12-02",
+  "display": "$298.68 M",
+  "value": 298680000,
+  "asOfDate": "2026-12-06",
   "source": "official product page Total Net Assets"
  },
  "yields": {
   "dividendYield": 3.24,
   "dividendYieldText": "3.24%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 3 2026",
-  "dividendYieldAsOfDate": "2026-12-03",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 4 2026",
+  "dividendYieldAsOfDate": "2026-12-04",
   "secYield": 3.9,
   "secYieldText": "3.90%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Oct 31 2026"

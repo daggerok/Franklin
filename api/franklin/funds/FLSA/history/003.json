@@ -2,7 +2,7 @@
  "ticker": "FLSA",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2047,
+ "totalRows": 2048,
  "headers": [
   "Date",
   "Close",
@@ -338,6 +338,13 @@
    "Adj Close": "31.03",
    "Volume": "200",
    "searchIndex": "2026-12-03 31.030000686645508"
+  },
+  {
+   "Date": "Dec 4 2026",
+   "Close": "30.96",
+   "Adj Close": "30.96",
+   "Volume": "200",
+   "searchIndex": "2026-12-04 30.959999084472656"
   }
  ]
 }
