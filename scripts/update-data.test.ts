@@ -811,7 +811,13 @@ describe('pipeline', () => {
     expect(BENCHMARK_KEYS.filter((key) => swingRow[key] !== null)).toEqual(['benchmarkAsOf']);
     expect(swingRow.benchmarkAsOf).toBe('2026-10-01');
     expect(chartRequests.some((url) => /chart\/(LVHD|DIVI)\?period1=0&.*includePrePost=false/.test(url))).toBe(false);
+    // ranges.json (shared price-ranges block) from the same chart request (the count above): the mock's 3 closes from
+    // 2026-09-29 to 2026-10-01 are shorter than every window (1W starts 2026-09-24), so low and high are null in all nine
+    const ranges = JSON.parse(readFileSync(join(feed(), 'ranges.json'), 'utf8'));
+    expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 1 }, ['FLCH']]);
+    expect(ranges.ranges.FLCH).toEqual({ asOf: '2026-10-01', close: 26.5, since: '2026-09-29', low: [null, null, null, null, null, null, null, null, null], high: [null, null, null, null, null, null, null, null, null] });
     const first = snapshot(feed());
+    expect(Object.keys(first).some((name) => name.endsWith('ranges.json'))).toBe(true); // the zero-diff check below covers its bytes
     await new Promise((resolve) => setTimeout(resolve, 1100)); // generatedAt has second resolution
     adjclose = [23.914998, 24.985002, 25.994999];
     await run(live);
@@ -1064,9 +1070,12 @@ describe('pipeline 3', () => {
     meta.history = { ...meta.history, totalRows: 5 };
     writeFileSync(metaPath, JSON.stringify(meta, null, 1) + '\n');
     const before = snapshot(join(feed(), 'funds'));
+    const rangesText = () => (existsSync(join(feed(), 'ranges.json')) ? readFileSync(join(feed(), 'ranges.json'), 'utf8') : null);
+    const ranges = rangesText();
     offlineFetch();
     await run({ SKIP_FRANKLIN: 'false', TICKERS: 'FLCH' });
     expect(snapshot(join(feed(), 'funds'))).toEqual(before);
+    expect(rangesText()).toBe(ranges);
     expect(process.exitCode).toBe(1);
   }), 120000);
 
@@ -1361,19 +1370,25 @@ describe('pipeline 6', () => {
     const day = (i: number) => Date.UTC(2026, 8, 21 + i, 20) / 1000;
     const all = [0, 1, 2, 3, 4, 5].map(day);
     let days = all;
+    // the blocks' own chart request (period1=0, includePrePost=false) is never windowed by HISTORY_RANGE, only the history
+    // request is: blockDays answers it while set; a truncated `max` answer (blockDays null) reaches both
+    let blockDays: number[] | null = null;
     (globalThis as any).fetch = async (input: unknown) => {
       if (!String(input).includes('finance/chart')) throw new Error('offline');
-      const at = all.length - days.length;
+      const served = blockDays && String(input).includes('includePrePost=false') ? blockDays : days;
+      const at = all.length - served.length;
       const close = [20, 20.5, 21.299999237060547, 21.5, 22, 22.5].slice(at); // Yahoo float32 closes as served
-      const dividends = days.indexOf(day(1)) >= 0 ? { [String(day(1))]: { amount: 0.25, date: day(1) } } : {};
-      return new Response(JSON.stringify({ chart: { result: [{ meta: { regularMarketPrice: 22.5, regularMarketTime: day(5) }, timestamp: days, indicators: { quote: [{ close, volume: close.map(() => 1) }], adjclose: [{ adjclose: close }] }, events: { dividends } }] } }));
+      const dividends = served.indexOf(day(1)) >= 0 ? { [String(day(1))]: { amount: 0.25, date: day(1) } } : {};
+      return new Response(JSON.stringify({ chart: { result: [{ meta: { regularMarketPrice: 22.5, regularMarketTime: day(5) }, timestamp: served, indicators: { quote: [{ close, volume: close.map(() => 1) }], adjclose: [{ adjclose: close }] }, events: { dividends } }] } }));
     };
     const live = { SKIP_YAHOO: 'false', TICKERS: 'FLCH', CONCURRENCY: '1' };
     await run(live);
     const first = snapshot(feed());
     days = all.slice(3); // a 1y window that starts after the dividend
+    blockDays = all;
     await run({ ...live, HISTORY_RANGE: '1y' });
     expect(snapshot(feed())).toEqual(first);
+    blockDays = null;
     const meta = JSON.parse(readFileSync(join(feed(), 'funds', 'FLCH', 'meta.json'), 'utf8'));
     expect([meta.history.totalRows, meta.distributions.rows.length]).toEqual([6, 1]);
     // a truncated `max` answer (Yahoo served 2 bars for DVAL and USFI on 2026-10-29) never shrinks the history either:
