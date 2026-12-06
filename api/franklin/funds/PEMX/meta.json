@@ -28,9 +28,9 @@
   "net": 0.7
  },
  "nav": {
-  "display": "$76.72",
-  "value": 76.72,
-  "asOfDate": "2026-12-03"
+  "display": "$74.85",
+  "value": 74.85,
+  "asOfDate": "2026-12-04"
  },
  "marketPrice": {
   "display": "$75.79",
@@ -39,9 +39,9 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.64%",
-  "value": 0.64,
-  "asOfDate": "2026-12-03",
+  "display": "0.32%",
+  "value": 0.32,
+  "asOfDate": "2026-12-04",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-10-31",
   "monthEnd": {
    "asOfDate": "Oct 31 2026",
-   "ytd": 19.56,
-   "ytdText": "19.56%",
+   "ytd": 16.64,
+   "ytdText": "16.64%",
    "yr1": 23.21,
    "yr1Text": "23.21%",
    "yr3": 30.08,
