@@ -2,7 +2,7 @@
  "ticker": "FGDL",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1113,
+ "totalRows": 1114,
  "headers": [
   "Date",
   "Close",
@@ -800,6 +800,13 @@
    "Adj Close": "50.32",
    "Volume": "12300",
    "searchIndex": "2026-12-04 50.31999969482422"
+  },
+  {
+   "Date": "Dec 7 2026",
+   "Close": "50.23",
+   "Adj Close": "50.23",
+   "Volume": "15001",
+   "searchIndex": "2026-12-07 50.22999954223633"
   }
  ]
 }

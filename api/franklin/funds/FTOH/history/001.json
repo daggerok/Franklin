@@ -2,7 +2,7 @@
  "ticker": "FTOH",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 269,
+ "totalRows": 270,
  "headers": [
   "Date",
   "Close",
@@ -1892,6 +1892,13 @@
    "Adj Close": "8.13",
    "Volume": "108700",
    "searchIndex": "2026-12-04 8.130000114440918"
+  },
+  {
+   "Date": "Dec 7 2026",
+   "Close": "8.10",
+   "Adj Close": "8.10",
+   "Volume": "110715",
+   "searchIndex": "2026-12-07 8.100000381469727"
   }
  ]
 }

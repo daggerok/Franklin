@@ -2,7 +2,7 @@
  "ticker": "FLHY",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2131,
+ "totalRows": 2132,
  "headers": [
   "Date",
   "Close",
@@ -926,6 +926,13 @@
    "Adj Close": "23.25",
    "Volume": "231300",
    "searchIndex": "2026-12-04 23.25"
+  },
+  {
+   "Date": "Dec 7 2026",
+   "Close": "23.19",
+   "Adj Close": "23.19",
+   "Volume": "145042",
+   "searchIndex": "2026-12-07 23.19499969482422"
   }
  ]
 }

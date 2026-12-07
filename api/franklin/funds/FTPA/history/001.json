@@ -2,7 +2,7 @@
  "ticker": "FTPA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 269,
+ "totalRows": 270,
  "headers": [
   "Date",
   "Close",
@@ -1892,6 +1892,13 @@
    "Adj Close": "8.31",
    "Volume": "100200",
    "searchIndex": "2026-12-04 8.3100004196167"
+  },
+  {
+   "Date": "Dec 7 2026",
+   "Close": "8.31",
+   "Adj Close": "8.31",
+   "Volume": "291648",
+   "searchIndex": "2026-12-07 8.3100004196167"
   }
  ]
 }

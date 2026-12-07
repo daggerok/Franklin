@@ -2,7 +2,7 @@
  "ticker": "SQLV",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2363,
+ "totalRows": 2364,
  "headers": [
   "Date",
   "Close",
@@ -2550,6 +2550,13 @@
    "Adj Close": "52.11",
    "Volume": "5800",
    "searchIndex": "2026-12-04 52.10499954223633"
+  },
+  {
+   "Date": "Dec 7 2026",
+   "Close": "51.43",
+   "Adj Close": "51.43",
+   "Volume": "4011",
+   "searchIndex": "2026-12-07 51.429901123046875"
   }
  ]
 }
