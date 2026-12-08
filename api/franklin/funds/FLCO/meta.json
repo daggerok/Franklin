@@ -19,7 +19,7 @@
  "identifiers": {
   "cusip": "35473P603",
   "isin": "US35473P6034",
-  "benchmark": "."
+  "benchmark": "Bloomberg US Corporate - Investment Grade Index"
  },
  "expenseRatio": {
   "display": "0.35%",
@@ -30,25 +30,25 @@
  "nav": {
   "display": "$20.49",
   "value": 20.49,
-  "asOfDate": "2026-12-04"
+  "asOfDate": "2026-12-07"
  },
  "marketPrice": {
-  "display": "$20.48",
-  "value": 20.48,
-  "asOfDate": "2026-12-04",
+  "display": "$20.46",
+  "value": 20.46,
+  "asOfDate": "2026-12-07",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.05%",
-  "value": -0.05,
-  "asOfDate": "2026-12-04",
+  "display": "-0.15%",
+  "value": -0.15,
+  "asOfDate": "2026-12-07",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$563.49 M",
-  "value": 563490000,
-  "asOfDate": "2026-12-06",
+  "display": "$565.41 M",
+  "value": 565410000,
+  "asOfDate": "2026-12-07",
   "source": "official product page Total Net Assets"
  },
  "yields": {

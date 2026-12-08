@@ -28,27 +28,27 @@
   "net": 0.35
  },
  "nav": {
-  "display": "$7.01",
-  "value": 7.01,
-  "asOfDate": "2026-12-04"
- },
- "marketPrice": {
   "display": "$7.02",
   "value": 7.02,
-  "asOfDate": "2026-12-04",
+  "asOfDate": "2026-12-07"
+ },
+ "marketPrice": {
+  "display": "$6.99",
+  "value": 6.99,
+  "asOfDate": "2026-12-07",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.14%",
-  "value": 0.14,
-  "asOfDate": "2026-12-04",
+  "display": "-0.43%",
+  "value": -0.43,
+  "asOfDate": "2026-12-07",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$843.84 M",
-  "value": 843840000,
-  "asOfDate": "2026-12-06",
+  "display": "$849.66 M",
+  "value": 849660000,
+  "asOfDate": "2026-12-07",
   "source": "official product page Total Net Assets"
  },
  "yields": {

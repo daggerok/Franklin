@@ -19,7 +19,7 @@
  "identifiers": {
   "cusip": "35473P553",
   "isin": "US35473P5531",
-  "benchmark": "Bloomberg U.S. Aggregate Index"
+  "benchmark": "outperformance mainly through security selection and sector rotation."
  },
  "expenseRatio": {
   "display": "0.15%",
@@ -28,9 +28,9 @@
   "net": 0.15
  },
  "nav": {
-  "display": "$20.63",
-  "value": 20.63,
-  "asOfDate": "2026-12-04"
+  "display": "$20.64",
+  "value": 20.64,
+  "asOfDate": "2026-12-07"
  },
  "marketPrice": {
   "display": "$20.63",
@@ -39,16 +39,16 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
-  "asOfDate": "2026-12-04",
+  "display": "0.05%",
+  "value": 0.05,
+  "asOfDate": "2026-12-07",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$3.24 B",
-  "value": 3240000000,
-  "asOfDate": "2026-12-06",
+  "display": "$3.25 B",
+  "value": 3250000000,
+  "asOfDate": "2026-12-07",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-10-31",
   "monthEnd": {
    "asOfDate": "Oct 31 2026",
-   "ytd": -0.69,
-   "ytdText": "-0.69%",
+   "ytd": -0.64,
+   "ytdText": "-0.64%",
    "yr1": -0.25,
    "yr1Text": "-0.25%",
    "yr3": 5.46,

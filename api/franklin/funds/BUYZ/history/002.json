@@ -2,7 +2,7 @@
  "ticker": "BUYZ",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1703,
+ "totalRows": 1704,
  "headers": [
   "Date",
   "Close",
@@ -4930,6 +4930,13 @@
    "Adj Close": "35.14",
    "Volume": "200",
    "searchIndex": "2026-12-04 35.143001556396484"
+  },
+  {
+   "Date": "Dec 7 2026",
+   "Close": "35.44",
+   "Adj Close": "35.44",
+   "Volume": "100",
+   "searchIndex": "2026-12-07 35.4379997253418"
   }
  ]
 }

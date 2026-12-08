@@ -28,9 +28,9 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$86.98",
-  "value": 86.98,
-  "asOfDate": "2026-12-04"
+  "display": "$82.66",
+  "value": 82.66,
+  "asOfDate": "2026-12-07"
  },
  "marketPrice": {
   "display": "$85.94",
@@ -39,16 +39,16 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-1.20%",
-  "value": -1.2,
-  "asOfDate": "2026-12-04",
+  "display": "-1.56%",
+  "value": -1.56,
+  "asOfDate": "2026-12-07",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$3.97 B",
-  "value": 3970000000,
-  "asOfDate": "2026-12-06",
+  "display": "$3.77 B",
+  "value": 3770000000,
+  "asOfDate": "2026-12-07",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-10-31",
   "monthEnd": {
    "asOfDate": "Oct 31 2026",
-   "ytd": 42.62,
-   "ytdText": "42.62%",
+   "ytd": 35.54,
+   "ytdText": "35.54%",
    "yr1": 60.01,
    "yr1Text": "60.01%",
    "yr3": 43.31,
