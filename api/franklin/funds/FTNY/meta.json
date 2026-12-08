@@ -22,10 +22,10 @@
   "benchmark": "Bloomberg Municipal Bond Index"
  },
  "expenseRatio": {
-  "display": "0.37%",
-  "value": 0.37,
+  "display": "0.36%",
+  "value": 0.36,
   "gross": 0.37,
-  "net": 0.37
+  "net": 0.36
  },
  "nav": {
   "display": "$7.52",
@@ -180,13 +180,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-041665, report period 2026-08-31)"
  },
  "history": {
-  "totalRows": 280,
+  "totalRows": 281,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 7 2026",
+  "asOf": "Dec 8 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

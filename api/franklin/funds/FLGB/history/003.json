@@ -2,7 +2,7 @@
  "ticker": "FLGB",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2283,
+ "totalRows": 2284,
  "headers": [
   "Date",
   "Close",
@@ -1990,6 +1990,13 @@
    "Adj Close": "36.73",
    "Volume": "179200",
    "searchIndex": "2026-12-07 36.72999954223633"
+  },
+  {
+   "Date": "Dec 8 2026",
+   "Close": "36.70",
+   "Adj Close": "36.70",
+   "Volume": "5192",
+   "searchIndex": "2026-12-08 36.70000076293945"
   }
  ]
 }

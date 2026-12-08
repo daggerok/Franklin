@@ -2,7 +2,7 @@
  "ticker": "FTCA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 280,
+ "totalRows": 281,
  "headers": [
   "Date",
   "Close",
@@ -1969,6 +1969,13 @@
    "Adj Close": "6.99",
    "Volume": "1788600",
    "searchIndex": "2026-12-07 6.989999771118164"
+  },
+  {
+   "Date": "Dec 8 2026",
+   "Close": "7.01",
+   "Adj Close": "7.01",
+   "Volume": "139149",
+   "searchIndex": "2026-12-08 7.005000114440918"
   }
  ]
 }

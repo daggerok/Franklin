@@ -2,7 +2,7 @@
  "ticker": "FLMB",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2327,
+ "totalRows": 2328,
  "headers": [
   "Date",
   "Close",
@@ -2298,6 +2298,13 @@
    "Adj Close": "22.60",
    "Volume": "190200",
    "searchIndex": "2026-12-07 22.600000381469727"
+  },
+  {
+   "Date": "Dec 8 2026",
+   "Close": "22.60",
+   "Adj Close": "22.60",
+   "Volume": "283",
+   "searchIndex": "2026-12-08 22.600000381469727"
   }
  ]
 }

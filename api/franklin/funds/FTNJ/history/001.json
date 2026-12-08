@@ -2,7 +2,7 @@
  "ticker": "FTNJ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 270,
+ "totalRows": 271,
  "headers": [
   "Date",
   "Close",
@@ -1899,6 +1899,13 @@
    "Adj Close": "8.45",
    "Volume": "251400",
    "searchIndex": "2026-12-07 8.449999809265137"
+  },
+  {
+   "Date": "Dec 8 2026",
+   "Close": "8.45",
+   "Adj Close": "8.45",
+   "Volume": "19898",
+   "searchIndex": "2026-12-08 8.45009994506836"
   }
  ]
 }

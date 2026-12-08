@@ -2,7 +2,7 @@
  "ticker": "FLIA",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2141,
+ "totalRows": 2142,
  "headers": [
   "Date",
   "Close",
@@ -996,6 +996,13 @@
    "Adj Close": "20.21",
    "Volume": "75200",
    "searchIndex": "2026-12-07 20.21500015258789"
+  },
+  {
+   "Date": "Dec 8 2026",
+   "Close": "20.24",
+   "Adj Close": "20.24",
+   "Volume": "916",
+   "searchIndex": "2026-12-08 20.239999771118164"
   }
  ]
 }

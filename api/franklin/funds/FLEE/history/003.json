@@ -2,7 +2,7 @@
  "ticker": "FLEE",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2254,
+ "totalRows": 2255,
  "headers": [
   "Date",
   "Close",
@@ -1787,6 +1787,13 @@
    "Adj Close": "37.80",
    "Volume": "2900",
    "searchIndex": "2026-12-07 37.79999923706055"
+  },
+  {
+   "Date": "Dec 8 2026",
+   "Close": "37.80",
+   "Adj Close": "37.80",
+   "Volume": "28",
+   "searchIndex": "2026-12-08 37.800201416015625"
   }
  ]
 }
