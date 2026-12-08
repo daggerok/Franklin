@@ -816,8 +816,12 @@ describe('pipeline', () => {
     const ranges = JSON.parse(readFileSync(join(feed(), 'ranges.json'), 'utf8'));
     expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 1 }, ['FLCH']]);
     expect(ranges.ranges.FLCH).toEqual({ asOf: '2026-10-01', close: 26.5, since: '2026-09-29', low: [null, null, null, null, null, null, null, null, null], high: [null, null, null, null, null, null, null, null, null] });
+    const candles = JSON.parse(readFileSync(join(feed(), 'candles.json'), 'utf8'));
+    expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 1 }, ['FLCH']]);
+    // the three closes 24.5, 25.5, 26.5 on Tue 2026-09-29, Wed 09-30, Thu 10-01: the week of Monday 09-28 holds all three, September holds two and October one, nothing earlier exists, ath before September is null and before October the 25.5 of 09-30
+    expect(candles.candles.FLCH).toEqual({ asOf: '2026-10-01', close: 26.5, since: '2026-09-29', D: [['2026-09-29', 24.5, 24.5, 24.5], ['2026-09-30', 25.5, 25.5, 25.5], ['2026-10-01', 26.5, 26.5, 26.5]], W: [null, null, ['2026-09-28', 24.5, 26.5, 26.5]], M: [null, ['2026-09-01', 24.5, 25.5, 25.5], ['2026-10-01', 26.5, 26.5, 26.5]], Q: [null, ['2026-07-01', 24.5, 25.5, 25.5], ['2026-10-01', 26.5, 26.5, 26.5]], Y: [null, null, ['2026-01-01', 24.5, 26.5, 26.5]], ath: [null, [25.5, '2026-09-30']] });
     const first = snapshot(feed());
-    expect(Object.keys(first).some((name) => name.endsWith('ranges.json'))).toBe(true); // the zero-diff check below covers its bytes
+    expect(Object.keys(first).some((name) => name.endsWith('ranges.json'))).toBe(true); // the zero-diff check below covers its bytes, and those of candles.json
     await new Promise((resolve) => setTimeout(resolve, 1100)); // generatedAt has second resolution
     adjclose = [23.914998, 24.985002, 25.994999];
     await run(live);
@@ -1072,10 +1076,13 @@ describe('pipeline 3', () => {
     const before = snapshot(join(feed(), 'funds'));
     const rangesText = () => (existsSync(join(feed(), 'ranges.json')) ? readFileSync(join(feed(), 'ranges.json'), 'utf8') : null);
     const ranges = rangesText();
+    const candlesText = () => (existsSync(join(feed(), 'candles.json')) ? readFileSync(join(feed(), 'candles.json'), 'utf8') : null);
+    const candlesBefore = candlesText();
     offlineFetch();
     await run({ SKIP_FRANKLIN: 'false', TICKERS: 'FLCH' });
     expect(snapshot(join(feed(), 'funds'))).toEqual(before);
     expect(rangesText()).toBe(ranges);
+    expect(candlesText()).toBe(candlesBefore);
     expect(process.exitCode).toBe(1);
   }), 120000);
 
