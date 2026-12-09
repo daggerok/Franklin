@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/40521/SINGLCLASS/franklin-ethereum-etf/EZET",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-07)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-08)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EZET?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -28,27 +28,27 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$11.02",
-  "value": 11.02,
-  "asOfDate": "2026-12-07"
+  "display": "$10.87",
+  "value": 10.87,
+  "asOfDate": "2026-12-08"
  },
  "marketPrice": {
-  "display": "$11.04",
-  "value": 11.04,
-  "asOfDate": "2026-12-07",
+  "display": "$10.86",
+  "value": 10.86,
+  "asOfDate": "2026-12-08",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.18%",
-  "value": 0.18,
-  "asOfDate": "2026-12-07",
+  "display": "-0.09%",
+  "value": -0.09,
+  "asOfDate": "2026-12-08",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$28.66 M",
-  "value": 28660000,
-  "asOfDate": "2026-12-07",
+  "display": "$28.27 M",
+  "value": 28270000,
+  "asOfDate": "2026-12-08",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -113,9 +113,9 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-07",
-  "asOf": "Dec 7 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-07)"
+  "asOfDate": "2026-12-08",
+  "asOf": "Dec 8 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-08)"
  },
  "history": {
   "totalRows": 598,

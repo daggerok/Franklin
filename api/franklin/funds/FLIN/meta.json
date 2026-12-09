@@ -28,33 +28,33 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$37.77",
-  "value": 37.77,
-  "asOfDate": "2026-12-07"
+  "display": "$37.92",
+  "value": 37.92,
+  "asOfDate": "2026-12-08"
  },
  "marketPrice": {
-  "display": "$37.52",
-  "value": 37.52,
-  "asOfDate": "2026-12-04",
+  "display": "$37.95",
+  "value": 37.95,
+  "asOfDate": "2026-12-08",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.13%",
-  "value": 0.13,
-  "asOfDate": "2026-12-07",
+  "display": "0.08%",
+  "value": 0.08,
+  "asOfDate": "2026-12-08",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$2.90 B",
-  "value": 2900000000,
-  "asOfDate": "2026-12-07",
+  "display": "$2.91 B",
+  "value": 2910000000,
+  "asOfDate": "2026-12-08",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 0.81,
-  "dividendYieldText": "0.81%",
-  "dividendYieldKind": "indicated: latest distribution 0.1520 x 2/year / market price 37.52",
+  "dividendYield": 0.8,
+  "dividendYieldText": "0.80%",
+  "dividendYieldKind": "indicated: latest distribution 0.1520 x 2/year / market price 37.95",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",

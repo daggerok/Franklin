@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/47315/SINGLCLASS/franklin-solana-etf/SOEZ",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-11-27)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-08)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SOEZ?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -28,33 +28,33 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$10.61",
-  "value": 10.61,
-  "asOfDate": "2026-12-07"
+  "display": "$10.38",
+  "value": 10.38,
+  "asOfDate": "2026-12-08"
  },
  "marketPrice": {
-  "display": "$12.39",
-  "value": 12.39,
-  "asOfDate": "2026-11-27",
+  "display": "$10.37",
+  "value": 10.37,
+  "asOfDate": "2026-12-08",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-3.11%",
-  "value": -3.11,
-  "asOfDate": "2026-12-07",
+  "display": "-0.10%",
+  "value": -0.1,
+  "asOfDate": "2026-12-08",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$8.23 M",
-  "value": 8230000,
-  "asOfDate": "2026-12-07",
+  "display": "$8.30 M",
+  "value": 8300000.000000001,
+  "asOfDate": "2026-12-08",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": null,
-  "dividendYieldText": "—",
-  "dividendYieldKind": "not computable: irregular or unknown distribution frequency",
+  "dividendYield": 6.48,
+  "dividendYieldText": "6.48%",
+  "dividendYieldKind": "indicated: latest distribution 0.0560 x 12/year / market price 10.37",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -95,9 +95,9 @@
   }
  },
  "distributions": {
-  "frequency": "Irregular",
-  "frequencyCode": "99 - Irregular",
-  "paymentsPerYear": null,
+  "frequency": "Monthly",
+  "frequencyCode": "01 - Monthly",
+  "paymentsPerYear": 12,
   "headers": [
    "Ex-Date",
    "Dividend"
@@ -159,9 +159,9 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-11-27",
-  "asOf": "Nov 27 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-11-27)"
+  "asOfDate": "2026-12-08",
+  "asOf": "Dec 8 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-08)"
  },
  "history": {
   "totalRows": 255,

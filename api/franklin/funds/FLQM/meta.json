@@ -28,22 +28,22 @@
   "net": 0.3
  },
  "nav": {
-  "display": "$62.24",
-  "value": 62.24,
-  "asOfDate": "2026-12-07"
+  "display": "$62.18",
+  "value": 62.18,
+  "asOfDate": "2026-12-08"
  },
  "marketPrice": {
-  "display": "$62.81",
-  "value": 62.81,
-  "asOfDate": "2026-12-04",
+  "display": "$62.22",
+  "value": 62.22,
+  "asOfDate": "2026-12-08",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.08%",
-  "value": -0.08,
-  "asOfDate": "2026-12-07",
+  "display": "0.06%",
+  "value": 0.06,
+  "asOfDate": "2026-12-08",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
   "display": "$1.45 B",
@@ -52,10 +52,10 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 1.2,
-  "dividendYieldText": "1.20%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 7 2026",
-  "dividendYieldAsOfDate": "2026-12-07",
+  "dividendYield": 1.21,
+  "dividendYieldText": "1.21%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 8 2026",
+  "dividendYieldAsOfDate": "2026-12-08",
   "secYield": 1.44,
   "secYieldText": "1.44%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Oct 31 2026"
