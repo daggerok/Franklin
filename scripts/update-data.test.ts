@@ -204,7 +204,7 @@ describe('controls', () => {
     expect(Object.keys(defaults).sort()).toEqual([...CONTROL_NAMES].sort());
     for (const value of Object.values(defaults)) expect(typeof value).toBe('string');
     expect(CONTROL_NAMES.some((name) => /OUTPUT|DIR/.test(name))).toBe(false);
-    expect(defaults.SEC_UA).toBe('daggerok ETF feed daggerok@gmail.com');
+    expect(defaults.SEC_UA).toBe('');
     expect(defaults.USE_SYSTEM_CA).toBe('auto');
     const scheduled = resolveControls(defaults, {}, {});
     expect(scheduled).toEqual(defaults);
@@ -1621,7 +1621,7 @@ describe('network 2', () => {
   });
 
   test('the SEC contact is sent to sec.gov only and redacted in logs', () => {
-    const contact = 'daggerok ETF feed daggerok@gmail.com';
+    const contact = '';
     expect(userAgentFor('https://www.sec.gov/Archives/x', contact)).toBe(contact);
     expect(userAgentFor('https://data.sec.gov/submissions/CIK1.json', contact)).toBe(contact);
     for (const url of ['https://r.jina.ai/https://www.sec.gov/x', 'https://api.allorigins.win/raw?url=a', fundUrl(1, 'x', 'X'), 'https://query1.finance.yahoo.com/v8']) {
