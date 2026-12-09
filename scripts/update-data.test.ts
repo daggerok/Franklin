@@ -36,6 +36,7 @@ import {
   installSystemCa,
   isCertError,
   isHistoryRange,
+  joinWindowedChart,
   main,
   normalizeDistributionFrequency,
   normalizeNumberText,
@@ -1450,6 +1451,94 @@ describe('pipeline 6', () => {
     failing = [];
     await run(live);
     expect(lines).toEqual(['NEW FUNDS: ZNEWB']);
+  }), 60_000);
+
+  test('chart join: overlap joins; no overlap asks once more from the last published day minus 10 days; a listing restart replaces a short stub; else the published history is kept and reported', async () => {
+    const day = (date: string, close: number) => ({ date, close, adjClose: close, volume: 1 });
+    const published = [{ Date: 'Oct 1 2026', Close: '10', 'Adj Close': '10', Volume: '7' }, { Date: 'Oct 2 2026', Close: '11', 'Adj Close': '11', Volume: '8' }];
+    const dists = [['Oct 1 2026', '0.25']];
+    const lines: string[] = [];
+    const asked: number[] = [];
+    const log = (line: string) => { lines.push(line); };
+    const fresh = (days: Array<ReturnType<typeof day>>, firstTradeDate: number | null = Date.UTC(2020, 0, 2) / 1000) => ({ days, dividends: [], firstTradeDate, name: 'fresh' });
+    // overlap: joined, no second request, no line
+    const joined = await joinWindowedChart('FLCH', fresh([day('2026-10-02', 11), day('2026-10-05', 12)]), published, dists, async (from) => { asked.push(from); return fresh([]); }, log);
+    expect([joined.kept, joined.chart.days.map((d) => d.date), asked, lines]).toEqual([false, ['2026-10-01', '2026-10-02', '2026-10-05'], [], []]);
+    // no overlap, the request from Sep 22 (Oct 2 minus 10 days) overlaps: joined, one line
+    const retried = await joinWindowedChart('FLCH', fresh([day('2026-10-20', 13)]), published, dists, async (from) => { asked.push(from); return fresh([day('2026-10-02', 11), day('2026-10-20', 13)]); }, log);
+    expect([retried.kept, retried.chart.days.map((d) => d.date), asked]).toEqual([false, ['2026-10-01', '2026-10-02', '2026-10-20'], [Date.UTC(2026, 8, 22) / 1000]]);
+    expect(lines).toEqual(['[ chart    ] FLCH: the chart (1 days 2026-10-20..2026-10-20) did not join the published history (until 2026-10-02); the request from 2026-09-22 joined it']);
+    // no overlap twice (DVAL, Yahoo keeps one bar of its last trading day): the published days and distributions, the rest fresh
+    const kept = await joinWindowedChart('DVAL', fresh([day('2026-10-27', 15.72)]), published, dists, async () => fresh([day('2026-10-27', 15.72)]), log);
+    expect(kept.kept).toBe(true);
+    expect<unknown[]>(kept.chart.days).toEqual([{ date: '2026-10-01', close: 10, adjClose: 10, volume: 7, adjCloseRaw: 10 }, { date: '2026-10-02', close: 11, adjClose: 11, volume: 8, adjCloseRaw: 11 }]);
+    expect<unknown[]>([kept.chart.dividends, kept.chart.name]).toEqual([[{ epoch: Date.UTC(2026, 9, 1) / 1000, amount: 0.25 }], 'fresh']);
+    expect(lines[1]).toBe('[ chart    ] DVAL: the chart (1 days 2026-10-27..2026-10-27) does not join the published history (2 days until 2026-10-02), nor the request from 2026-09-22 (1 days 2026-10-27..2026-10-27): kept the published history, the issuer data is updated');
+    // a failed retry is kept and reported too
+    const failed = await joinWindowedChart('DVAL', fresh([day('2026-10-27', 15.72)]), published, dists, async () => { throw new Error('HTTP 429'); }, log);
+    expect([failed.kept, lines[2].endsWith('the request from 2026-09-22 failed (HTTP 429): kept the published history, the issuer data is updated')]).toEqual([true, true]);
+    // listing restart (GSCZ): Yahoo lists the fund from its first fresh day, the published stub is at most 31 days older: replaced
+    const listed = fresh([day('2026-10-09', 50), day('2026-10-12', 50.2)], Date.UTC(2026, 9, 9, 13, 30) / 1000);
+    const restart = await joinWindowedChart('GSCZ', listed, published, [], async () => listed, log);
+    expect([restart.kept, restart.chart === listed, lines[3]]).toEqual([false, true, '[ chart    ] GSCZ: Yahoo lists the fund from 2026-10-09: the chart (2 days 2026-10-09..2026-10-12) replaces the 2 published days 2026-10-01..2026-10-02']);
+    // a long published history is never replaced that way (DVAL 2026-10-29: 999 rows, Yahoo answered 2 bars)
+    const long = [{ Date: 'Aug 1 2026', Close: '9', 'Adj Close': '9', Volume: '1' }, ...published];
+    expect((await joinWindowedChart('DVAL', listed, long, [], async () => listed, log)).kept).toBe(true);
+  });
+
+  test('a chart that does not join is asked once more from the last published day minus 10 days: joined it publishes, not joined twice keeps the history, updates the fund and reports it', inTempRoot(async () => {
+    const at = (d: number) => Date.UTC(2026, 8, 29 + d, 20) / 1000; // Sep 29 + d
+    let history = [at(0), at(1), at(2)];
+    let retry = history;
+    let page = pageMd();
+    const chartUrls: string[] = [];
+    const chart = (served: number[]) => {
+      const close = served.map((ts) => 20 + Math.round((ts - at(0)) / 86_400)); // one close per day, the same in every answer
+      return new Response(JSON.stringify({ chart: { result: [{ meta: { regularMarketPrice: 22, regularMarketTime: served[served.length - 1], firstTradeDate: at(0) - 400 * 86_400 }, timestamp: served, indicators: { quote: [{ close, volume: close.map(() => 1) }], adjclose: [{ adjclose: close }] }, events: {} }] } }));
+    };
+    (globalThis as any).fetch = async (input: unknown) => {
+      const url = String(input);
+      if (url.includes('finance/chart')) {
+        chartUrls.push(url);
+        // the history request carries includeAdjustedClose; the blocks' own chart request (period1=0) answers like the history
+        return chart(url.includes('includeAdjustedClose') && !url.includes('period1=0&') ? retry : history);
+      }
+      if (url.includes('franklintempleton.com/investments')) return new Response(page);
+      if (url.includes('sitemap')) return new Response('<urlset/>');
+      throw new Error('offline');
+    };
+    const live = { SKIP_FRANKLIN: 'false', SKIP_YAHOO: 'false', TICKERS: 'FLCH', CONCURRENCY: '1' };
+    const warned: string[] = [];
+    const logged: string[] = [];
+    const run3 = async () => {
+      warned.length = 0; logged.length = 0; chartUrls.length = 0;
+      console.warn = (...args: unknown[]) => { warned.push(args.join(' ')); };
+      console.log = (...args: unknown[]) => { logged.push(args.join(' ')); };
+      await run(live);
+    };
+    const historyFile = () => readFileSync(join(feed(), 'funds', 'FLCH', 'history', '001.json'), 'utf8');
+    const meta = () => JSON.parse(readFileSync(join(feed(), 'funds', 'FLCH', 'meta.json'), 'utf8'));
+    await run3();
+    const published = historyFile();
+    expect(meta().history.totalRows).toBe(3);
+
+    // no overlap twice (Yahoo serves one bar of Oct 6): the history stays byte-identical, the new NAV is published, not failed
+    history = [at(7)];
+    retry = [at(7)];
+    page = pageMd({ nav: '22.50' });
+    await run3();
+    expect(historyFile()).toBe(published);
+    expect(meta().nav.value).toBe(22.5);
+    expect(chartUrls.some((url) => url.includes(`period1=${Date.UTC(2026, 8, 21) / 1000}&`))).toBe(true); // Oct 1 minus 10 days
+    expect(warned.filter((line) => line.startsWith('[ chart    ] FLCH:'))).toHaveLength(1);
+    expect(warned.find((line) => line.startsWith('[ chart    ] FLCH:'))).toContain('kept the published history');
+    expect(logged.find((line) => line.startsWith('[ done     ] 1 fund:'))).toContain(' 0 failed');
+
+    // the request from Sep 21 overlaps the published days: joined, the history grows
+    retry = [at(1), at(2), at(7)];
+    await run3();
+    expect(meta().history.totalRows).toBe(4);
+    expect(warned.find((line) => line.startsWith('[ chart    ] FLCH:'))).toContain('joined it');
   }), 60_000);
 });
 
