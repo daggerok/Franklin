@@ -46,9 +46,9 @@
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$379.95 M",
-  "value": 379950000,
-  "asOfDate": "2026-12-08",
+  "display": "$367.12 M",
+  "value": 367120000,
+  "asOfDate": "2026-11-30",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -62,21 +62,21 @@
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
-  "performanceAsOf": "2026-10-31",
+  "performanceAsOf": "2026-11-30",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "ytd": -6.03,
    "ytdText": "-6.03%",
-   "yr1": -4.74,
-   "yr1Text": "-4.74%",
-   "yr3": 24.33,
-   "yr3Text": "24.33%",
-   "yr5": 6.79,
-   "yr5Text": "6.79%",
-   "yr10": 16.84,
-   "yr10Text": "16.84%",
-   "sinceInception": 16.67,
-   "sinceInceptionText": "16.67%"
+   "yr1": -6.39,
+   "yr1Text": "-6.39%",
+   "yr3": 17.02,
+   "yr3Text": "17.02%",
+   "yr5": 5.74,
+   "yr5Text": "5.74%",
+   "yr10": 16.28,
+   "yr10Text": "16.28%",
+   "sinceInception": 15.87,
+   "sinceInceptionText": "15.87%"
   },
   "quarterEnd": {
    "asOfDate": "",
@@ -118,13 +118,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047326, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 775,
+  "totalRows": 776,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 8 2026",
+  "asOf": "Dec 9 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

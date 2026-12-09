@@ -58,23 +58,23 @@
   "dividendYieldAsOfDate": "2026-12-08",
   "secYield": 4.45,
   "secYieldText": "4.45%",
-  "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Oct 31 2026"
+  "secYieldKind": "SEC Yield (30 Day) published on the official product page"
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
-  "performanceAsOf": "2026-10-31",
+  "performanceAsOf": "2026-11-30",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "ytd": 1.78,
    "ytdText": "1.78%",
-   "yr1": 2.55,
-   "yr1Text": "2.55%",
-   "yr3": 4.8,
-   "yr3Text": "4.80%",
-   "yr5": 2.7,
-   "yr5Text": "2.70%",
-   "yr10": 2.07,
-   "yr10Text": "2.07%",
+   "yr1": 2.39,
+   "yr1Text": "2.39%",
+   "yr3": 4.44,
+   "yr3Text": "4.44%",
+   "yr5": 2.77,
+   "yr5Text": "2.77%",
+   "yr10": 2.16,
+   "yr10Text": "2.16%",
    "sinceInception": 1.78,
    "sinceInceptionText": "1.78%"
   },
@@ -875,7 +875,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047346, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 3292,
+  "totalRows": 3293,
   "pageSize": 1000,
   "pageCount": 4,
   "pages": [
@@ -884,7 +884,7 @@
    "./history/003.json",
    "./history/004.json"
   ],
-  "asOf": "Dec 8 2026",
+  "asOf": "Dec 9 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

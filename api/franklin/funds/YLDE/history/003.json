@@ -2,7 +2,7 @@
  "ticker": "YLDE",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2397,
+ "totalRows": 2398,
  "headers": [
   "Date",
   "Close",
@@ -2788,6 +2788,13 @@
    "Adj Close": "56.48",
    "Volume": "10900",
    "searchIndex": "2026-12-08 56.48099899291992"
+  },
+  {
+   "Date": "Dec 9 2026",
+   "Close": "56.37",
+   "Adj Close": "56.37",
+   "Volume": "5207",
+   "searchIndex": "2026-12-09 56.369998931884766"
   }
  ]
 }

@@ -46,9 +46,9 @@
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$2.10 B",
-  "value": 2100000000,
-  "asOfDate": "2026-12-08",
+  "display": "$2.07 B",
+  "value": 2069999999.9999998,
+  "asOfDate": "2026-11-30",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -56,27 +56,27 @@
   "dividendYieldText": "5.47%",
   "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 8 2026",
   "dividendYieldAsOfDate": "2026-12-08",
-  "secYield": 5.71,
-  "secYieldText": "5.71%",
-  "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Oct 31 2026"
+  "secYield": null,
+  "secYieldText": "—",
+  "secYieldKind": "not published by franklintempleton.com for this fund"
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
-  "performanceAsOf": "2026-10-31",
+  "performanceAsOf": "2026-11-30",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "ytd": 6.72,
    "ytdText": "6.72%",
-   "yr1": 11.25,
-   "yr1Text": "11.25%",
-   "yr3": 13.33,
-   "yr3Text": "13.33%",
+   "yr1": 7.54,
+   "yr1Text": "7.54%",
+   "yr3": 10.42,
+   "yr3Text": "10.42%",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 10.25,
-   "sinceInceptionText": "10.25%"
+   "sinceInception": 9.46,
+   "sinceInceptionText": "9.46%"
   },
   "quarterEnd": {
    "asOfDate": "",
@@ -335,13 +335,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047362, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 879,
+  "totalRows": 880,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 8 2026",
+  "asOf": "Dec 9 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

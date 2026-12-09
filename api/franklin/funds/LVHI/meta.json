@@ -56,27 +56,27 @@
   "dividendYieldText": "5.70%",
   "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 8 2026",
   "dividendYieldAsOfDate": "2026-12-08",
-  "secYield": 3.33,
-  "secYieldText": "3.33%",
-  "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Oct 31 2026"
+  "secYield": 2.96,
+  "secYieldText": "2.96%",
+  "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
-  "performanceAsOf": "2026-10-31",
+  "performanceAsOf": "2026-11-30",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "ytd": 21.77,
    "ytdText": "21.77%",
-   "yr1": 28.05,
-   "yr1Text": "28.05%",
-   "yr3": 24.02,
-   "yr3Text": "24.02%",
-   "yr5": 17.37,
-   "yr5Text": "17.37%",
-   "yr10": 10.89,
-   "yr10Text": "10.89%",
-   "sinceInception": 11.61,
-   "sinceInceptionText": "11.61%"
+   "yr1": 22.51,
+   "yr1Text": "22.51%",
+   "yr3": 21.87,
+   "yr3Text": "21.87%",
+   "yr5": 17.81,
+   "yr5Text": "17.81%",
+   "yr10": 11.46,
+   "yr10Text": "11.46%",
+   "sinceInception": 11.48,
+   "sinceInceptionText": "11.48%"
   },
   "quarterEnd": {
    "asOfDate": "",
@@ -319,7 +319,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-046504, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2606,
+  "totalRows": 2607,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -327,7 +327,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 8 2026",
+  "asOf": "Dec 9 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

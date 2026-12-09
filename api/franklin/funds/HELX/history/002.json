@@ -2,7 +2,7 @@
  "ticker": "HELX",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1705,
+ "totalRows": 1706,
  "headers": [
   "Date",
   "Close",
@@ -4944,6 +4944,13 @@
    "Adj Close": "44.65",
    "Volume": "7400",
    "searchIndex": "2026-12-08 44.645999908447266"
+  },
+  {
+   "Date": "Dec 9 2026",
+   "Close": "44.65",
+   "Adj Close": "44.65",
+   "Volume": "123",
+   "searchIndex": "2026-12-09 44.64630126953125"
   }
  ]
 }

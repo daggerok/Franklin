@@ -62,21 +62,21 @@
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
-  "performanceAsOf": "2026-10-31",
+  "performanceAsOf": "2026-11-30",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
-   "ytd": -1.9,
-   "ytdText": "-1.90%",
-   "yr1": -11.76,
-   "yr1Text": "-11.76%",
-   "yr3": 4.29,
-   "yr3Text": "4.29%",
-   "yr5": 2.01,
-   "yr5Text": "2.01%",
+   "asOfDate": "Nov 30 2026",
+   "ytd": -1.51,
+   "ytdText": "-1.51%",
+   "yr1": -2.17,
+   "yr1Text": "-2.17%",
+   "yr3": 5.96,
+   "yr3Text": "5.96%",
+   "yr5": 4.97,
+   "yr5Text": "4.97%",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 5.25,
-   "sinceInceptionText": "5.25%"
+   "sinceInception": 6.58,
+   "sinceInceptionText": "6.58%"
   },
   "quarterEnd": {
    "asOfDate": "",
@@ -200,7 +200,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047382, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2220,
+  "totalRows": 2221,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -208,7 +208,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 8 2026",
+  "asOf": "Dec 9 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

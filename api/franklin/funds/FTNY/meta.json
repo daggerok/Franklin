@@ -22,33 +22,33 @@
   "benchmark": "Bloomberg Municipal Bond Index"
  },
  "expenseRatio": {
-  "display": "0.36%",
-  "value": 0.36,
+  "display": "0.37%",
+  "value": 0.37,
   "gross": 0.37,
-  "net": 0.36
+  "net": 0.37
  },
  "nav": {
-  "display": "$7.52",
-  "value": 7.52,
-  "asOfDate": "2026-12-07"
+  "display": "$7.50",
+  "value": 7.5,
+  "asOfDate": "2026-12-08"
  },
  "marketPrice": {
-  "display": "$7.52",
-  "value": 7.52,
-  "asOfDate": "2026-12-04",
+  "display": "$7.47",
+  "value": 7.47,
+  "asOfDate": "2026-12-08",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.27%",
-  "value": -0.27,
-  "asOfDate": "2026-12-07",
+  "display": "-0.40%",
+  "value": -0.4,
+  "asOfDate": "2026-12-08",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$603.35 M",
-  "value": 603350000,
-  "asOfDate": "2026-12-07",
+  "display": "$605.26 M",
+  "value": 605260000,
+  "asOfDate": "2026-11-30",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -56,27 +56,27 @@
   "dividendYieldText": "3.83%",
   "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 8 2026",
   "dividendYieldAsOfDate": "2026-12-08",
-  "secYield": 4.4,
-  "secYieldText": "4.40%",
-  "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Oct 31 2026"
+  "secYield": null,
+  "secYieldText": "—",
+  "secYieldKind": "not published by franklintempleton.com for this fund"
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
-  "performanceAsOf": "2026-10-31",
+  "performanceAsOf": "2026-11-30",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "ytd": -0.67,
    "ytdText": "-0.67%",
-   "yr1": -0.36,
-   "yr1Text": "-0.36%",
-   "yr3": 5.06,
-   "yr3Text": "5.06%",
-   "yr5": 0.34,
-   "yr5Text": "0.34%",
-   "yr10": 1.8,
-   "yr10Text": "1.80%",
-   "sinceInception": 5.41,
-   "sinceInceptionText": "5.41%"
+   "yr1": -0.49,
+   "yr1Text": "-0.49%",
+   "yr3": 2.53,
+   "yr3Text": "2.53%",
+   "yr5": 0.19,
+   "yr5Text": "0.19%",
+   "yr10": 2.17,
+   "yr10Text": "2.17%",
+   "sinceInception": 5.4,
+   "sinceInceptionText": "5.40%"
   },
   "quarterEnd": {
    "asOfDate": "",
@@ -180,13 +180,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-041665, report period 2026-08-31)"
  },
  "history": {
-  "totalRows": 281,
+  "totalRows": 282,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 8 2026",
+  "asOf": "Dec 9 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

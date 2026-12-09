@@ -33,9 +33,9 @@
   "asOfDate": "2026-12-08"
  },
  "marketPrice": {
-  "display": "$79.77",
-  "value": 79.77,
-  "asOfDate": "2026-12-07",
+  "display": "$80.32",
+  "value": 80.32,
+  "asOfDate": "2026-12-08",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
@@ -43,7 +43,7 @@
   "value": -0.05,
   "asOfDate": "2026-12-08",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
   "display": "$64.29 M",
@@ -52,9 +52,9 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 0.24,
-  "dividendYieldText": "0.24%",
-  "dividendYieldKind": "indicated: latest distribution 0.0940 x 2/year / market price 79.77",
+  "dividendYield": 0.12,
+  "dividendYieldText": "0.12%",
+  "dividendYieldKind": "indicated: latest distribution 0.0940 x 1/year / market price 80.32",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -62,21 +62,21 @@
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
-  "performanceAsOf": "2026-10-31",
+  "performanceAsOf": "2026-11-30",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "ytd": -7.97,
    "ytdText": "-7.97%",
-   "yr1": -2.12,
-   "yr1Text": "-2.12%",
-   "yr3": 30.51,
-   "yr3Text": "30.51%",
-   "yr5": 11.39,
-   "yr5Text": "11.39%",
+   "yr1": -6.37,
+   "yr1Text": "-6.37%",
+   "yr3": 20.25,
+   "yr3Text": "20.25%",
+   "yr5": 8.67,
+   "yr5Text": "8.67%",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 21.79,
-   "sinceInceptionText": "21.79%"
+   "sinceInception": 19.43,
+   "sinceInceptionText": "19.43%"
   },
   "quarterEnd": {
    "asOfDate": "",
@@ -95,9 +95,9 @@
   }
  },
  "distributions": {
-  "frequency": "Semi-annually",
-  "frequencyCode": "06 - Semi-annually",
-  "paymentsPerYear": 2,
+  "frequency": "Annually",
+  "frequencyCode": "12 - Annually",
+  "paymentsPerYear": 1,
   "headers": [
    "Ex-Date",
    "Dividend"
@@ -129,14 +129,14 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047372, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 1705,
+  "totalRows": 1706,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [
    "./history/001.json",
    "./history/002.json"
   ],
-  "asOf": "Dec 8 2026",
+  "asOf": "Dec 9 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

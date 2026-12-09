@@ -2,7 +2,7 @@
  "ticker": "XDAT",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1482,
+ "totalRows": 1483,
  "headers": [
   "Date",
   "Close",
@@ -3383,6 +3383,13 @@
    "Adj Close": "26.24",
    "Volume": "800",
    "searchIndex": "2026-12-08 26.236000061035156"
+  },
+  {
+   "Date": "Dec 9 2026",
+   "Close": "26.04",
+   "Adj Close": "26.04",
+   "Volume": "110",
+   "searchIndex": "2026-12-09 26.040000915527344"
   }
  ]
 }

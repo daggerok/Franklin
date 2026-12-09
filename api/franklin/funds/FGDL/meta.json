@@ -62,21 +62,21 @@
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
-  "performanceAsOf": "2026-10-31",
+  "performanceAsOf": "2026-11-30",
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "ytd": -12.21,
    "ytdText": "-12.21%",
-   "yr1": -2.97,
-   "yr1Text": "-2.97%",
-   "yr3": 24.91,
-   "yr3Text": "24.91%",
+   "yr1": -15.07,
+   "yr1Text": "-15.07%",
+   "yr3": 21,
+   "yr3Text": "21.00%",
    "yr5": null,
    "yr5Text": "—",
    "yr10": null,
    "yr10Text": "—",
-   "sinceInception": 19.14,
-   "sinceInceptionText": "19.14%"
+   "sinceInception": 16.88,
+   "sinceInceptionText": "16.88%"
   },
   "quarterEnd": {
    "asOfDate": "",
@@ -118,14 +118,14 @@
   "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-07)"
  },
  "history": {
-  "totalRows": 1115,
+  "totalRows": 1116,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [
    "./history/001.json",
    "./history/002.json"
   ],
-  "asOf": "Dec 8 2026",
+  "asOf": "Dec 9 2026",
   "source": "Yahoo Finance public chart API"
  }
 }
