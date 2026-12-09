@@ -33,9 +33,9 @@
   "asOfDate": "2026-12-07"
  },
  "marketPrice": {
-  "display": "$41.78",
-  "value": 41.78,
-  "asOfDate": "2026-12-02",
+  "display": "$41.54",
+  "value": 41.54,
+  "asOfDate": "2026-12-07",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
@@ -43,7 +43,7 @@
   "value": 0.14,
   "asOfDate": "2026-12-07",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
   "display": "$2.62 B",
