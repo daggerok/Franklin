@@ -5207,6 +5207,12 @@ export async function joinWindowedChart<C extends { days: WindowedChartDay[]; di
   }
   return settleWindowedChart(ticker, chart, published, publishedDistributions, log, note);
 }
+
+/** A Yahoo chart URL with `period1` set to the given epoch seconds (added when the URL has none): the request of joinWindowedChart's retry. */
+export function windowedChartUrl(url: string, period1: number): string {
+  const value = `period1=${Math.max(0, Math.floor(period1))}`;
+  return /[?&]period1=\d*/.test(url) ? url.replace(/([?&])period1=\d*/, (_match: string, separator: string) => `${separator}${value}`) : `${url}${url.indexOf('?') >= 0 ? '&' : '?'}${value}`;
+}
 // </windowed-chart>
 
 // <fund-selection> shared block of .claude/tools/etfs/etf-std/fund-selection.block.ts, applied by apply-block.ts: never edit it in one repo
