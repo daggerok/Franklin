@@ -1128,6 +1128,12 @@ export function blockAsOf(lines: TextLine[], label: JsonRecord | null): string |
  * read "As of 10/22/2026" on Friday night and "As of 10/25/2026" on Sunday), and a rerun must neither move the date
  * back nor forward for the same number.
  */
+/** The index row date: the freshest official figure date first (NAV, market price, net assets), the holdings date only when none is published; shown as "Oct 31 2026". */
+export function indexAsOfDate(meta: { nav?: { asOfDate?: unknown }; marketPrice?: { asOfDate?: unknown }; aum?: { asOfDate?: unknown }; holdings?: { asOf?: unknown } } | null | undefined): string {
+  const figure = cleanText(meta?.nav?.asOfDate) || cleanText(meta?.marketPrice?.asOfDate) || cleanText(meta?.aum?.asOfDate);
+  return figure ? formatDate(figure) : cleanText(meta?.holdings?.asOf) || '—';
+}
+
 export function stableAumAsOf(value: number | null, sourceAsOf: string | null, published: { value?: unknown; asOfDate?: unknown } | null | undefined): string | null {
   if (!sourceAsOf) return null;
   const publishedAsOf = isoDateOrNull(published?.asOfDate);
@@ -3963,7 +3969,7 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
       navValue: nav,
       aum: aum !== null ? formatAumDisplay(aum) : '—',
       aumValue: aum,
-      asOfDate: meta?.holdings?.asOf || meta?.aum?.asOfDate || '—',
+      asOfDate: indexAsOfDate(meta),
       inceptionDate: fund.inception ? formatDate(fund.inception) : (meta?.returns?.monthEnd?.inceptionDate ? formatDate(meta.returns.monthEnd.inceptionDate) : '—'),
       exchange: fund.exchange || meta?.identifiers?.exchange || null,
       closePrice: closePriceValue !== null ? `$${closePriceValue.toFixed(2)}` : (meta?.marketPrice?.display || '—'),
