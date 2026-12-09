@@ -77,6 +77,7 @@ import {
   setApiRootForTest,
   setClockForTest,
   setSoftDeadline,
+  indexAsOfDate,
   stableAumAsOf,
   publishedAsOf,
   stalestFirst,
@@ -718,6 +719,15 @@ describe('metrics 2', () => {
     expect(previousTer({ terValue: 0.19, navValue: 21.03, aumValue: 307030000 })).toBe(0.19);
     expect(previousTer({ terValue: 0.35, navValue: null, aumValue: null })).toBe(0.35);
     expect(previousTer({ ter: '—' })).toBeNull();
+  });
+
+  test('index asOfDate: NAV date first, then market price, net assets, and the holdings date last', () => {
+    const holdings = { asOf: 'Sep 30 2026' };
+    expect(indexAsOfDate({ nav: { asOfDate: '2026-12-07' }, marketPrice: { asOfDate: '2026-12-04' }, aum: { asOfDate: '2026-12-03' }, holdings })).toBe('Dec 7 2026');
+    expect(indexAsOfDate({ nav: { asOfDate: null }, marketPrice: { asOfDate: '2026-12-04' }, aum: { asOfDate: '2026-12-03' }, holdings })).toBe('Dec 4 2026');
+    expect(indexAsOfDate({ aum: { asOfDate: '2026-12-03' }, holdings })).toBe('Dec 3 2026');
+    expect(indexAsOfDate({ nav: { asOfDate: null }, holdings })).toBe('Sep 30 2026');
+    expect([indexAsOfDate({}), indexAsOfDate(null)]).toEqual(['—', '—']);
   });
 });
 
