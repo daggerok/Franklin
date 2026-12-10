@@ -33,9 +33,9 @@
   "asOfDate": "2026-12-09"
  },
  "marketPrice": {
-  "display": "$8.29",
-  "value": 8.29,
-  "asOfDate": "2026-12-03",
+  "display": "$8.27",
+  "value": 8.27,
+  "asOfDate": "2026-12-09",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
@@ -43,7 +43,7 @@
   "value": 0,
   "asOfDate": "2026-12-09",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
   "display": "$127.33 M",
@@ -54,11 +54,11 @@
  "yields": {
   "dividendYield": 3.8,
   "dividendYieldText": "3.80%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 8 2026",
-  "dividendYieldAsOfDate": "2026-12-08",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 9 2026",
+  "dividendYieldAsOfDate": "2026-12-09",
   "secYield": 4.35,
   "secYieldText": "4.35%",
-  "secYieldKind": "SEC Yield (30 Day) published on the official product page"
+  "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
@@ -184,13 +184,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-041674, report period 2026-08-31)"
  },
  "history": {
-  "totalRows": 272,
+  "totalRows": 273,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 9 2026",
+  "asOf": "Dec 10 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

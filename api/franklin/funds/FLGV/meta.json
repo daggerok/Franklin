@@ -52,13 +52,13 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 4.23,
-  "dividendYieldText": "4.23%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 8 2026",
-  "dividendYieldAsOfDate": "2026-12-08",
-  "secYield": null,
-  "secYieldText": "—",
-  "secYieldKind": "not published by franklintempleton.com for this fund"
+  "dividendYield": 4.22,
+  "dividendYieldText": "4.22%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 9 2026",
+  "dividendYieldAsOfDate": "2026-12-09",
+  "secYield": 4.98,
+  "secYieldText": "4.98%",
+  "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
@@ -504,14 +504,14 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047367, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 1633,
+  "totalRows": 1634,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [
    "./history/001.json",
    "./history/002.json"
   ],
-  "asOf": "Dec 9 2026",
+  "asOf": "Dec 10 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

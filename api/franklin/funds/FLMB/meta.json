@@ -28,9 +28,9 @@
   "net": 0.3
  },
  "nav": {
-  "display": "$22.54",
-  "value": 22.54,
-  "asOfDate": "2026-12-08"
+  "display": "$22.50",
+  "value": 22.5,
+  "asOfDate": "2026-12-09"
  },
  "marketPrice": {
   "display": "$22.53",
@@ -39,34 +39,34 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.04%",
-  "value": -0.04,
-  "asOfDate": "2026-12-08",
+  "display": "-0.13%",
+  "value": -0.13,
+  "asOfDate": "2026-12-09",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$46.20 M",
-  "value": 46200000,
-  "asOfDate": "2026-12-08",
+  "display": "$46.12 M",
+  "value": 46120000,
+  "asOfDate": "2026-12-09",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 3.85,
-  "dividendYieldText": "3.85%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 8 2026",
-  "dividendYieldAsOfDate": "2026-12-08",
-  "secYield": 4.08,
-  "secYieldText": "4.08%",
-  "secYieldKind": "SEC Yield (30 Day) published on the official product page"
+  "dividendYield": 3.86,
+  "dividendYieldText": "3.86%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 9 2026",
+  "dividendYieldAsOfDate": "2026-12-09",
+  "secYield": 4.02,
+  "secYieldText": "4.02%",
+  "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": -1.41,
-   "ytdText": "-1.41%",
+   "ytd": -1.59,
+   "ytdText": "-1.59%",
    "yr1": -0.51,
    "yr1Text": "-0.51%",
    "yr3": 2.94,
@@ -659,7 +659,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047375, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2329,
+  "totalRows": 2330,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -667,7 +667,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 9 2026",
+  "asOf": "Dec 10 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

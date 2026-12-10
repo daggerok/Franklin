@@ -2,7 +2,7 @@
  "ticker": "LVHI",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2607,
+ "totalRows": 2608,
  "headers": [
   "Date",
   "Close",
@@ -4258,6 +4258,13 @@
    "Adj Close": "42.67",
    "Volume": "1513500",
    "searchIndex": "2026-12-09 42.66999816894531"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "42.01",
+   "Adj Close": "42.01",
+   "Volume": "1063773",
+   "searchIndex": "2026-12-10 42.005001068115234"
   }
  ]
 }

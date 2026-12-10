@@ -2,7 +2,7 @@
  "ticker": "FRIZ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 321,
+ "totalRows": 322,
  "headers": [
   "Date",
   "Close",
@@ -2254,8 +2254,15 @@
    "Date": "Dec 9 2026",
    "Close": "27.34",
    "Adj Close": "27.34",
-   "Volume": "2722",
+   "Volume": "2700",
    "searchIndex": "2026-12-09 27.3439998626709"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "27.34",
+   "Adj Close": "27.34",
+   "Volume": "7",
+   "searchIndex": "2026-12-10 27.3439998626709"
   }
  ]
 }
