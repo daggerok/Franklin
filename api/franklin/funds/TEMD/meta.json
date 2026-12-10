@@ -28,9 +28,9 @@
   "net": 0.45
  },
  "nav": {
-  "display": "$23.51",
-  "value": 23.51,
-  "asOfDate": "2026-12-08"
+  "display": "$23.60",
+  "value": 23.6,
+  "asOfDate": "2026-12-09"
  },
  "marketPrice": {
   "display": "$23.71",
@@ -39,16 +39,16 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.85%",
-  "value": 0.85,
-  "asOfDate": "2026-12-08",
+  "display": "0.76%",
+  "value": 0.76,
+  "asOfDate": "2026-12-09",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$47.03 M",
-  "value": 47030000,
-  "asOfDate": "2026-12-08",
+  "display": "$47.19 M",
+  "value": 47190000,
+  "asOfDate": "2026-12-09",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -104,6 +104,11 @@
   ],
   "rows": [
    {
+    "Ex-Date": "Dec 1 2026",
+    "Dividend": "0.0900",
+    "searchIndex": "dec 1 2026 0.09"
+   },
+   {
     "Ex-Date": "Oct 1 2026",
     "Dividend": "0.1840",
     "searchIndex": "oct 1 2026 0.184"
@@ -149,8 +154,8 @@
     "searchIndex": "feb 2 2026 0.033"
    }
   ],
-  "latestDividend": "0.184",
-  "exDate": "Oct 1 2026"
+  "latestDividend": "0.09",
+  "exDate": "Dec 1 2026"
  },
  "holdings": {
   "totalRows": 76,

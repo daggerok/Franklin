@@ -22,15 +22,15 @@
   "benchmark": "Bloomberg 3-year Municipal Bond Index"
  },
  "expenseRatio": {
-  "display": "0.21%",
-  "value": 0.21,
+  "display": "0.22%",
+  "value": 0.22,
   "gross": 0.22,
-  "net": 0.21
+  "net": 0.22
  },
  "nav": {
   "display": "$9.80",
   "value": 9.8,
-  "asOfDate": "2026-12-08"
+  "asOfDate": "2026-12-09"
  },
  "marketPrice": {
   "display": "$9.80",
@@ -39,16 +39,16 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
-  "asOfDate": "2026-12-08",
+  "display": "0.10%",
+  "value": 0.1,
+  "asOfDate": "2026-12-09",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$295.14 M",
-  "value": 295140000,
-  "asOfDate": "2026-12-08",
+  "display": "$295.11 M",
+  "value": 295110000,
+  "asOfDate": "2026-12-09",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": 1.77,
-   "ytdText": "1.77%",
+   "ytd": 1.67,
+   "ytdText": "1.67%",
    "yr1": 2.12,
    "yr1Text": "2.12%",
    "yr3": 3.4,
@@ -103,6 +103,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 1 2026",
+    "Dividend": "0.0230",
+    "searchIndex": "dec 1 2026 0.023"
+   },
    {
     "Ex-Date": "Nov 2 2026",
     "Dividend": "0.0250",
@@ -164,8 +169,8 @@
     "searchIndex": "dec 1 2025 0.028"
    }
   ],
-  "latestDividend": "0.025",
-  "exDate": "Nov 2 2026"
+  "latestDividend": "0.023",
+  "exDate": "Dec 1 2026"
  },
  "holdings": {
   "totalRows": 255,

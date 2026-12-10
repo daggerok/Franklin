@@ -28,9 +28,9 @@
   "net": 0.4
  },
  "nav": {
-  "display": "$23.20",
-  "value": 23.2,
-  "asOfDate": "2026-12-08"
+  "display": "$23.21",
+  "value": 23.21,
+  "asOfDate": "2026-12-09"
  },
  "marketPrice": {
   "display": "$23.20",
@@ -39,9 +39,9 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.04%",
-  "value": -0.04,
-  "asOfDate": "2026-12-08",
+  "display": "0.04%",
+  "value": 0.04,
+  "asOfDate": "2026-12-09",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
@@ -58,15 +58,15 @@
   "dividendYieldAsOfDate": "2026-12-08",
   "secYield": 7.46,
   "secYieldText": "7.46%",
-  "secYieldKind": "SEC Yield (30 Day) published on the official product page as of May 30 2018"
+  "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Dec 8 2026"
  },
  "returns": {
   "derivedFrom": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": 0.85,
-   "ytdText": "0.85%",
+   "ytd": 0.89,
+   "ytdText": "0.89%",
    "yr1": 1.81,
    "yr1Text": "1.81%",
    "yr3": 7.38,
@@ -103,6 +103,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 1 2026",
+    "Dividend": "0.1230",
+    "searchIndex": "dec 1 2026 0.123"
+   },
    {
     "Ex-Date": "Nov 2 2026",
     "Dividend": "0.1350",
@@ -599,8 +604,8 @@
     "searchIndex": "jun 29 2018 0.111"
    }
   ],
-  "latestDividend": "0.135",
-  "exDate": "Nov 2 2026"
+  "latestDividend": "0.123",
+  "exDate": "Dec 1 2026"
  },
  "holdings": {
   "totalRows": 285,

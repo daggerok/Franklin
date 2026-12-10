@@ -104,6 +104,11 @@
   ],
   "rows": [
    {
+    "Ex-Date": "Dec 1 2026",
+    "Dividend": "0.1250",
+    "searchIndex": "dec 1 2026 0.125"
+   },
+   {
     "Ex-Date": "Nov 2 2026",
     "Dividend": "0.2960",
     "searchIndex": "nov 2 2026 0.296"
@@ -604,8 +609,8 @@
     "searchIndex": "jun 29 2018 0.018"
    }
   ],
-  "latestDividend": "0.296",
-  "exDate": "Nov 2 2026"
+  "latestDividend": "0.125",
+  "exDate": "Dec 1 2026"
  },
  "holdings": {
   "totalRows": 303,

@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/40521/SINGLCLASS/franklin-ethereum-etf/EZET",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-08)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-09)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EZET?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -28,27 +28,27 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$10.87",
-  "value": 10.87,
-  "asOfDate": "2026-12-08"
+  "display": "$11.29",
+  "value": 11.29,
+  "asOfDate": "2026-12-09"
  },
  "marketPrice": {
-  "display": "$10.86",
-  "value": 10.86,
-  "asOfDate": "2026-12-08",
+  "display": "$11.38",
+  "value": 11.38,
+  "asOfDate": "2026-12-09",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.09%",
-  "value": -0.09,
-  "asOfDate": "2026-12-08",
+  "display": "0.80%",
+  "value": 0.8,
+  "asOfDate": "2026-12-09",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$31.96 M",
-  "value": 31960000,
-  "asOfDate": "2026-11-30",
+  "display": "$29.35 M",
+  "value": 29350000,
+  "asOfDate": "2026-12-09",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -113,9 +113,9 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-08",
-  "asOf": "Dec 8 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-08)"
+  "asOfDate": "2026-12-09",
+  "asOf": "Dec 9 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-09)"
  },
  "history": {
   "totalRows": 599,

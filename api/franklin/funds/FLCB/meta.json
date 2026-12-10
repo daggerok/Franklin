@@ -28,27 +28,27 @@
   "net": 0.15
  },
  "nav": {
-  "display": "$20.63",
-  "value": 20.63,
-  "asOfDate": "2026-12-08"
+  "display": "$20.70",
+  "value": 20.7,
+  "asOfDate": "2026-12-09"
  },
  "marketPrice": {
-  "display": "$20.62",
-  "value": 20.62,
-  "asOfDate": "2026-12-08",
+  "display": "$20.71",
+  "value": 20.71,
+  "asOfDate": "2026-12-09",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.05%",
-  "value": -0.05,
-  "asOfDate": "2026-12-08",
+  "display": "0.05%",
+  "value": 0.05,
+  "asOfDate": "2026-12-09",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$3.25 B",
-  "value": 3250000000,
-  "asOfDate": "2026-12-07",
+  "display": "$3.27 B",
+  "value": 3270000000,
+  "asOfDate": "2026-12-09",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -103,6 +103,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 1 2026",
+    "Dividend": "0.0740",
+    "searchIndex": "dec 1 2026 0.074"
+   },
    {
     "Ex-Date": "Nov 2 2026",
     "Dividend": "0.0750",
@@ -534,8 +539,8 @@
     "searchIndex": "sep 30 2019 0.004"
    }
   ],
-  "latestDividend": "0.075",
-  "exDate": "Nov 2 2026"
+  "latestDividend": "0.074",
+  "exDate": "Dec 1 2026"
  },
  "holdings": {
   "totalRows": 655,
