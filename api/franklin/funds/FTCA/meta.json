@@ -46,9 +46,9 @@
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$846.66 M",
-  "value": 846660000,
-  "asOfDate": "2026-12-09",
+  "display": "$844.90 M",
+  "value": 844900000,
+  "asOfDate": "2026-12-10",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": -0.92,
-   "ytdText": "-0.92%",
+   "ytd": -1.49,
+   "ytdText": "-1.49%",
    "yr1": -0.46,
    "yr1Text": "-0.46%",
    "yr3": 2.83,
@@ -185,13 +185,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047374, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 282,
+  "totalRows": 283,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 9 2026",
+  "asOf": "Dec 10 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

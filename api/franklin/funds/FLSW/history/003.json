@@ -2,7 +2,7 @@
  "ticker": "FLSW",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2221,
+ "totalRows": 2222,
  "headers": [
   "Date",
   "Close",
@@ -1556,6 +1556,13 @@
    "Adj Close": "43.61",
    "Volume": "8800",
    "searchIndex": "2026-12-09 43.61000061035156"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "42.34",
+   "Adj Close": "42.34",
+   "Volume": "8700",
+   "searchIndex": "2026-12-10 42.34000015258789"
   }
  ]
 }

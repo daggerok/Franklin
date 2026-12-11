@@ -28,33 +28,33 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$31.55",
-  "value": 31.55,
-  "asOfDate": "2026-12-09"
+  "display": "$31.68",
+  "value": 31.68,
+  "asOfDate": "2026-12-10"
  },
  "marketPrice": {
-  "display": "$31.50",
-  "value": 31.5,
-  "asOfDate": "2026-12-07",
+  "display": "$31.05",
+  "value": 31.05,
+  "asOfDate": "2026-12-10",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "1.65%",
-  "value": 1.65,
-  "asOfDate": "2026-12-09",
+  "display": "-1.99%",
+  "value": -1.99,
+  "asOfDate": "2026-12-10",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$75.72 M",
-  "value": 75720000,
-  "asOfDate": "2026-12-09",
+  "display": "$76.04 M",
+  "value": 76040000,
+  "asOfDate": "2026-12-10",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 1.26,
-  "dividendYieldText": "1.26%",
-  "dividendYieldKind": "indicated: latest distribution 0.1980 x 2/year / market price 31.50",
+  "dividendYield": 1.28,
+  "dividendYieldText": "1.28%",
+  "dividendYieldKind": "indicated: latest distribution 0.1980 x 2/year / market price 31.05",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -210,7 +210,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047357, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2221,
+  "totalRows": 2222,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -218,7 +218,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 9 2026",
+  "asOf": "Dec 10 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

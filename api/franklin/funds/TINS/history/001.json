@@ -2,7 +2,7 @@
  "ticker": "TINS",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 284,
+ "totalRows": 285,
  "headers": [
   "Date",
   "Close",
@@ -1997,6 +1997,13 @@
    "Adj Close": "27.83",
    "Volume": "100",
    "searchIndex": "2026-12-09 27.827999114990234"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "26.85",
+   "Adj Close": "26.85",
+   "Volume": "100",
+   "searchIndex": "2026-12-10 26.847000122070312"
   }
  ]
 }
