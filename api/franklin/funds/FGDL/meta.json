@@ -28,9 +28,9 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$50.43",
-  "value": 50.43,
-  "asOfDate": "2026-12-09"
+  "display": "$49.79",
+  "value": 49.79,
+  "asOfDate": "2026-12-10"
  },
  "marketPrice": {
   "display": "$50.25",
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": -12.13,
-   "ytdText": "-12.13%",
+   "ytd": -13.24,
+   "ytdText": "-13.24%",
    "yr1": -15.07,
    "yr1Text": "-15.07%",
    "yr3": 21,
@@ -118,14 +118,14 @@
   "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-07)"
  },
  "history": {
-  "totalRows": 1117,
+  "totalRows": 1116,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [
    "./history/001.json",
    "./history/002.json"
   ],
-  "asOf": "Dec 10 2026",
+  "asOf": "Dec 9 2026",
   "source": "Yahoo Finance public chart API"
  }
 }
