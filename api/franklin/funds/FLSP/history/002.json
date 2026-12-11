@@ -2,7 +2,7 @@
  "ticker": "FLSP",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1751,
+ "totalRows": 1752,
  "headers": [
   "Date",
   "Close",
@@ -5266,6 +5266,13 @@
    "Adj Close": "29.19",
    "Volume": "428500",
    "searchIndex": "2026-12-10 29.190000534057617"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "29.22",
+   "Adj Close": "29.22",
+   "Volume": "698441",
+   "searchIndex": "2026-12-11 29.21500015258789"
   }
  ]
 }

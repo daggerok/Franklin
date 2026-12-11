@@ -2,7 +2,7 @@
  "ticker": "FLGR",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2286,
+ "totalRows": 2287,
  "headers": [
   "Date",
   "Close",
@@ -2011,6 +2011,13 @@
    "Adj Close": "30.94",
    "Volume": "4100",
    "searchIndex": "2026-12-10 30.93899917602539"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "30.81",
+   "Adj Close": "30.81",
+   "Volume": "9710",
+   "searchIndex": "2026-12-11 30.809999465942383"
   }
  ]
 }

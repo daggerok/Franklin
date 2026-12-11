@@ -2,7 +2,7 @@
  "ticker": "FLEU",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2286,
+ "totalRows": 2287,
  "headers": [
   "Date",
   "Close",
@@ -2011,6 +2011,13 @@
    "Adj Close": "32.48",
    "Volume": "1800",
    "searchIndex": "2026-12-10 32.47700119018555"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "32.45",
+   "Adj Close": "32.45",
+   "Volume": "2528",
+   "searchIndex": "2026-12-11 32.45000076293945"
   }
  ]
 }

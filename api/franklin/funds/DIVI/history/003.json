@@ -2,7 +2,7 @@
  "ticker": "DIVI",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2646,
+ "totalRows": 2647,
  "headers": [
   "Date",
   "Close",
@@ -4531,6 +4531,13 @@
    "Adj Close": "40.30",
    "Volume": "121300",
    "searchIndex": "2026-12-10 40.29999923706055"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "40.29",
+   "Adj Close": "40.29",
+   "Volume": "97740",
+   "searchIndex": "2026-12-11 40.290000915527344"
   }
  ]
 }

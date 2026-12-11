@@ -22,10 +22,10 @@
   "benchmark": "Bloomberg 3-year Municipal Bond Index"
  },
  "expenseRatio": {
-  "display": "0.22%",
-  "value": 0.22,
+  "display": "0.21%",
+  "value": 0.21,
   "gross": 0.22,
-  "net": 0.22
+  "net": 0.21
  },
  "nav": {
   "display": "$9.79",
@@ -54,8 +54,8 @@
  "yields": {
   "dividendYield": 2.76,
   "dividendYieldText": "2.76%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 9 2026",
-  "dividendYieldAsOfDate": "2026-12-09",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 10 2026",
+  "dividendYieldAsOfDate": "2026-12-10",
   "secYield": 3.25,
   "secYieldText": "3.25%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -185,13 +185,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-041675, report period 2026-08-31)"
  },
  "history": {
-  "totalRows": 283,
+  "totalRows": 284,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 10 2026",
+  "asOf": "Dec 11 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

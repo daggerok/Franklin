@@ -2,7 +2,7 @@
  "ticker": "FLCO",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2560,
+ "totalRows": 2561,
  "headers": [
   "Date",
   "Close",
@@ -3929,6 +3929,13 @@
    "Adj Close": "20.56",
    "Volume": "50300",
    "searchIndex": "2026-12-10 20.559999465942383"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "20.57",
+   "Adj Close": "20.57",
+   "Volume": "36554",
+   "searchIndex": "2026-12-11 20.56999969482422"
   }
  ]
 }

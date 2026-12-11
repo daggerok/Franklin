@@ -2,7 +2,7 @@
  "ticker": "FLIN",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2222,
+ "totalRows": 2223,
  "headers": [
   "Date",
   "Close",
@@ -1563,6 +1563,13 @@
    "Adj Close": "37.43",
    "Volume": "255000",
    "searchIndex": "2026-12-10 37.43000030517578"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "38.10",
+   "Adj Close": "38.10",
+   "Volume": "450331",
+   "searchIndex": "2026-12-11 38.099998474121094"
   }
  ]
 }

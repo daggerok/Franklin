@@ -2,7 +2,7 @@
  "ticker": "FLCH",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2286,
+ "totalRows": 2287,
  "headers": [
   "Date",
   "Close",
@@ -2011,6 +2011,13 @@
    "Adj Close": "18.69",
    "Volume": "105500",
    "searchIndex": "2026-12-10 18.690000534057617"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "18.96",
+   "Adj Close": "18.96",
+   "Volume": "78775",
+   "searchIndex": "2026-12-11 18.959999084472656"
   }
  ]
 }

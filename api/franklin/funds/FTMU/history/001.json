@@ -2,7 +2,7 @@
  "ticker": "FTMU",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 283,
+ "totalRows": 284,
  "headers": [
   "Date",
   "Close",
@@ -1990,6 +1990,13 @@
    "Adj Close": "7.49",
    "Volume": "773100",
    "searchIndex": "2026-12-10 7.489999771118164"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "7.43",
+   "Adj Close": "7.43",
+   "Volume": "380817",
+   "searchIndex": "2026-12-11 7.434999942779541"
   }
  ]
 }
