@@ -28,9 +28,9 @@
   "net": 0.45
  },
  "nav": {
-  "display": "$27.51",
-  "value": 27.51,
-  "asOfDate": "2026-12-10"
+  "display": "$27.47",
+  "value": 27.47,
+  "asOfDate": "2026-12-11"
  },
  "marketPrice": {
   "display": "$27.56",
@@ -39,23 +39,23 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.18%",
-  "value": 0.18,
-  "asOfDate": "2026-12-10",
+  "display": "0.07%",
+  "value": 0.07,
+  "asOfDate": "2026-12-11",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$136.19 M",
-  "value": 136190000,
-  "asOfDate": "2026-12-10",
+  "display": "$151.08 M",
+  "value": 151080000,
+  "asOfDate": "2026-12-13",
   "source": "official product page Total Net Assets"
  },
  "yields": {
   "dividendYield": 0.42,
   "dividendYieldText": "0.42%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 10 2026",
-  "dividendYieldAsOfDate": "2026-12-10",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 11 2026",
+  "dividendYieldAsOfDate": "2026-12-11",
   "secYield": null,
   "secYieldText": "—",
   "secYieldKind": "not published by franklintempleton.com for this fund"
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": 12.16,
-   "ytdText": "12.16%",
+   "ytd": 12,
+   "ytdText": "12.00%",
    "yr1": null,
    "yr1Text": "—",
    "yr3": null,
