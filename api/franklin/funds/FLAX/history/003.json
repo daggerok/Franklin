@@ -2,7 +2,7 @@
  "ticker": "FLAX",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2223,
+ "totalRows": 2224,
  "headers": [
   "Date",
   "Close",
@@ -1570,6 +1570,13 @@
    "Adj Close": "31.22",
    "Volume": "19800",
    "searchIndex": "2026-12-11 31.218000411987305"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "Close": "30.75",
+   "Adj Close": "30.75",
+   "Volume": "17021",
+   "searchIndex": "2026-12-14 30.75"
   }
  ]
 }

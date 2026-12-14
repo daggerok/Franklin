@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/31714/SINGLCLASS/franklin-responsibly-sourced-gold-etf/FGDL",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-10)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-11)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FGDL?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -113,19 +113,19 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-10",
-  "asOf": "Dec 10 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-10)"
+  "asOfDate": "2026-12-11",
+  "asOf": "Dec 11 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-11)"
  },
  "history": {
-  "totalRows": 1118,
+  "totalRows": 1119,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [
    "./history/001.json",
    "./history/002.json"
   ],
-  "asOf": "Dec 11 2026",
+  "asOf": "Dec 14 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

@@ -2,7 +2,7 @@
  "ticker": "FLAU",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2287,
+ "totalRows": 2288,
  "headers": [
   "Date",
   "Close",
@@ -2018,6 +2018,13 @@
    "Adj Close": "32.67",
    "Volume": "7400",
    "searchIndex": "2026-12-11 32.66999816894531"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "Close": "31.95",
+   "Adj Close": "31.95",
+   "Volume": "4896",
+   "searchIndex": "2026-12-14 31.950000762939453"
   }
  ]
 }
