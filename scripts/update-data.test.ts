@@ -87,6 +87,7 @@ import {
   totalToAnnualized,
   userAgentFor,
   yahooChartUrl,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 const realFetch = globalThis.fetch;
@@ -198,7 +199,9 @@ describe('controls', () => {
       expect(resolveControls(file(), {}, {}, { USE_SYSTEM_CA: mode }).USE_SYSTEM_CA).toBe(mode.toLowerCase());
     }
   });
+});
 
+describe('controls 2', () => {
   test('config file: keys equal CONTROL_NAMES, string values, scheduled run equals the defaults', async () => {
     const defaults = file();
     expect(Object.keys(defaults).sort()).toEqual([...CONTROL_NAMES].sort());
@@ -239,6 +242,7 @@ describe('controls', () => {
     expect(parseAumRange('large')).toEqual({ min: 10_000_000_000, max: undefined });
     expect(() => parseAumRange('invalid:1B')).toThrow();
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('parsing', () => {
