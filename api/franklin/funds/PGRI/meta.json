@@ -28,33 +28,33 @@
   "net": 0.55
  },
  "nav": {
-  "display": "$24.73",
-  "value": 24.73,
-  "asOfDate": "2026-12-11"
+  "display": "$24.62",
+  "value": 24.62,
+  "asOfDate": "2026-12-14"
  },
  "marketPrice": {
-  "display": "$24.68",
-  "value": 24.68,
-  "asOfDate": "2026-12-11",
+  "display": "$24.45",
+  "value": 24.45,
+  "asOfDate": "2026-12-14",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.20%",
-  "value": -0.2,
-  "asOfDate": "2026-12-11",
+  "display": "-0.69%",
+  "value": -0.69,
+  "asOfDate": "2026-12-14",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$6.18 M",
-  "value": 6180000,
-  "asOfDate": "2026-12-13",
+  "display": "$6.15 M",
+  "value": 6150000,
+  "asOfDate": "2026-12-14",
   "source": "official product page Total Net Assets"
  },
  "yields": {
   "dividendYield": 0.12,
   "dividendYieldText": "0.12%",
-  "dividendYieldKind": "indicated: latest distribution 0.0300 x 1/year / market price 24.68",
+  "dividendYieldKind": "indicated: latest distribution 0.0300 x 1/year / market price 24.45",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
