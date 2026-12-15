@@ -2,7 +2,7 @@
  "ticker": "EZBC",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 734,
+ "totalRows": 735,
  "headers": [
   "Date",
   "Close",
@@ -5147,6 +5147,13 @@
    "Adj Close": "26.84",
    "Volume": "436500",
    "searchIndex": "2026-12-14 26.84000015258789"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "25.93",
+   "Adj Close": "25.93",
+   "Volume": "77041",
+   "searchIndex": "2026-12-15 25.93000030517578"
   }
  ]
 }

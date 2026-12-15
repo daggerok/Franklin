@@ -2,7 +2,7 @@
  "ticker": "DIEM",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2648,
+ "totalRows": 2649,
  "headers": [
   "Date",
   "Close",
@@ -4545,6 +4545,13 @@
    "Adj Close": "37.15",
    "Volume": "13000",
    "searchIndex": "2026-12-14 37.1510009765625"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "36.94",
+   "Adj Close": "36.94",
+   "Volume": "3126",
+   "searchIndex": "2026-12-15 36.94020080566406"
   }
  ]
 }

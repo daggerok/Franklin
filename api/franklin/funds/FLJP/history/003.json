@@ -2,7 +2,7 @@
  "ticker": "FLJP",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2288,
+ "totalRows": 2289,
  "headers": [
   "Date",
   "Close",
@@ -2025,6 +2025,13 @@
    "Adj Close": "37.04",
    "Volume": "1082200",
    "searchIndex": "2026-12-14 37.040000915527344"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "36.82",
+   "Adj Close": "36.82",
+   "Volume": "93676",
+   "searchIndex": "2026-12-15 36.81999969482422"
   }
  ]
 }

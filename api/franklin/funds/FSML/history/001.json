@@ -2,7 +2,7 @@
  "ticker": "FSML",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 252,
+ "totalRows": 253,
  "headers": [
   "Date",
   "Close",
@@ -1773,6 +1773,13 @@
    "Adj Close": "27.28",
    "Volume": "12800",
    "searchIndex": "2026-12-14 27.277000427246094"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "27.28",
+   "Adj Close": "27.28",
+   "Volume": "191",
+   "searchIndex": "2026-12-15 27.27739906311035"
   }
  ]
 }
