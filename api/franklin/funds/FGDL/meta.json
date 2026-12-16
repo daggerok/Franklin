@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/31714/SINGLCLASS/franklin-responsibly-sourced-gold-etf/FGDL",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-14)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-15)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FGDL?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -28,9 +28,9 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$48.97",
-  "value": 48.97,
-  "asOfDate": "2026-12-14"
+  "display": "$49.16",
+  "value": 49.16,
+  "asOfDate": "2026-12-15"
  },
  "marketPrice": {
   "display": "$48.66",
@@ -46,9 +46,9 @@
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$391.79 M",
-  "value": 391790000,
-  "asOfDate": "2026-12-14",
+  "display": "$385.89 M",
+  "value": 385890000,
+  "asOfDate": "2026-12-15",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": -14.67,
-   "ytdText": "-14.67%",
+   "ytd": -14.34,
+   "ytdText": "-14.34%",
    "yr1": -15.07,
    "yr1Text": "-15.07%",
    "yr3": 21,
@@ -113,19 +113,19 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-14",
-  "asOf": "Dec 14 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-14)"
+  "asOfDate": "2026-12-15",
+  "asOf": "Dec 15 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-15)"
  },
  "history": {
-  "totalRows": 1120,
+  "totalRows": 1119,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [
    "./history/001.json",
    "./history/002.json"
   ],
-  "asOf": "Dec 15 2026",
+  "asOf": "Dec 14 2026",
   "source": "Yahoo Finance public chart API"
  }
 }
