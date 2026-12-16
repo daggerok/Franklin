@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/40521/SINGLCLASS/franklin-ethereum-etf/EZET",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-14)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-15)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EZET?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -33,15 +33,15 @@
   "asOfDate": "2026-12-15"
  },
  "marketPrice": {
-  "display": "$10.83",
-  "value": 10.83,
-  "asOfDate": "2026-12-14",
+  "display": "$10.61",
+  "value": 10.61,
+  "asOfDate": "2026-12-15",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.46%",
-  "value": -0.46,
-  "asOfDate": "2026-12-14",
+  "display": "-0.38%",
+  "value": -0.38,
+  "asOfDate": "2026-12-15",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
@@ -113,18 +113,18 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-14",
-  "asOf": "Dec 14 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-14)"
+  "asOfDate": "2026-12-15",
+  "asOf": "Dec 15 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-15)"
  },
  "history": {
-  "totalRows": 602,
+  "totalRows": 604,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 14 2026",
+  "asOf": "Dec 16 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

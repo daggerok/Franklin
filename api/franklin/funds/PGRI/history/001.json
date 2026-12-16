@@ -2,7 +2,7 @@
  "ticker": "PGRI",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 287,
+ "totalRows": 289,
  "headers": [
   "Date",
   "Close",
@@ -2018,6 +2018,20 @@
    "Adj Close": "24.45",
    "Volume": "100",
    "searchIndex": "2026-12-14 24.445999145507812"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "24.08",
+   "Adj Close": "24.08",
+   "Volume": "100",
+   "searchIndex": "2026-12-15 24.075000762939453"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "24.08",
+   "Adj Close": "24.08",
+   "Volume": "63",
+   "searchIndex": "2026-12-16 24.075199127197266"
   }
  ]
 }

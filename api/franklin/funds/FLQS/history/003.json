@@ -2,7 +2,7 @@
  "ticker": "FLQS",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2421,
+ "totalRows": 2423,
  "headers": [
   "Date",
   "Close",
@@ -2956,6 +2956,20 @@
    "Adj Close": "47.29",
    "Volume": "2200",
    "searchIndex": "2026-12-14 47.290000915527344"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "46.53",
+   "Adj Close": "46.53",
+   "Volume": "3500",
+   "searchIndex": "2026-12-15 46.53300094604492"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "46.49",
+   "Adj Close": "46.49",
+   "Volume": "366",
+   "searchIndex": "2026-12-16 46.4900016784668"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FLCB",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1819,
+ "totalRows": 1821,
  "headers": [
   "Date",
   "Close",
@@ -5742,6 +5742,20 @@
    "Adj Close": "20.80",
    "Volume": "1752900",
    "searchIndex": "2026-12-14 20.799999237060547"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "20.83",
+   "Adj Close": "20.83",
+   "Volume": "743000",
+   "searchIndex": "2026-12-15 20.825000762939453"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "20.80",
+   "Adj Close": "20.80",
+   "Volume": "145451",
+   "searchIndex": "2026-12-16 20.799999237060547"
   }
  ]
 }
