@@ -33,15 +33,15 @@
   "asOfDate": "2026-12-15"
  },
  "marketPrice": {
-  "display": "$54.23",
-  "value": 54.23,
-  "asOfDate": "2026-12-14",
+  "display": "$53.63",
+  "value": 53.63,
+  "asOfDate": "2026-12-15",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.06%",
-  "value": 0.06,
-  "asOfDate": "2026-12-14",
+  "display": "0.15%",
+  "value": 0.15,
+  "asOfDate": "2026-12-15",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },

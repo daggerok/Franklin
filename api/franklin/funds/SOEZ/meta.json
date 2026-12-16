@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/47315/SINGLCLASS/franklin-solana-etf/SOEZ",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-14)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-15)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SOEZ?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -33,15 +33,15 @@
   "asOfDate": "2026-12-15"
  },
  "marketPrice": {
-  "display": "$9.76",
-  "value": 9.76,
-  "asOfDate": "2026-12-14",
+  "display": "$9.66",
+  "value": 9.66,
+  "asOfDate": "2026-12-15",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
   "display": "-0.41%",
   "value": -0.41,
-  "asOfDate": "2026-12-14",
+  "asOfDate": "2026-12-15",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
@@ -159,9 +159,9 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-14",
-  "asOf": "Dec 14 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-14)"
+  "asOfDate": "2026-12-15",
+  "asOf": "Dec 15 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-15)"
  },
  "history": {
   "totalRows": 259,
