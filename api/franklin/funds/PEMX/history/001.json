@@ -2,7 +2,7 @@
  "ticker": "PEMX",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 892,
+ "totalRows": 893,
  "headers": [
   "Date",
   "Close",
@@ -6253,6 +6253,13 @@
    "Adj Close": "73.26",
    "Volume": "1600",
    "searchIndex": "2026-12-17 73.26399993896484"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "71.97",
+   "Adj Close": "71.97",
+   "Volume": "72",
+   "searchIndex": "2026-12-18 71.97100067138672"
   }
  ]
 }

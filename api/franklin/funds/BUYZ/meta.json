@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": -12.34,
-   "ytdText": "-12.34%",
+   "ytd": -11.37,
+   "ytdText": "-11.37%",
    "yr1": -12.2,
    "yr1Text": "-12.20%",
    "yr3": 8.76,
@@ -129,14 +129,14 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047381, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 1712,
+  "totalRows": 1713,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [
    "./history/001.json",
    "./history/002.json"
   ],
-  "asOf": "Dec 17 2026",
+  "asOf": "Dec 18 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

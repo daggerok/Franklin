@@ -2,7 +2,7 @@
  "ticker": "FLUD",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1613,
+ "totalRows": 1614,
  "headers": [
   "Date",
   "Close",
@@ -4300,6 +4300,13 @@
    "Adj Close": "24.92",
    "Volume": "66200",
    "searchIndex": "2026-12-17 24.920000076293945"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "24.80",
+   "Adj Close": "24.80",
+   "Volume": "78105",
+   "searchIndex": "2026-12-18 24.799999237060547"
   }
  ]
 }
