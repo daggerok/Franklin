@@ -2,7 +2,7 @@
  "ticker": "EZPZ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 457,
+ "totalRows": 458,
  "headers": [
   "Date",
   "Close",
@@ -3208,6 +3208,13 @@
    "Adj Close": "11.06",
    "Volume": "13800",
    "searchIndex": "2026-12-16 11.0649995803833"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "11.73",
+   "Adj Close": "11.73",
+   "Volume": "24430",
+   "searchIndex": "2026-12-17 11.727299690246582"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "FLCA",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2290,
+ "totalRows": 2291,
  "headers": [
   "Date",
   "Close",
@@ -2039,6 +2039,13 @@
    "Adj Close": "49.77",
    "Volume": "57400",
    "searchIndex": "2026-12-16 49.77000045776367"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "50.48",
+   "Adj Close": "50.48",
+   "Volume": "24342",
+   "searchIndex": "2026-12-17 50.47999954223633"
   }
  ]
 }

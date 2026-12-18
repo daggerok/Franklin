@@ -2,7 +2,7 @@
  "ticker": "XRPZ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 267,
+ "totalRows": 268,
  "headers": [
   "Date",
   "Close",
@@ -1878,6 +1878,13 @@
    "Adj Close": "7.92",
    "Volume": "344800",
    "searchIndex": "2026-12-16 7.920000076293945"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "8.56",
+   "Adj Close": "8.56",
+   "Volume": "520338",
+   "searchIndex": "2026-12-17 8.5600004196167"
   }
  ]
 }
