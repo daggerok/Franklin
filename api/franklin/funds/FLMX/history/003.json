@@ -2,7 +2,7 @@
  "ticker": "FLMX",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2290,
+ "totalRows": 2291,
  "headers": [
   "Date",
   "Close",
@@ -2039,6 +2039,13 @@
    "Adj Close": "33.44",
    "Volume": "18500",
    "searchIndex": "2026-12-16 33.44200134277344"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "33.96",
+   "Adj Close": "33.96",
+   "Volume": "7700",
+   "searchIndex": "2026-12-17 33.96200180053711"
   }
  ]
 }

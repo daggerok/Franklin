@@ -28,9 +28,9 @@
   "net": 0.3
  },
  "nav": {
-  "display": "$23.74",
-  "value": 23.74,
-  "asOfDate": "2026-12-16"
+  "display": "$23.69",
+  "value": 23.69,
+  "asOfDate": "2026-12-17"
  },
  "marketPrice": {
   "display": "$23.76",
@@ -39,11 +39,11 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.08%",
-  "value": 0.08,
-  "asOfDate": "2026-12-16",
+  "display": "0.04%",
+  "value": 0.04,
+  "asOfDate": "2026-12-17",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
   "display": "$2.55 B",
@@ -52,10 +52,10 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 3.96,
-  "dividendYieldText": "3.96%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 16 2026",
-  "dividendYieldAsOfDate": "2026-12-16",
+  "dividendYield": 3.97,
+  "dividendYieldText": "3.97%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 17 2026",
+  "dividendYieldAsOfDate": "2026-12-17",
   "secYield": 4.39,
   "secYieldText": "4.39%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": -0.83,
-   "ytdText": "-0.83%",
+   "ytd": -1.08,
+   "ytdText": "-1.08%",
    "yr1": 0.71,
    "yr1Text": "0.71%",
    "yr3": 4.86,
@@ -669,7 +669,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047366, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2327,
+  "totalRows": 2328,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -677,7 +677,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 16 2026",
+  "asOf": "Dec 17 2026",
   "source": "Yahoo Finance public chart API"
  }
 }
