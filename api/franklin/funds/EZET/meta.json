@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/40521/SINGLCLASS/franklin-ethereum-etf/EZET",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-17)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-18)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EZET?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -113,9 +113,9 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-17",
-  "asOf": "Dec 17 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-17)"
+  "asOfDate": "2026-12-18",
+  "asOf": "Dec 18 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-18)"
  },
  "history": {
   "totalRows": 606,
