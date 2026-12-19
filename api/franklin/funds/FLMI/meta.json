@@ -28,20 +28,20 @@
   "net": 0.3
  },
  "nav": {
-  "display": "$23.69",
-  "value": 23.69,
-  "asOfDate": "2026-12-17"
+  "display": "$23.58",
+  "value": 23.58,
+  "asOfDate": "2026-12-18"
  },
  "marketPrice": {
-  "display": "$23.70",
-  "value": 23.7,
-  "asOfDate": "2026-12-17",
+  "display": "$23.58",
+  "value": 23.58,
+  "asOfDate": "2026-12-18",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.04,
-  "asOfDate": "2026-12-17",
+  "display": "0.00%",
+  "value": 0,
+  "asOfDate": "2026-12-18",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
