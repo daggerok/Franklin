@@ -2,7 +2,7 @@
  "ticker": "EZPZ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 455,
+ "totalRows": 459,
  "headers": [
   "Date",
   "Close",
@@ -3194,6 +3194,34 @@
    "Adj Close": "11.71",
    "Volume": "4700",
    "searchIndex": "2026-12-14 11.710000038146973"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "11.46",
+   "Adj Close": "11.46",
+   "Volume": "46600",
+   "searchIndex": "2026-12-15 11.456999778747559"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "11.06",
+   "Adj Close": "11.06",
+   "Volume": "13800",
+   "searchIndex": "2026-12-16 11.0649995803833"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "11.73",
+   "Adj Close": "11.73",
+   "Volume": "24400",
+   "searchIndex": "2026-12-17 11.72700023651123"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "11.63",
+   "Adj Close": "11.63",
+   "Volume": "12600",
+   "searchIndex": "2026-12-18 11.630000114440918"
   }
  ]
 }

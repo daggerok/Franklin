@@ -28,34 +28,34 @@
   "net": 0.3
  },
  "nav": {
-  "display": "$22.26",
-  "value": 22.26,
-  "asOfDate": "2026-12-15"
+  "display": "$22.13",
+  "value": 22.13,
+  "asOfDate": "2026-12-18"
  },
  "marketPrice": {
-  "display": "$22.32",
-  "value": 22.32,
-  "asOfDate": "2026-12-14",
+  "display": "$22.29",
+  "value": 22.29,
+  "asOfDate": "2026-12-16",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.09%",
-  "value": 0.09,
-  "asOfDate": "2026-12-14",
+  "display": "0.18%",
+  "value": 0.18,
+  "asOfDate": "2026-12-18",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$45.64 M",
-  "value": 45640000,
-  "asOfDate": "2026-12-15",
+  "display": "$45.37 M",
+  "value": 45370000,
+  "asOfDate": "2026-12-20",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 3.9,
-  "dividendYieldText": "3.90%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 15 2026",
-  "dividendYieldAsOfDate": "2026-12-15",
+  "dividendYield": 5.67,
+  "dividendYieldText": "5.67%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 18 2026",
+  "dividendYieldAsOfDate": "2026-12-18",
   "secYield": 4.02,
   "secYieldText": "4.02%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": -2.64,
-   "ytdText": "-2.64%",
+   "ytd": -2.75,
+   "ytdText": "-2.75%",
    "yr1": -0.51,
    "yr1Text": "-0.51%",
    "yr3": 2.94,
@@ -103,6 +103,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 18 2026",
+    "Dividend": "0.1050",
+    "searchIndex": "dec 18 2026 0.105"
+   },
    {
     "Ex-Date": "Dec 1 2026",
     "Dividend": "0.0720",
@@ -644,8 +649,8 @@
     "searchIndex": "nov 30 2017 0.053"
    }
   ],
-  "latestDividend": "0.072",
-  "exDate": "Dec 1 2026"
+  "latestDividend": "0.105",
+  "exDate": "Dec 18 2026"
  },
  "holdings": {
   "totalRows": 66,
@@ -659,7 +664,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047375, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2332,
+  "totalRows": 2336,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -667,7 +672,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 14 2026",
+  "asOf": "Dec 18 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

@@ -2,7 +2,7 @@
  "ticker": "IQM",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1709,
+ "totalRows": 1713,
  "headers": [
   "Date",
   "Close",
@@ -4972,6 +4972,34 @@
    "Adj Close": "78.56",
    "Volume": "1300",
    "searchIndex": "2026-12-14 78.56300354003906"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "78.19",
+   "Adj Close": "78.19",
+   "Volume": "3500",
+   "searchIndex": "2026-12-15 78.18800354003906"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "81.47",
+   "Adj Close": "81.47",
+   "Volume": "900",
+   "searchIndex": "2026-12-16 81.46600341796875"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "86.00",
+   "Adj Close": "86.00",
+   "Volume": "3300",
+   "searchIndex": "2026-12-17 86"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "87.22",
+   "Adj Close": "87.22",
+   "Volume": "1400",
+   "searchIndex": "2026-12-18 87.22000122070312"
   }
  ]
 }

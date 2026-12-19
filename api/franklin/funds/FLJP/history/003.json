@@ -2,7 +2,7 @@
  "ticker": "FLJP",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2288,
+ "totalRows": 2292,
  "headers": [
   "Date",
   "Close",
@@ -2025,6 +2025,34 @@
    "Adj Close": "37.04",
    "Volume": "1082200",
    "searchIndex": "2026-12-14 37.040000915527344"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "36.67",
+   "Adj Close": "36.67",
+   "Volume": "1431600",
+   "searchIndex": "2026-12-15 36.66999816894531"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "36.82",
+   "Adj Close": "36.82",
+   "Volume": "1138700",
+   "searchIndex": "2026-12-16 36.81999969482422"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "38.02",
+   "Adj Close": "38.02",
+   "Volume": "1465000",
+   "searchIndex": "2026-12-17 38.02000045776367"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "37.45",
+   "Adj Close": "37.45",
+   "Volume": "2381300",
+   "searchIndex": "2026-12-18 37.45000076293945"
   }
  ]
 }

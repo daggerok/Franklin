@@ -2,7 +2,7 @@
  "ticker": "PEMX",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 889,
+ "totalRows": 893,
  "headers": [
   "Date",
   "Close",
@@ -6232,6 +6232,34 @@
    "Adj Close": "70.28",
    "Volume": "300",
    "searchIndex": "2026-12-14 70.28399658203125"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "69.11",
+   "Adj Close": "69.11",
+   "Volume": "100",
+   "searchIndex": "2026-12-15 69.11299896240234"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "70.87",
+   "Adj Close": "70.87",
+   "Volume": "300",
+   "searchIndex": "2026-12-16 70.86599731445312"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "73.26",
+   "Adj Close": "73.26",
+   "Volume": "1600",
+   "searchIndex": "2026-12-17 73.26399993896484"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "68.66",
+   "Adj Close": "68.66",
+   "Volume": "1900",
+   "searchIndex": "2026-12-18 68.66400146484375"
   }
  ]
 }

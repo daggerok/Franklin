@@ -28,34 +28,34 @@
   "net": 0.36
  },
  "nav": {
-  "display": "$8.21",
-  "value": 8.21,
-  "asOfDate": "2026-12-15"
+  "display": "$8.16",
+  "value": 8.16,
+  "asOfDate": "2026-12-18"
  },
  "marketPrice": {
   "display": "$8.21",
   "value": 8.21,
-  "asOfDate": "2026-12-15",
+  "asOfDate": "2026-12-17",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
-  "asOfDate": "2026-12-15",
+  "display": "0.25%",
+  "value": 0.25,
+  "asOfDate": "2026-12-18",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$127.94 M",
-  "value": 127940000,
-  "asOfDate": "2026-12-15",
+  "display": "$128.46 M",
+  "value": 128460000.00000001,
+  "asOfDate": "2026-12-20",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 3.83,
-  "dividendYieldText": "3.83%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 15 2026",
-  "dividendYieldAsOfDate": "2026-12-15",
+  "dividendYield": 4.77,
+  "dividendYieldText": "4.77%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 18 2026",
+  "dividendYieldAsOfDate": "2026-12-18",
   "secYield": 4.35,
   "secYieldText": "4.35%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": -1.52,
-   "ytdText": "-1.52%",
+   "ytd": -1.73,
+   "ytdText": "-1.73%",
    "yr1": 0.2,
    "yr1Text": "0.20%",
    "yr3": 3.19,
@@ -184,13 +184,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-041674, report period 2026-08-31)"
  },
  "history": {
-  "totalRows": 275,
+  "totalRows": 279,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 14 2026",
+  "asOf": "Dec 18 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

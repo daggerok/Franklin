@@ -2,7 +2,7 @@
  "ticker": "FSML",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 252,
+ "totalRows": 256,
  "headers": [
   "Date",
   "Close",
@@ -1773,6 +1773,34 @@
    "Adj Close": "27.28",
    "Volume": "12800",
    "searchIndex": "2026-12-14 27.277000427246094"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "26.96",
+   "Adj Close": "26.96",
+   "Volume": "14200",
+   "searchIndex": "2026-12-15 26.959999084472656"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "27.27",
+   "Adj Close": "27.27",
+   "Volume": "9700",
+   "searchIndex": "2026-12-16 27.270000457763672"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "27.83",
+   "Adj Close": "27.83",
+   "Volume": "3400",
+   "searchIndex": "2026-12-17 27.825000762939453"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "27.90",
+   "Adj Close": "27.90",
+   "Volume": "5200",
+   "searchIndex": "2026-12-18 27.895000457763672"
   }
  ]
 }

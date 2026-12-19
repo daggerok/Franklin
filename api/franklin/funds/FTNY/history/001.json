@@ -2,7 +2,7 @@
  "ticker": "FTNY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 285,
+ "totalRows": 289,
  "headers": [
   "Date",
   "Close",
@@ -2004,6 +2004,34 @@
    "Adj Close": "7.44",
    "Volume": "789000",
    "searchIndex": "2026-12-14 7.440000057220459"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "7.41",
+   "Adj Close": "7.41",
+   "Volume": "828300",
+   "searchIndex": "2026-12-15 7.409999847412109"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "7.44",
+   "Adj Close": "7.44",
+   "Volume": "1031600",
+   "searchIndex": "2026-12-16 7.440000057220459"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "7.42",
+   "Adj Close": "7.42",
+   "Volume": "774700",
+   "searchIndex": "2026-12-17 7.420000076293945"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "7.37",
+   "Adj Close": "7.37",
+   "Volume": "792600",
+   "searchIndex": "2026-12-18 7.369999885559082"
   }
  ]
 }

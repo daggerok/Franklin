@@ -2,7 +2,7 @@
  "ticker": "INCE",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2571,
+ "totalRows": 2575,
  "headers": [
   "Date",
   "Close",
@@ -4006,6 +4006,34 @@
    "Adj Close": "65.31",
    "Volume": "22100",
    "searchIndex": "2026-12-14 65.30999755859375"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "64.60",
+   "Adj Close": "64.60",
+   "Volume": "42400",
+   "searchIndex": "2026-12-15 64.5989990234375"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "64.60",
+   "Adj Close": "64.60",
+   "Volume": "37400",
+   "searchIndex": "2026-12-16 64.59500122070312"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "65.46",
+   "Adj Close": "65.46",
+   "Volume": "29800",
+   "searchIndex": "2026-12-17 65.45600128173828"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "66.40",
+   "Adj Close": "66.40",
+   "Volume": "10700",
+   "searchIndex": "2026-12-18 66.39600372314453"
   }
  ]
 }

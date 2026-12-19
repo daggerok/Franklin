@@ -2,7 +2,7 @@
  "ticker": "FTCA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 285,
+ "totalRows": 289,
  "headers": [
   "Date",
   "Close",
@@ -2004,6 +2004,34 @@
    "Adj Close": "6.94",
    "Volume": "7032300",
    "searchIndex": "2026-12-14 6.940000057220459"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "6.93",
+   "Adj Close": "6.93",
+   "Volume": "2938300",
+   "searchIndex": "2026-12-15 6.929999828338623"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "6.95",
+   "Adj Close": "6.95",
+   "Volume": "1487900",
+   "searchIndex": "2026-12-16 6.949999809265137"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "6.92",
+   "Adj Close": "6.92",
+   "Volume": "2827200",
+   "searchIndex": "2026-12-17 6.920000076293945"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "6.90",
+   "Adj Close": "6.90",
+   "Volume": "1598300",
+   "searchIndex": "2026-12-18 6.900000095367432"
   }
  ]
 }

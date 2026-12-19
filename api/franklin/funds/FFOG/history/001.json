@@ -2,7 +2,7 @@
  "ticker": "FFOG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 779,
+ "totalRows": 783,
  "headers": [
   "Date",
   "Close",
@@ -5462,6 +5462,34 @@
    "Adj Close": "42.32",
    "Volume": "36200",
    "searchIndex": "2026-12-14 42.31999969482422"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "42.17",
+   "Adj Close": "42.17",
+   "Volume": "32800",
+   "searchIndex": "2026-12-15 42.16999816894531"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "43.04",
+   "Adj Close": "43.04",
+   "Volume": "51500",
+   "searchIndex": "2026-12-16 43.040000915527344"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "45.08",
+   "Adj Close": "45.08",
+   "Volume": "98100",
+   "searchIndex": "2026-12-17 45.08000183105469"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "45.81",
+   "Adj Close": "45.81",
+   "Volume": "46800",
+   "searchIndex": "2026-12-18 45.810001373291016"
   }
  ]
 }

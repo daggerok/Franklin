@@ -2,7 +2,7 @@
  "ticker": "XRPZ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 265,
+ "totalRows": 269,
  "headers": [
   "Date",
   "Close",
@@ -1864,6 +1864,34 @@
    "Adj Close": "8.25",
    "Volume": "510800",
    "searchIndex": "2026-12-14 8.25"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "8.20",
+   "Adj Close": "8.20",
+   "Volume": "483000",
+   "searchIndex": "2026-12-15 8.199999809265137"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "7.92",
+   "Adj Close": "7.92",
+   "Volume": "344800",
+   "searchIndex": "2026-12-16 7.920000076293945"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "8.56",
+   "Adj Close": "8.56",
+   "Volume": "520300",
+   "searchIndex": "2026-12-17 8.5600004196167"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "8.36",
+   "Adj Close": "8.36",
+   "Volume": "356200",
+   "searchIndex": "2026-12-18 8.359999656677246"
   }
  ]
 }

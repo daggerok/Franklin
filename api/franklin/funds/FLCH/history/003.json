@@ -2,7 +2,7 @@
  "ticker": "FLCH",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2288,
+ "totalRows": 2292,
  "headers": [
   "Date",
   "Close",
@@ -2025,6 +2025,34 @@
    "Adj Close": "18.68",
    "Volume": "55700",
    "searchIndex": "2026-12-14 18.68000030517578"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "18.55",
+   "Adj Close": "18.55",
+   "Volume": "66900",
+   "searchIndex": "2026-12-15 18.549999237060547"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "18.65",
+   "Adj Close": "18.65",
+   "Volume": "81400",
+   "searchIndex": "2026-12-16 18.649999618530273"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "18.72",
+   "Adj Close": "18.72",
+   "Volume": "138500",
+   "searchIndex": "2026-12-17 18.719999313354492"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "18.48",
+   "Adj Close": "18.47",
+   "Volume": "105200",
+   "searchIndex": "2026-12-18 18.475000381469727"
   }
  ]
 }

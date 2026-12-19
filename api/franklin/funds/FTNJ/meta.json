@@ -28,34 +28,34 @@
   "net": 0.36
  },
  "nav": {
-  "display": "$8.36",
-  "value": 8.36,
-  "asOfDate": "2026-12-15"
+  "display": "$8.33",
+  "value": 8.33,
+  "asOfDate": "2026-12-18"
  },
  "marketPrice": {
-  "display": "$8.36",
-  "value": 8.36,
-  "asOfDate": "2026-12-14",
+  "display": "$8.34",
+  "value": 8.34,
+  "asOfDate": "2026-12-18",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.12%",
-  "value": -0.12,
-  "asOfDate": "2026-12-14",
+  "display": "0.12%",
+  "value": 0.12,
+  "asOfDate": "2026-12-18",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$213.06 M",
-  "value": 213060000,
-  "asOfDate": "2026-12-15",
+  "display": "$213.47 M",
+  "value": 213470000,
+  "asOfDate": "2026-12-20",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 3.41,
-  "dividendYieldText": "3.41%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 15 2026",
-  "dividendYieldAsOfDate": "2026-12-15",
+  "dividendYield": 4.28,
+  "dividendYieldText": "4.28%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 18 2026",
+  "dividendYieldAsOfDate": "2026-12-18",
   "secYield": 4.04,
   "secYieldText": "4.04%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -103,6 +103,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 18 2026",
+    "Dividend": "0.0300",
+    "searchIndex": "dec 18 2026 0.03"
+   },
    {
     "Ex-Date": "Dec 1 2026",
     "Dividend": "0.0240",
@@ -169,8 +174,8 @@
     "searchIndex": "dec 1 2025 0.016"
    }
   ],
-  "latestDividend": "0.024",
-  "exDate": "Dec 1 2026"
+  "latestDividend": "0.03",
+  "exDate": "Dec 18 2026"
  },
  "holdings": {
   "totalRows": 158,
@@ -184,13 +189,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-041662, report period 2026-08-31)"
  },
  "history": {
-  "totalRows": 275,
+  "totalRows": 279,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 14 2026",
+  "asOf": "Dec 18 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

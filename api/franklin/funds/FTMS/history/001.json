@@ -2,7 +2,7 @@
  "ticker": "FTMS",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 285,
+ "totalRows": 289,
  "headers": [
   "Date",
   "Close",
@@ -2004,6 +2004,34 @@
    "Adj Close": "9.77",
    "Volume": "1443300",
    "searchIndex": "2026-12-14 9.774999618530273"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "9.78",
+   "Adj Close": "9.78",
+   "Volume": "670300",
+   "searchIndex": "2026-12-15 9.779999732971191"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "9.80",
+   "Adj Close": "9.80",
+   "Volume": "361700",
+   "searchIndex": "2026-12-16 9.800000190734863"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "9.79",
+   "Adj Close": "9.79",
+   "Volume": "210200",
+   "searchIndex": "2026-12-17 9.789999961853027"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "9.76",
+   "Adj Close": "9.76",
+   "Volume": "2061500",
+   "searchIndex": "2026-12-18 9.760000228881836"
   }
  ]
 }

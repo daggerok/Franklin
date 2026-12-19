@@ -2,7 +2,7 @@
  "ticker": "DIEM",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2648,
+ "totalRows": 2652,
  "headers": [
   "Date",
   "Close",
@@ -4545,6 +4545,34 @@
    "Adj Close": "37.15",
    "Volume": "13000",
    "searchIndex": "2026-12-14 37.1510009765625"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "36.68",
+   "Adj Close": "36.68",
+   "Volume": "40400",
+   "searchIndex": "2026-12-15 36.68000030517578"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "37.39",
+   "Adj Close": "37.39",
+   "Volume": "25300",
+   "searchIndex": "2026-12-16 37.38600158691406"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "38.36",
+   "Adj Close": "38.36",
+   "Volume": "98400",
+   "searchIndex": "2026-12-17 38.36000061035156"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "37.68",
+   "Adj Close": "37.68",
+   "Volume": "222000",
+   "searchIndex": "2026-12-18 37.68000030517578"
   }
  ]
 }

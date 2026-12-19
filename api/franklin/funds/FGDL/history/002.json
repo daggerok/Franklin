@@ -2,7 +2,7 @@
  "ticker": "FGDL",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1119,
+ "totalRows": 1123,
  "headers": [
   "Date",
   "Close",
@@ -842,6 +842,34 @@
    "Adj Close": "48.66",
    "Volume": "29500",
    "searchIndex": "2026-12-14 48.65999984741211"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "49.29",
+   "Adj Close": "49.29",
+   "Volume": "54500",
+   "searchIndex": "2026-12-15 49.290000915527344"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "48.67",
+   "Adj Close": "48.67",
+   "Volume": "12500",
+   "searchIndex": "2026-12-16 48.665000915527344"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "49.27",
+   "Adj Close": "49.27",
+   "Volume": "13000",
+   "searchIndex": "2026-12-17 49.26900100708008"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "48.52",
+   "Adj Close": "48.52",
+   "Volume": "18200",
+   "searchIndex": "2026-12-18 48.520999908447266"
   }
  ]
 }

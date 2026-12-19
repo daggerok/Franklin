@@ -28,33 +28,33 @@
   "net": 0.65
  },
  "nav": {
-  "display": "$28.73",
-  "value": 28.73,
-  "asOfDate": "2026-12-15"
+  "display": "$28.96",
+  "value": 28.96,
+  "asOfDate": "2026-12-17"
  },
  "marketPrice": {
-  "display": "$29.05",
-  "value": 29.05,
-  "asOfDate": "2026-12-14",
+  "display": "$28.93",
+  "value": 28.93,
+  "asOfDate": "2026-12-17",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.35%",
-  "value": 0.35,
-  "asOfDate": "2026-12-14",
+  "display": "-0.10%",
+  "value": -0.1,
+  "asOfDate": "2026-12-17",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$1.28 B",
-  "value": 1280000000,
-  "asOfDate": "2026-12-14",
+  "display": "$1.30 B",
+  "value": 1300000000,
+  "asOfDate": "2026-12-16",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 4.91,
-  "dividendYieldText": "4.91%",
-  "dividendYieldKind": "indicated: latest distribution 0.7130 x 2/year / market price 29.05",
+  "dividendYield": 2.14,
+  "dividendYieldText": "2.14%",
+  "dividendYieldKind": "indicated: latest distribution 0.3100 x 2/year / market price 28.93",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": 7.85,
-   "ytdText": "7.85%",
+   "ytd": 8.71,
+   "ytdText": "8.71%",
    "yr1": 10.26,
    "yr1Text": "10.26%",
    "yr3": 10.95,
@@ -103,6 +103,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 18 2026",
+    "Dividend": "0.3100",
+    "searchIndex": "dec 18 2026 0.31"
+   },
    {
     "Ex-Date": "Dec 19 2025",
     "Dividend": "0.7130",
@@ -144,8 +149,8 @@
     "searchIndex": "jun 11 2020 0.051"
    }
   ],
-  "latestDividend": "0.713",
-  "exDate": "Dec 19 2025"
+  "latestDividend": "0.31",
+  "exDate": "Dec 18 2026"
  },
  "holdings": {
   "totalRows": 310,
@@ -160,14 +165,14 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047332, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 1753,
+  "totalRows": 1757,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [
    "./history/001.json",
    "./history/002.json"
   ],
-  "asOf": "Dec 14 2026",
+  "asOf": "Dec 18 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

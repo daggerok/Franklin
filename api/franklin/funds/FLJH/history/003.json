@@ -2,7 +2,7 @@
  "ticker": "FLJH",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2288,
+ "totalRows": 2292,
  "headers": [
   "Date",
   "Close",
@@ -2025,6 +2025,34 @@
    "Adj Close": "42.91",
    "Volume": "25900",
    "searchIndex": "2026-12-14 42.909000396728516"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "42.44",
+   "Adj Close": "42.44",
+   "Volume": "25600",
+   "searchIndex": "2026-12-15 42.43600082397461"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "42.78",
+   "Adj Close": "42.78",
+   "Volume": "38200",
+   "searchIndex": "2026-12-16 42.77799987792969"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "43.97",
+   "Adj Close": "43.97",
+   "Volume": "33800",
+   "searchIndex": "2026-12-17 43.96500015258789"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "42.16",
+   "Adj Close": "42.16",
+   "Volume": "36300",
+   "searchIndex": "2026-12-18 42.15999984741211"
   }
  ]
 }

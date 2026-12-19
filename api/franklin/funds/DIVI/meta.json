@@ -28,34 +28,34 @@
   "net": 0.09
  },
  "nav": {
-  "display": "$40.17",
-  "value": 40.17,
-  "asOfDate": "2026-12-14"
+  "display": "$39.73",
+  "value": 39.73,
+  "asOfDate": "2026-12-17"
  },
  "marketPrice": {
-  "display": "$39.96",
-  "value": 39.96,
-  "asOfDate": "2026-12-14",
+  "display": "$40.07",
+  "value": 40.07,
+  "asOfDate": "2026-12-17",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.52%",
-  "value": -0.52,
-  "asOfDate": "2026-12-14",
+  "display": "0.86%",
+  "value": 0.86,
+  "asOfDate": "2026-12-17",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$2.54 B",
-  "value": 2540000000,
-  "asOfDate": "2026-12-14",
+  "display": "$2.52 B",
+  "value": 2520000000,
+  "asOfDate": "2026-12-17",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 1.06,
-  "dividendYieldText": "1.06%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 14 2026",
-  "dividendYieldAsOfDate": "2026-12-14",
+  "dividendYield": 1.08,
+  "dividendYieldText": "1.08%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 17 2026",
+  "dividendYieldAsOfDate": "2026-12-17",
   "secYield": 3.12,
   "secYieldText": "3.12%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -103,6 +103,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 18 2026",
+    "Dividend": "0.4090",
+    "searchIndex": "dec 18 2026 0.409"
+   },
    {
     "Ex-Date": "Sep 18 2026",
     "Dividend": "0.2140",
@@ -249,8 +254,8 @@
     "searchIndex": "dec 20 2016 2.715"
    }
   ],
-  "latestDividend": "0.214",
-  "exDate": "Sep 18 2026"
+  "latestDividend": "0.409",
+  "exDate": "Dec 18 2026"
  },
  "holdings": {
   "totalRows": 418,
@@ -265,7 +270,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047368, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2648,
+  "totalRows": 2652,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -273,7 +278,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 14 2026",
+  "asOf": "Dec 18 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

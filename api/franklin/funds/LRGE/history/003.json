@@ -2,7 +2,7 @@
  "ticker": "LRGE",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2399,
+ "totalRows": 2403,
  "headers": [
   "Date",
   "Close",
@@ -2802,6 +2802,34 @@
    "Adj Close": "78.19",
    "Volume": "21100",
    "searchIndex": "2026-12-14 78.19200134277344"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "77.58",
+   "Adj Close": "77.58",
+   "Volume": "20300",
+   "searchIndex": "2026-12-15 77.58100128173828"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "79.36",
+   "Adj Close": "79.36",
+   "Volume": "33000",
+   "searchIndex": "2026-12-16 79.35700225830078"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "82.55",
+   "Adj Close": "82.55",
+   "Volume": "17000",
+   "searchIndex": "2026-12-17 82.55000305175781"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "84.03",
+   "Adj Close": "84.03",
+   "Volume": "12200",
+   "searchIndex": "2026-12-18 84.0250015258789"
   }
  ]
 }

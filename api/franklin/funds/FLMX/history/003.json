@@ -2,7 +2,7 @@
  "ticker": "FLMX",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2288,
+ "totalRows": 2292,
  "headers": [
   "Date",
   "Close",
@@ -2025,6 +2025,34 @@
    "Adj Close": "34.05",
    "Volume": "6500",
    "searchIndex": "2026-12-14 34.04999923706055"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "33.86",
+   "Adj Close": "33.86",
+   "Volume": "101600",
+   "searchIndex": "2026-12-15 33.86000061035156"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "33.44",
+   "Adj Close": "33.44",
+   "Volume": "18500",
+   "searchIndex": "2026-12-16 33.44200134277344"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "33.96",
+   "Adj Close": "33.96",
+   "Volume": "7700",
+   "searchIndex": "2026-12-17 33.96200180053711"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "33.58",
+   "Adj Close": "33.58",
+   "Volume": "4400",
+   "searchIndex": "2026-12-18 33.58000183105469"
   }
  ]
 }
