@@ -52,10 +52,10 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 1.08,
-  "dividendYieldText": "1.08%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 17 2026",
-  "dividendYieldAsOfDate": "2026-12-17",
+  "dividendYield": 1.74,
+  "dividendYieldText": "1.74%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 18 2026",
+  "dividendYieldAsOfDate": "2026-12-18",
   "secYield": 1.26,
   "secYieldText": "1.26%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -103,6 +103,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 18 2026",
+    "Dividend": "0.3170",
+    "searchIndex": "dec 18 2026 0.317"
+   },
    {
     "Ex-Date": "Sep 18 2026",
     "Dividend": "0.1940",
@@ -299,8 +304,8 @@
     "searchIndex": "jun 20 2017 0.007"
    }
   ],
-  "latestDividend": "0.194",
-  "exDate": "Sep 18 2026"
+  "latestDividend": "0.317",
+  "exDate": "Dec 18 2026"
  },
  "holdings": {
   "totalRows": 218,

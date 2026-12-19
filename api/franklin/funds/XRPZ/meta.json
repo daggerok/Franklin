@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/47318/SINGLCLASS/franklin-xrp-etf/XRPZ",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-14)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-18)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/XRPZ?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -28,27 +28,27 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$8.52",
-  "value": 8.52,
-  "asOfDate": "2026-12-17"
+  "display": "$8.35",
+  "value": 8.35,
+  "asOfDate": "2026-12-18"
  },
  "marketPrice": {
-  "display": "$8.25",
-  "value": 8.25,
-  "asOfDate": "2026-12-14",
+  "display": "$8.36",
+  "value": 8.36,
+  "asOfDate": "2026-12-18",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.47%",
-  "value": 0.47,
-  "asOfDate": "2026-12-17",
+  "display": "0.12%",
+  "value": 0.12,
+  "asOfDate": "2026-12-18",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$238.25 M",
-  "value": 238250000,
-  "asOfDate": "2026-12-17",
+  "display": "$233.32 M",
+  "value": 233320000,
+  "asOfDate": "2026-12-20",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -113,9 +113,9 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-14",
-  "asOf": "Dec 14 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-14)"
+  "asOfDate": "2026-12-18",
+  "asOf": "Dec 18 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-18)"
  },
  "history": {
   "totalRows": 269,

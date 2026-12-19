@@ -28,9 +28,9 @@
   "net": 0.45
  },
  "nav": {
-  "display": "$22.56",
-  "value": 22.56,
-  "asOfDate": "2026-12-17"
+  "display": "$22.42",
+  "value": 22.42,
+  "asOfDate": "2026-12-18"
  },
  "marketPrice": {
   "display": "$22.61",
@@ -39,23 +39,23 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.22%",
-  "value": 0.22,
-  "asOfDate": "2026-12-17",
+  "display": "-0.04%",
+  "value": -0.04,
+  "asOfDate": "2026-12-18",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$763.68 M",
-  "value": 763680000,
-  "asOfDate": "2026-12-17",
+  "display": "$758.77 M",
+  "value": 758770000,
+  "asOfDate": "2026-12-20",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 6.65,
-  "dividendYieldText": "6.65%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 17 2026",
-  "dividendYieldAsOfDate": "2026-12-17",
+  "dividendYield": 8.68,
+  "dividendYieldText": "8.68%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 18 2026",
+  "dividendYieldAsOfDate": "2026-12-18",
   "secYield": 7.43,
   "secYieldText": "7.43%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": 3.27,
-   "ytdText": "3.27%",
+   "ytd": 3.38,
+   "ytdText": "3.38%",
    "yr1": 3.43,
    "yr1Text": "3.43%",
    "yr3": 5.79,
@@ -103,6 +103,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 18 2026",
+    "Dividend": "0.1620",
+    "searchIndex": "dec 18 2026 0.162"
+   },
    {
     "Ex-Date": "Dec 1 2026",
     "Dividend": "0.1250",
@@ -609,8 +614,8 @@
     "searchIndex": "jun 29 2018 0.018"
    }
   ],
-  "latestDividend": "0.125",
-  "exDate": "Dec 1 2026"
+  "latestDividend": "0.162",
+  "exDate": "Dec 18 2026"
  },
  "holdings": {
   "totalRows": 303,

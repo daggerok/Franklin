@@ -52,9 +52,9 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 4.93,
-  "dividendYieldText": "4.93%",
-  "dividendYieldKind": "indicated: latest distribution 0.7130 x 2/year / market price 28.93",
+  "dividendYield": 2.14,
+  "dividendYieldText": "2.14%",
+  "dividendYieldKind": "indicated: latest distribution 0.3100 x 2/year / market price 28.93",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -104,6 +104,11 @@
   ],
   "rows": [
    {
+    "Ex-Date": "Dec 18 2026",
+    "Dividend": "0.3100",
+    "searchIndex": "dec 18 2026 0.31"
+   },
+   {
     "Ex-Date": "Dec 19 2025",
     "Dividend": "0.7130",
     "searchIndex": "dec 19 2025 0.713"
@@ -144,8 +149,8 @@
     "searchIndex": "jun 11 2020 0.051"
    }
   ],
-  "latestDividend": "0.713",
-  "exDate": "Dec 19 2025"
+  "latestDividend": "0.31",
+  "exDate": "Dec 18 2026"
  },
  "holdings": {
   "totalRows": 310,

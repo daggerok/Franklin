@@ -28,34 +28,34 @@
   "net": 0.4
  },
  "nav": {
-  "display": "$23.17",
-  "value": 23.17,
-  "asOfDate": "2026-12-17"
+  "display": "$23.06",
+  "value": 23.06,
+  "asOfDate": "2026-12-18"
  },
  "marketPrice": {
-  "display": "$23.14",
-  "value": 23.14,
-  "asOfDate": "2026-12-15",
+  "display": "$23.05",
+  "value": 23.05,
+  "asOfDate": "2026-12-18",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.04,
-  "asOfDate": "2026-12-17",
+  "display": "-0.04%",
+  "value": -0.04,
+  "asOfDate": "2026-12-18",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$1.25 B",
-  "value": 1250000000,
-  "asOfDate": "2026-12-07",
+  "display": "$1.24 B",
+  "value": 1240000000,
+  "asOfDate": "2026-12-20",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 6.36,
-  "dividendYieldText": "6.36%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 17 2026",
-  "dividendYieldAsOfDate": "2026-12-17",
+  "dividendYield": 8.39,
+  "dividendYieldText": "8.39%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 18 2026",
+  "dividendYieldAsOfDate": "2026-12-18",
   "secYield": 7.55,
   "secYieldText": "7.55%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -103,6 +103,11 @@
    "Dividend"
   ],
   "rows": [
+   {
+    "Ex-Date": "Dec 18 2026",
+    "Dividend": "0.1610",
+    "searchIndex": "dec 18 2026 0.161"
+   },
    {
     "Ex-Date": "Dec 1 2026",
     "Dividend": "0.1230",
@@ -604,8 +609,8 @@
     "searchIndex": "jun 29 2018 0.111"
    }
   ],
-  "latestDividend": "0.123",
-  "exDate": "Dec 1 2026"
+  "latestDividend": "0.161",
+  "exDate": "Dec 18 2026"
  },
  "holdings": {
   "totalRows": 285,
