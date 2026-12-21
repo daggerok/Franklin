@@ -2,7 +2,7 @@
  "ticker": "FLQL",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2425,
+ "totalRows": 2426,
  "headers": [
   "Date",
   "Close",
@@ -2984,6 +2984,13 @@
    "Adj Close": "72.86",
    "Volume": "443900",
    "searchIndex": "2026-12-18 72.86000061035156"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "73.31",
+   "Adj Close": "73.31",
+   "Volume": "85384",
+   "searchIndex": "2026-12-21 73.30999755859375"
   }
  ]
 }

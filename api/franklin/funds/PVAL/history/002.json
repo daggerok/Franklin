@@ -2,7 +2,7 @@
  "ticker": "PVAL",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1399,
+ "totalRows": 1400,
  "headers": [
   "Date",
   "Close",
@@ -2802,6 +2802,13 @@
    "Adj Close": "52.46",
    "Volume": "2297900",
    "searchIndex": "2026-12-18 52.459999084472656"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "52.87",
+   "Adj Close": "52.87",
+   "Volume": "2514226",
+   "searchIndex": "2026-12-21 52.869998931884766"
   }
  ]
 }
