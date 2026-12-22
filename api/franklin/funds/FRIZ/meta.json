@@ -28,9 +28,9 @@
   "net": 0.49
  },
  "nav": {
-  "display": "$26.96",
-  "value": 26.96,
-  "asOfDate": "2026-12-18"
+  "display": "$27.11",
+  "value": 27.11,
+  "asOfDate": "2026-12-21"
  },
  "marketPrice": {
   "display": "$26.78",
@@ -39,23 +39,23 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.67%",
-  "value": -0.67,
-  "asOfDate": "2026-12-18",
+  "display": "0.00%",
+  "value": 0,
+  "asOfDate": "2026-12-21",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$119.97 M",
-  "value": 119970000,
-  "asOfDate": "2026-12-20",
+  "display": "$120.66 M",
+  "value": 120660000,
+  "asOfDate": "2026-12-21",
   "source": "official product page Total Net Assets"
  },
  "yields": {
   "dividendYield": 0.99,
   "dividendYieldText": "0.99%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 18 2026",
-  "dividendYieldAsOfDate": "2026-12-18",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 21 2026",
+  "dividendYieldAsOfDate": "2026-12-21",
   "secYield": 1.11,
   "secYieldText": "1.11%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": 5.36,
-   "ytdText": "5.36%",
+   "ytd": 6.9,
+   "ytdText": "6.90%",
    "yr1": 7.74,
    "yr1Text": "7.74%",
    "yr3": null,
@@ -144,13 +144,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047378, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 328,
+  "totalRows": 329,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 18 2026",
+  "asOf": "Dec 21 2026",
   "source": "Yahoo Finance public chart API"
  }
 }
