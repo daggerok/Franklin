@@ -28,34 +28,34 @@
   "net": 0.6
  },
  "nav": {
-  "display": "$50.24",
-  "value": 50.24,
-  "asOfDate": "2026-12-21"
+  "display": "$50.12",
+  "value": 50.12,
+  "asOfDate": "2026-12-22"
  },
  "marketPrice": {
-  "display": "$50.24",
-  "value": 50.24,
-  "asOfDate": "2026-12-21",
+  "display": "$50.14",
+  "value": 50.14,
+  "asOfDate": "2026-12-22",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
-  "asOfDate": "2026-12-21",
+  "display": "0.04%",
+  "value": 0.04,
+  "asOfDate": "2026-12-22",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$45.21 M",
-  "value": 45210000,
-  "asOfDate": "2026-12-21",
+  "display": "$45.11 M",
+  "value": 45110000,
+  "asOfDate": "2026-12-22",
   "source": "official product page Total Net Assets"
  },
  "yields": {
   "dividendYield": 0.8,
   "dividendYieldText": "0.80%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 21 2026",
-  "dividendYieldAsOfDate": "2026-12-21",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 22 2026",
+  "dividendYieldAsOfDate": "2026-12-22",
   "secYield": 1.03,
   "secYieldText": "1.03%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -290,7 +290,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-046513, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2375,
+  "totalRows": 2374,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -298,7 +298,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 22 2026",
+  "asOf": "Dec 21 2026",
   "source": "Yahoo Finance public chart API"
  }
 }
