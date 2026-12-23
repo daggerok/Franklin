@@ -52,9 +52,9 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 2.22,
-  "dividendYieldText": "2.22%",
-  "dividendYieldKind": "indicated: latest distribution 0.3100 x 2/year / market price 27.93",
+  "dividendYield": 1.11,
+  "dividendYieldText": "1.11%",
+  "dividendYieldKind": "indicated: latest distribution 0.3100 x 1/year / market price 27.93",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -95,9 +95,9 @@
   }
  },
  "distributions": {
-  "frequency": "Semi-annually",
-  "frequencyCode": "06 - Semi-annually",
-  "paymentsPerYear": 2,
+  "frequency": "Annually",
+  "frequencyCode": "12 - Annually",
+  "paymentsPerYear": 1,
   "headers": [
    "Ex-Date",
    "Dividend"
