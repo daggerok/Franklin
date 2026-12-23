@@ -30,31 +30,31 @@
  "nav": {
   "display": "$23.49",
   "value": 23.49,
-  "asOfDate": "2026-12-21"
+  "asOfDate": "2026-12-22"
  },
  "marketPrice": {
-  "display": "$23.51",
-  "value": 23.51,
-  "asOfDate": "2026-12-21",
+  "display": "$23.56",
+  "value": 23.56,
+  "asOfDate": "2026-12-22",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.09%",
-  "value": 0.09,
-  "asOfDate": "2026-12-21",
+  "display": "0.30%",
+  "value": 0.3,
+  "asOfDate": "2026-12-22",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$98.65 M",
-  "value": 98650000,
-  "asOfDate": "2026-12-21",
+  "display": "$98.64 M",
+  "value": 98640000,
+  "asOfDate": "2026-12-22",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 3.14,
-  "dividendYieldText": "3.14%",
-  "dividendYieldKind": "indicated: latest distribution 0.3690 x 2/year / market price 23.51",
+  "dividendYield": 3.13,
+  "dividendYieldText": "3.13%",
+  "dividendYieldKind": "indicated: latest distribution 0.3690 x 2/year / market price 23.56",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -222,7 +222,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 22 2026",
+  "asOf": "Dec 23 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

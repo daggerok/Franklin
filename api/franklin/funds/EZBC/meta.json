@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/39639/SINGLCLASS/franklin-bitcoin-etf/EZBC",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-21)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-22)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EZBC?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -28,27 +28,27 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$25.77",
-  "value": 25.77,
-  "asOfDate": "2026-12-21"
+  "display": "$26.62",
+  "value": 26.62,
+  "asOfDate": "2026-12-22"
  },
  "marketPrice": {
-  "display": "$25.77",
-  "value": 25.77,
-  "asOfDate": "2026-12-21",
+  "display": "$27.13",
+  "value": 27.13,
+  "asOfDate": "2026-12-22",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
-  "asOfDate": "2026-12-21",
+  "display": "1.92%",
+  "value": 1.92,
+  "asOfDate": "2026-12-22",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$240.97 M",
-  "value": 240970000,
-  "asOfDate": "2026-12-21",
+  "display": "$248.87 M",
+  "value": 248870000,
+  "asOfDate": "2026-12-22",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -113,18 +113,18 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-21",
-  "asOf": "Dec 21 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-21)"
+  "asOfDate": "2026-12-22",
+  "asOf": "Dec 22 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-22)"
  },
  "history": {
-  "totalRows": 739,
+  "totalRows": 740,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 21 2026",
+  "asOf": "Dec 23 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

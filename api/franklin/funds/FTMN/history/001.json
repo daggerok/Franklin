@@ -2,7 +2,7 @@
  "ticker": "FTMN",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 280,
+ "totalRows": 281,
  "headers": [
   "Date",
   "Close",
@@ -1969,6 +1969,13 @@
    "Adj Close": "8.23",
    "Volume": "422600",
    "searchIndex": "2026-12-21 8.229999542236328"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "Close": "8.17",
+   "Adj Close": "8.17",
+   "Volume": "293537",
+   "searchIndex": "2026-12-23 8.169599533081055"
   }
  ]
 }
