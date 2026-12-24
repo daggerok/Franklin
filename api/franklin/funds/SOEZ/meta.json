@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/47315/SINGLCLASS/franklin-solana-etf/SOEZ",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-22)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-23)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SOEZ?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -28,33 +28,33 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$10.13",
-  "value": 10.13,
-  "asOfDate": "2026-12-22"
+  "display": "$10.24",
+  "value": 10.24,
+  "asOfDate": "2026-12-23"
  },
  "marketPrice": {
-  "display": "$10.31",
-  "value": 10.31,
-  "asOfDate": "2026-12-22",
+  "display": "$10.23",
+  "value": 10.23,
+  "asOfDate": "2026-12-23",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "1.78%",
-  "value": 1.78,
-  "asOfDate": "2026-12-22",
+  "display": "-0.10%",
+  "value": -0.1,
+  "asOfDate": "2026-12-23",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$8.10 M",
-  "value": 8100000,
-  "asOfDate": "2026-12-22",
+  "display": "$8.19 M",
+  "value": 8189999.999999999,
+  "asOfDate": "2026-12-23",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 6.52,
-  "dividendYieldText": "6.52%",
-  "dividendYieldKind": "indicated: latest distribution 0.0560 x 12/year / market price 10.31",
+  "dividendYield": 4.74,
+  "dividendYieldText": "4.74%",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -159,12 +159,12 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-22",
-  "asOf": "Dec 22 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-22)"
+  "asOfDate": "2026-12-23",
+  "asOf": "Dec 23 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-23)"
  },
  "history": {
-  "totalRows": 265,
+  "totalRows": 266,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [

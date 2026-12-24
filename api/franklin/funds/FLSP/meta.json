@@ -54,7 +54,7 @@
  "yields": {
   "dividendYield": 1.11,
   "dividendYieldText": "1.11%",
-  "dividendYieldKind": "indicated: latest distribution 0.3100 x 1/year / market price 27.93",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -95,9 +95,9 @@
   }
  },
  "distributions": {
-  "frequency": "Annually",
-  "frequencyCode": "12 - Annually",
-  "paymentsPerYear": 1,
+  "frequency": "Semi-annually",
+  "frequencyCode": "06 - Semi-annually",
+  "paymentsPerYear": 2,
   "headers": [
    "Ex-Date",
    "Dividend"
@@ -165,7 +165,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047332, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 1759,
+  "totalRows": 1760,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [

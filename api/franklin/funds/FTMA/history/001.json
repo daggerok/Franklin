@@ -2,7 +2,7 @@
  "ticker": "FTMA",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 280,
+ "totalRows": 281,
  "headers": [
   "Date",
   "Close",
@@ -1964,10 +1964,17 @@
    "searchIndex": "2026-12-21 8.5600004196167"
   },
   {
+   "Date": "Dec 22 2026",
+   "Close": "8.47",
+   "Adj Close": "8.47",
+   "Volume": "1006300",
+   "searchIndex": "2026-12-22 8.470000267028809"
+  },
+  {
    "Date": "Dec 23 2026",
    "Close": "8.51",
    "Adj Close": "8.51",
-   "Volume": "723464",
+   "Volume": "723500",
    "searchIndex": "2026-12-23 8.510000228881836"
   }
  ]

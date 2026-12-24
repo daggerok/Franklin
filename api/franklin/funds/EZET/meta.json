@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/40521/SINGLCLASS/franklin-ethereum-etf/EZET",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-18)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-23)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EZET?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -28,27 +28,27 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$11.12",
-  "value": 11.12,
-  "asOfDate": "2026-12-21"
+  "display": "$11.49",
+  "value": 11.49,
+  "asOfDate": "2026-12-23"
  },
  "marketPrice": {
-  "display": "$11.36",
-  "value": 11.36,
-  "asOfDate": "2026-12-18",
+  "display": "$11.51",
+  "value": 11.51,
+  "asOfDate": "2026-12-23",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
-  "asOfDate": "2026-12-21",
+  "display": "0.17%",
+  "value": 0.17,
+  "asOfDate": "2026-12-23",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$28.92 M",
-  "value": 28920000,
-  "asOfDate": "2026-12-21",
+  "display": "$29.88 M",
+  "value": 29880000,
+  "asOfDate": "2026-12-23",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -113,12 +113,12 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-18",
-  "asOf": "Dec 18 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-18)"
+  "asOfDate": "2026-12-23",
+  "asOf": "Dec 23 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-23)"
  },
  "history": {
-  "totalRows": 608,
+  "totalRows": 609,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [

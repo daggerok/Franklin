@@ -52,9 +52,9 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 1.28,
-  "dividendYieldText": "1.28%",
-  "dividendYieldKind": "indicated: latest distribution 0.1980 x 2/year / market price 30.85",
+  "dividendYield": 0.64,
+  "dividendYieldText": "0.64%",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -210,7 +210,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047357, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2230,
+  "totalRows": 2231,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [

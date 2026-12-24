@@ -2,7 +2,7 @@
  "ticker": "FTMS",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 291,
+ "totalRows": 292,
  "headers": [
   "Date",
   "Close",
@@ -2041,10 +2041,17 @@
    "searchIndex": "2026-12-21 9.760000228881836"
   },
   {
+   "Date": "Dec 22 2026",
+   "Close": "9.74",
+   "Adj Close": "9.74",
+   "Volume": "705800",
+   "searchIndex": "2026-12-22 9.739999771118164"
+  },
+  {
    "Date": "Dec 23 2026",
    "Close": "9.74",
    "Adj Close": "9.74",
-   "Volume": "342688",
+   "Volume": "342700",
    "searchIndex": "2026-12-23 9.739999771118164"
   }
  ]

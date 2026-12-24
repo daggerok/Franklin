@@ -2,7 +2,7 @@
  "ticker": "USPX",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2654,
+ "totalRows": 2655,
  "headers": [
   "Date",
   "Close",
@@ -4582,10 +4582,17 @@
    "searchIndex": "2026-12-21 63.959999084472656"
   },
   {
+   "Date": "Dec 22 2026",
+   "Close": "63.65",
+   "Adj Close": "63.65",
+   "Volume": "72900",
+   "searchIndex": "2026-12-22 63.650001525878906"
+  },
+  {
    "Date": "Dec 23 2026",
    "Close": "64.19",
    "Adj Close": "64.19",
-   "Volume": "45262",
+   "Volume": "45300",
    "searchIndex": "2026-12-23 64.19000244140625"
   }
  ]

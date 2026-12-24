@@ -28,33 +28,33 @@
   "net": 0.45
  },
  "nav": {
-  "display": "$27.82",
-  "value": 27.82,
-  "asOfDate": "2026-12-22"
+  "display": "$27.92",
+  "value": 27.92,
+  "asOfDate": "2026-12-23"
  },
  "marketPrice": {
-  "display": "$27.85",
-  "value": 27.85,
-  "asOfDate": "2026-12-22",
+  "display": "$27.96",
+  "value": 27.96,
+  "asOfDate": "2026-12-23",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.11%",
-  "value": 0.11,
-  "asOfDate": "2026-12-22",
+  "display": "0.14%",
+  "value": 0.14,
+  "asOfDate": "2026-12-23",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$158.55 M",
-  "value": 158550000,
-  "asOfDate": "2026-12-22",
+  "display": "$159.16 M",
+  "value": 159160000,
+  "asOfDate": "2026-12-23",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 0.42,
-  "dividendYieldText": "0.42%",
-  "dividendYieldKind": "indicated: latest distribution 0.0290 x 4/year / market price 27.85",
+  "dividendYield": 0.53,
+  "dividendYieldText": "0.53%",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -140,7 +140,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047364, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 258,
+  "totalRows": 259,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
