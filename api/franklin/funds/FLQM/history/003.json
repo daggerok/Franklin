@@ -2,7 +2,7 @@
  "ticker": "FLQM",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2428,
+ "totalRows": 2429,
  "headers": [
   "Date",
   "Close",
@@ -3005,6 +3005,13 @@
    "Adj Close": "60.18",
    "Volume": "69800",
    "searchIndex": "2026-12-23 60.18000030517578"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "60.82",
+   "Adj Close": "60.82",
+   "Volume": "56365",
+   "searchIndex": "2026-12-24 60.81999969482422"
   }
  ]
 }

@@ -65,8 +65,8 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": 0.24,
-   "ytdText": "0.24%",
+   "ytd": -1.32,
+   "ytdText": "-1.32%",
    "yr1": -6.37,
    "yr1Text": "-6.37%",
    "yr3": 20.25,
@@ -95,9 +95,9 @@
   }
  },
  "distributions": {
-  "frequency": "Annually",
-  "frequencyCode": "12 - Annually",
-  "paymentsPerYear": 1,
+  "frequency": "Semi-annually",
+  "frequencyCode": "06 - Semi-annually",
+  "paymentsPerYear": 2,
   "headers": [
    "Ex-Date",
    "Dividend"
@@ -129,14 +129,14 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047372, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 1716,
+  "totalRows": 1717,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [
    "./history/001.json",
    "./history/002.json"
   ],
-  "asOf": "Dec 23 2026",
+  "asOf": "Dec 24 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

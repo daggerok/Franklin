@@ -2,7 +2,7 @@
  "ticker": "UDIV",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2655,
+ "totalRows": 2656,
  "headers": [
   "Date",
   "Close",
@@ -4594,6 +4594,13 @@
    "Adj Close": "58.50",
    "Volume": "4100",
    "searchIndex": "2026-12-23 58.50299835205078"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "58.91",
+   "Adj Close": "58.91",
+   "Volume": "5983",
+   "searchIndex": "2026-12-24 58.9114990234375"
   }
  ]
 }

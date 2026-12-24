@@ -2,7 +2,7 @@
  "ticker": "PGRO",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1402,
+ "totalRows": 1403,
  "headers": [
   "Date",
   "Close",
@@ -2823,6 +2823,13 @@
    "Adj Close": "44.58",
    "Volume": "24100",
    "searchIndex": "2026-12-23 44.58000183105469"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "44.83",
+   "Adj Close": "44.83",
+   "Volume": "4495",
+   "searchIndex": "2026-12-24 44.833499908447266"
   }
  ]
 }

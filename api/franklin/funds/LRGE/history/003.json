@@ -2,7 +2,7 @@
  "ticker": "LRGE",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2406,
+ "totalRows": 2407,
  "headers": [
   "Date",
   "Close",
@@ -2851,6 +2851,13 @@
    "Adj Close": "84.46",
    "Volume": "9000",
    "searchIndex": "2026-12-23 84.45999908447266"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "85.05",
+   "Adj Close": "85.05",
+   "Volume": "2103",
+   "searchIndex": "2026-12-24 85.05000305175781"
   }
  ]
 }
