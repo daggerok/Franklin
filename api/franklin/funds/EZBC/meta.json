@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/39639/SINGLCLASS/franklin-bitcoin-etf/EZBC",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-22)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-23)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EZBC?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -28,27 +28,27 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$26.62",
-  "value": 26.62,
-  "asOfDate": "2026-12-22"
+  "display": "$27.21",
+  "value": 27.21,
+  "asOfDate": "2026-12-23"
  },
  "marketPrice": {
-  "display": "$27.13",
-  "value": 27.13,
-  "asOfDate": "2026-12-22",
+  "display": "$27.22",
+  "value": 27.22,
+  "asOfDate": "2026-12-23",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "1.92%",
-  "value": 1.92,
-  "asOfDate": "2026-12-22",
+  "display": "0.04%",
+  "value": 0.04,
+  "asOfDate": "2026-12-23",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$248.87 M",
-  "value": 248870000,
-  "asOfDate": "2026-12-22",
+  "display": "$240.77 M",
+  "value": 240770000,
+  "asOfDate": "2026-12-23",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -113,9 +113,9 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-22",
-  "asOf": "Dec 22 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-22)"
+  "asOfDate": "2026-12-23",
+  "asOf": "Dec 23 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-23)"
  },
  "history": {
   "totalRows": 742,
