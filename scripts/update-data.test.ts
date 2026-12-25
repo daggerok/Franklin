@@ -9,7 +9,9 @@ import {
   CLOSED_FUNDS,
   CONTROL_NAMES,
   HOLDINGS_GUARD_RELAX,
+  closePriceDate,
   closedFund,
+  publishedYtdDate,
   keptAdjClose,
   PREMIUM_COMPUTED_SOURCE,
   asOfFromKind,
@@ -340,6 +342,27 @@ SEC 30-Day Yield 2.09%
     expect(parseProductPage('# BUYZ  Franklin Disruptive Commerce ETF\n### Average Annual Total Returns  As of 08/31/2026\n- -14.61%1 Year\n- 11.85%3 Years\n', 'BUYZ').performanceAsOf).toBe('2026-08-31');
     // the 30 of "SEC 30-Day Yield" never becomes the yield
     expect(parseProductPage('# EZET Franklin Ethereum ETF\n## Distributions\n| SEC 30-Day Yield | |\n| 30-Day Yield as of 08/31/2026 | — |\n', 'EZET').secYield).toBeNull();
+  });
+
+  test('YTD carries its own daily date, the closing price the date of its own source (EZBC, review B-25 and B-28)', () => {
+    const page = (body: string) => parseProductPage(`# TEST  Franklin Test ETF\n${body}`, 'TEST');
+    expect(parseProductPage(fltwPage, 'FLTW').ytdAsOfDate).toBe('2026-09-23');
+    expect(page('YTD Total Returns At NAV 81.22% As of 09/23/2026\n1 Year 5.10%\n').ytdAsOfDate).toBe('2026-09-23');
+    expect(page('YTD Total Returns At NAV [1]\n[1] Reinvestment is assumed.\n4.20%\nAs of 09/24/2026\n').ytdAsOfDate).toBe('2026-09-24');
+    // the date of another figure is never taken
+    expect(page('YTD Total Returns At NAV\n-7.35%\nTotal Net Assets $4.16B\nAs of 09/23/2026\n').ytdAsOfDate).toBeNull();
+    // the finder table prints the YTD date above its own column, the month end next to the other returns
+    const head = '|  | As of 12/24/2026 | Show Performance (%) As of 11/30/2026 |  | As of 12/27/2026 |  |\n| --- | --- |\n|  | Fund Name | YTD Total Returns at Market Price | 1 Year |\n';
+    expect(parseCatalogText(catalog.replace('| Checkbox', `${head}| Checkbox`)).map((fund) => fund.ytdAsOfDate)).toEqual(['2026-12-24', '2026-12-24', '2026-12-24']);
+    expect(parseCatalogText(catalog)[0].ytdAsOfDate).toBeNull();
+    const published = { ytd: 4.2, ytdAsOf: 'Dec 23 2026' };
+    expect(publishedYtdDate(4.3, '2026-12-24', published)).toBe('2026-12-24');
+    expect(publishedYtdDate(4.2, null, { ytd: 4.2, ytdAsOf: 'Dec 3 2026' })).toBe('2026-12-03');
+    expect([publishedYtdDate(4.3, null, published), publishedYtdDate(4.2, null, { ytd: 4.2 }), publishedYtdDate(null, null, published)]).toEqual([null, null, null]);
+    const price = { value: 28.6, asOfDate: '2026-12-23' };
+    expect(closePriceDate(28.66, true, { price: 28.66, date: '2026-12-24' }, price, '2026-12-22')).toBe('2026-12-24');
+    expect([closePriceDate(28.6, true, null, price, '2026-12-22'), closePriceDate(28.66, true, null, price, '2026-12-22')]).toEqual(['2026-12-23', null]);
+    expect([closePriceDate(28.5, false, null, price, '2026-12-22'), closePriceDate(null, true, null, price, '')]).toEqual(['2026-12-22', null]);
   });
 
   test('product page returns: YTD behind footnotes, no borrowed values, dash for the 10-year slot', () => {
@@ -1051,6 +1074,7 @@ describe('pipeline 3', () => {
     await run2();
     expect(meta().yields).toMatchObject({ dividendYield: 1.18, dividendYieldKind: 'Distribution Rate at NAV published on the official Franklin fund page as of Oct 2 2026', dividendYieldAsOfDate: '2026-10-02' });
     expect(meta().premiumDiscount).toMatchObject({ value: -0.41, display: '-0.41%', asOfDate: '2026-10-02', source: PREMIUM_COMPUTED_SOURCE, priceSource: 'official product page closing Market Price' });
+    expect([row().closePriceAsOfDate, meta().closePriceAsOfDate]).toEqual(['Oct 2 2026', 'Oct 2 2026']);
     expect(row()).toMatchObject({ premiumDiscountValue: -0.41, premiumDiscountAsOfDate: '2026-10-02', dividendYieldSource: 'official' });
     expect(row().metrics).toMatchObject({ dividendYield: 1.18, dividendYieldBasis: 'official-distribution-rate' });
     const published = snapshot(feed());
