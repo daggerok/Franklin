@@ -258,16 +258,17 @@
   "exDate": "Sep 18 2026"
  },
  "holdings": {
-  "totalRows": 499,
+  "totalRows": 566,
   "pageSize": 250,
-  "pageCount": 2,
+  "pageCount": 3,
   "pages": [
    "./holdings/001.json",
-   "./holdings/002.json"
+   "./holdings/002.json",
+   "./holdings/003.json"
   ],
-  "asOfDate": "2026-12-23",
-  "asOf": "Dec 23 2026",
-  "source": "TradingView"
+  "asOfDate": "2026-09-30",
+  "asOf": "Sep 30 2026",
+  "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047329, report period 2026-09-30)"
  },
  "history": {
   "totalRows": 2656,

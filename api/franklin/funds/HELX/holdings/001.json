@@ -2,7 +2,7 @@
  "ticker": "HELX",
  "page": 1,
  "pageSize": 250,
- "totalRows": 67,
+ "totalRows": 68,
  "headers": [
   "Name",
   "Ticker",
@@ -14,607 +14,616 @@
  ],
  "rows": [
   {
-   "Name": "Guardant Health, Inc.",
-   "Ticker": "GH",
-   "Identifier": "40131M109",
-   "Weight": "9.525739",
-   "Market Value": "2974412.44",
-   "Shares Held": "16927",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Natera, Inc.",
-   "Ticker": "NTRA",
-   "Identifier": "632307104",
-   "Weight": "7.709494",
-   "Market Value": "2407289.71",
-   "Shares Held": "7679",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Krystal Biotech, Inc.",
-   "Ticker": "KRYS",
-   "Identifier": "501147102",
-   "Weight": "5.375676",
-   "Market Value": "1678555.02",
-   "Shares Held": "4757",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Adaptive Biotechnologies Corp.",
-   "Ticker": "ADPT",
-   "Identifier": "00650F109",
-   "Weight": "5.264652",
-   "Market Value": "1643887.84",
-   "Shares Held": "51956",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Ligand Pharmaceuticals Incorporated",
-   "Ticker": "LGND",
-   "Identifier": "53220K504",
-   "Weight": "4.125709",
-   "Market Value": "1288252.93",
-   "Shares Held": "4451",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "BridgeBio Pharma, Inc.",
-   "Ticker": "BBIO",
-   "Identifier": "10806X102",
-   "Weight": "3.733303",
-   "Market Value": "1165723.91",
-   "Shares Held": "13129",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Twist Bioscience Corp.",
-   "Ticker": "TWST",
-   "Identifier": "90184D100",
-   "Weight": "3.386271",
-   "Market Value": "1057363.15",
-   "Shares Held": "8465",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Medpace Holdings, Inc.",
-   "Ticker": "MEDP",
-   "Identifier": "58506Q109",
-   "Weight": "2.711593",
-   "Market Value": "846694.95",
-   "Shares Held": "1321",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Travere Therapeutics, Inc.",
-   "Ticker": "TVTX",
-   "Identifier": "89422G107",
-   "Weight": "2.691359",
-   "Market Value": "840377.06",
-   "Shares Held": "14143",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Regeneron Pharmaceuticals, Inc.",
-   "Ticker": "REGN",
-   "Identifier": "75886F107",
-   "Weight": "2.689795",
-   "Market Value": "839888.7",
-   "Shares Held": "805",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Vertex Pharmaceuticals Incorporated",
-   "Ticker": "VRTX",
-   "Identifier": "92532F100",
-   "Weight": "2.584368",
-   "Market Value": "806968.95",
-   "Shares Held": "1545",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "United Therapeutics Corporation",
-   "Ticker": "UTHR",
-   "Identifier": "91307C102",
-   "Weight": "2.579633",
-   "Market Value": "805490.4",
-   "Shares Held": "1430",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Eli Lilly and Company",
-   "Ticker": "LLY",
-   "Identifier": "532457108",
-   "Weight": "2.558422",
-   "Market Value": "798867.23",
-   "Shares Held": "601",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CareDx, Inc.",
-   "Ticker": "CDNA",
-   "Identifier": "14167L103",
-   "Weight": "2.118046",
-   "Market Value": "661360",
-   "Shares Held": "8000",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Vylor Inc",
-   "Ticker": "VYLR",
-   "Identifier": "",
-   "Weight": "1.97499",
-   "Market Value": "616690.74",
-   "Shares Held": "9147",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Repligen Corporation",
-   "Ticker": "RGEN",
-   "Identifier": "759916109",
-   "Weight": "1.942004",
-   "Market Value": "606390.68",
-   "Shares Held": "3332",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "argenx SE",
-   "Ticker": "ARGX",
-   "Identifier": "",
-   "Weight": "1.824712",
-   "Market Value": "569766.26",
-   "Shares Held": "494",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Tempus AI, Inc. Class A",
-   "Ticker": "TEM",
-   "Identifier": "88023B103",
-   "Weight": "1.762063",
-   "Market Value": "550204.2",
-   "Shares Held": "8190",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Charles River Laboratories International, Inc.",
-   "Ticker": "CRL",
-   "Identifier": "159864107",
-   "Weight": "1.757719",
-   "Market Value": "548847.88",
-   "Shares Held": "1556",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Neurocrine Biosciences, Inc.",
-   "Ticker": "NBIX",
-   "Identifier": "64125C109",
-   "Weight": "1.619736",
-   "Market Value": "505762.62",
-   "Shares Held": "3058",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Insmed Incorporated",
-   "Ticker": "INSM",
-   "Identifier": "457669307",
-   "Weight": "1.385454",
-   "Market Value": "432607.95",
-   "Shares Held": "2547",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Jazz Pharmaceuticals Public Limited Company",
-   "Ticker": "JAZZ",
-   "Identifier": "IE00B4Q5ZN47",
-   "Weight": "1.353419",
-   "Market Value": "422605.26",
-   "Shares Held": "1769",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Kiniksa Pharmaceuticals International, plc Class A",
-   "Ticker": "KNSA",
-   "Identifier": "GB00BRXB0C07",
-   "Weight": "1.260432",
-   "Market Value": "393570.02",
-   "Shares Held": "3749",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "GRAIL Inc",
-   "Ticker": "GRAL",
-   "Identifier": "384747101",
-   "Weight": "1.248679",
-   "Market Value": "389900",
-   "Shares Held": "4456",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Stoke Therapeutics, Inc.",
-   "Ticker": "STOK",
-   "Identifier": "86150R107",
-   "Weight": "1.218677",
-   "Market Value": "380531.97",
-   "Shares Held": "11349",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Hinge Health, Inc. Class A",
-   "Ticker": "HNGE",
-   "Identifier": "433313103",
-   "Weight": "1.182675",
-   "Market Value": "369290.24",
-   "Shares Held": "2816",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Praxis Precision Medicines, Inc.",
+   "Name": "PRAXIS PRECISION MEDICINES INC",
    "Ticker": "PRAX",
    "Identifier": "74006W207",
-   "Weight": "1.159252",
-   "Market Value": "361976.58",
-   "Shares Held": "1071",
+   "Weight": "1.00111397",
+   "Market Value": "334040.81",
+   "Shares Held": "1147",
    "Asset Category": "EC"
   },
   {
-   "Name": "Royalty Pharma Plc Class A",
-   "Ticker": "RPRX",
-   "Identifier": "GB00BMVP7Y09",
-   "Weight": "1.057554",
-   "Market Value": "330221.25",
-   "Shares Held": "4925",
+   "Name": "OMNIAB INC",
+   "Ticker": "—",
+   "Identifier": "68218J301",
+   "Weight": "0",
+   "Market Value": "0",
+   "Shares Held": "240",
    "Asset Category": "EC"
   },
   {
-   "Name": "10x Genomics Inc Class A",
-   "Ticker": "TXG",
-   "Identifier": "88025U109",
-   "Weight": "1.055381",
-   "Market Value": "329542.71",
-   "Shares Held": "4683",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "IQVIA Holdings Inc",
-   "Ticker": "IQV",
-   "Identifier": "46266C105",
-   "Weight": "1.050907",
-   "Market Value": "328145.6",
-   "Shares Held": "1205",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "PTC Therapeutics, Inc.",
-   "Ticker": "PTCT",
-   "Identifier": "69366J200",
-   "Weight": "0.983512",
-   "Market Value": "307101.79",
-   "Shares Held": "5009",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "BioNTech SE Sponsored ADR",
-   "Ticker": "BNTX",
-   "Identifier": "09075V102",
-   "Weight": "0.977874",
-   "Market Value": "305341.14",
-   "Shares Held": "3666",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Thermo Fisher Scientific Inc.",
-   "Ticker": "TMO",
-   "Identifier": "883556102",
-   "Weight": "0.970464",
-   "Market Value": "303027.38",
-   "Shares Held": "421",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "SAMSUNG BIOLOGICS Co., Ltd.",
-   "Ticker": "207940",
-   "Identifier": "",
-   "Weight": "0.957417",
-   "Market Value": "298953.38",
-   "Shares Held": "278",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Sartorius AG Pref",
-   "Ticker": "SRT3",
-   "Identifier": "",
-   "Weight": "0.938532",
-   "Market Value": "293056.5",
-   "Shares Held": "905",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Revolution Medicines, Inc.",
-   "Ticker": "RVMD",
-   "Identifier": "76155X100",
-   "Weight": "0.84645",
-   "Market Value": "264304.18",
-   "Shares Held": "1442",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Genmab A/S Sponsored ADR",
-   "Ticker": "GMAB",
-   "Identifier": "372303206",
-   "Weight": "0.8078",
-   "Market Value": "252235.62",
-   "Shares Held": "4779",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Eton Pharmaceuticals, Inc.",
-   "Ticker": "ETON",
-   "Identifier": "29772L108",
-   "Weight": "0.802467",
-   "Market Value": "250570.26",
-   "Shares Held": "3699",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Moderna, Inc.",
-   "Ticker": "MRNA",
-   "Identifier": "60770K107",
-   "Weight": "0.790474",
-   "Market Value": "246825.48",
-   "Shares Held": "979",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Veracyte, Inc.",
-   "Ticker": "VCYT",
-   "Identifier": "92337F107",
-   "Weight": "0.760915",
-   "Market Value": "237595.68",
-   "Shares Held": "6804",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "First Tracks Biotherapeutics Inc",
-   "Ticker": "TRAX",
-   "Identifier": "337185102",
-   "Weight": "0.745598",
-   "Market Value": "232812.96",
-   "Shares Held": "4709",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Glaukos Corp",
-   "Ticker": "GKOS",
-   "Identifier": "377322102",
-   "Weight": "0.725809",
-   "Market Value": "226633.95",
-   "Shares Held": "811",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Agilent Technologies, Inc.",
-   "Ticker": "A",
-   "Identifier": "00846U101",
-   "Weight": "0.720013",
-   "Market Value": "224824.09",
-   "Shares Held": "1223",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "AnaptysBio, Inc.",
-   "Ticker": "ANAB",
-   "Identifier": "032724106",
-   "Weight": "0.678225",
-   "Market Value": "211775.85",
-   "Shares Held": "4290",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "CRISPR Therapeutics AG",
-   "Ticker": "CRSP",
-   "Identifier": "CH0334081137",
-   "Weight": "0.643872",
-   "Market Value": "201049.1",
-   "Shares Held": "5030",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Beam Therapeutics, Inc.",
-   "Ticker": "BEAM",
-   "Identifier": "07373V105",
-   "Weight": "0.636492",
-   "Market Value": "198744.71",
-   "Shares Held": "7577",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Veradermics, Incorporated",
-   "Ticker": "MANE",
-   "Identifier": "922967104",
-   "Weight": "0.582913",
-   "Market Value": "182014.58",
-   "Shares Held": "1187",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "TG Therapeutics, Inc.",
-   "Ticker": "TGTX",
-   "Identifier": "88322Q108",
-   "Weight": "0.577934",
-   "Market Value": "180459.99",
-   "Shares Held": "2733",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Cadence Design Systems, Inc.",
-   "Ticker": "CDNS",
-   "Identifier": "127387108",
-   "Weight": "0.575656",
-   "Market Value": "179748.6",
-   "Shares Held": "645",
-   "Asset Category": "EC"
-  },
-  {
-   "Name": "Roivant Sciences Ltd.",
-   "Ticker": "ROIV",
-   "Identifier": "BMG762791017",
-   "Weight": "0.53439",
-   "Market Value": "166863.16",
-   "Shares Held": "3859",
+   "Name": "NEUROCRINE BIOSCIENCES INC",
+   "Ticker": "NBIX",
+   "Identifier": "64125C109",
+   "Weight": "1.3926007",
+   "Market Value": "464667.84",
+   "Shares Held": "3276",
    "Asset Category": "EC"
   },
   {
    "Name": "QIAGEN NV",
    "Ticker": "QGEN",
    "Identifier": "NL0015002SN0",
-   "Weight": "0.532258",
-   "Market Value": "166197.59",
-   "Shares Held": "3419",
+   "Weight": "0.48039472",
+   "Market Value": "160292.88",
+   "Shares Held": "3663",
    "Asset Category": "EC"
   },
   {
-   "Name": "AstraZeneca PLC",
-   "Ticker": "AZN",
-   "Identifier": "GB0009895292",
-   "Weight": "0.515441",
-   "Market Value": "160946.37",
-   "Shares Held": "911",
+   "Name": "VERTEX PHARMACEUTICALS INC",
+   "Ticker": "VRTX",
+   "Identifier": "92532F100",
+   "Weight": "2.59313949",
+   "Market Value": "865250.55",
+   "Shares Held": "1655",
    "Asset Category": "EC"
   },
   {
-   "Name": "Arcutis Biotherapeutics Inc",
-   "Ticker": "ARQT",
-   "Identifier": "03969K108",
-   "Weight": "0.476401",
-   "Market Value": "148756.08",
-   "Shares Held": "4422",
+   "Name": "NEUROGENE INC",
+   "Ticker": "NGNE",
+   "Identifier": "64135M105",
+   "Weight": "0.1769239",
+   "Market Value": "59034.04",
+   "Shares Held": "2122",
    "Asset Category": "EC"
   },
   {
-   "Name": "Axsome Therapeutics, Inc.",
-   "Ticker": "AXSM",
-   "Identifier": "05464T104",
-   "Weight": "0.432883",
-   "Market Value": "135167.76",
-   "Shares Held": "936",
+   "Name": "CAREDX INC",
+   "Ticker": "CDNA",
+   "Identifier": "14167L103",
+   "Weight": "1.66966309",
+   "Market Value": "557115",
+   "Shares Held": "8571",
    "Asset Category": "EC"
   },
   {
-   "Name": "Rhythm Pharmaceuticals, Inc.",
-   "Ticker": "RYTM",
-   "Identifier": "76243J105",
-   "Weight": "0.429403",
-   "Market Value": "134081.12",
-   "Shares Held": "1048",
+   "Name": "ROIVANT SCIENCES LTD",
+   "Ticker": "ROIV",
+   "Identifier": "BMG762791017",
+   "Weight": "0.45308473",
+   "Market Value": "151180.38",
+   "Shares Held": "4134",
    "Asset Category": "EC"
   },
   {
-   "Name": "BeOne Medicines Ltd. Sponsored ADR",
-   "Ticker": "ONC",
-   "Identifier": "07725L102",
-   "Weight": "0.32436",
-   "Market Value": "101281.5",
-   "Shares Held": "225",
+   "Name": "FIRST TRACKS BIOTHERAPEUTICS INC",
+   "Ticker": "TRAX",
+   "Identifier": "337185102",
+   "Weight": "0.53584463",
+   "Market Value": "178794.8",
+   "Shares Held": "5045",
    "Asset Category": "EC"
   },
   {
-   "Name": "Celcuity Inc.",
-   "Ticker": "CELC",
-   "Identifier": "15102K100",
-   "Weight": "0.295285",
-   "Market Value": "92202.9",
+   "Name": "REVOLUTION MEDICINES INC",
+   "Ticker": "RVMD",
+   "Identifier": "76155X100",
+   "Weight": "0.94980755",
+   "Market Value": "316921.44",
+   "Shares Held": "1544",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TRAVERE THERAPEUTICS INC",
+   "Ticker": "TVTX",
+   "Identifier": "89422G107",
+   "Weight": "2.67393237",
+   "Market Value": "892208.64",
+   "Shares Held": "15153",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "PTC THERAPEUTICS INC",
+   "Ticker": "PTCT",
+   "Identifier": "69366J200",
+   "Weight": "1.04177902",
+   "Market Value": "347609.48",
+   "Shares Held": "5366",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ULTRAGENYX PHARMACEUTICAL INC",
+   "Ticker": "RARE",
+   "Identifier": "90400D108",
+   "Weight": "0.06824261",
+   "Market Value": "22770.45",
    "Shares Held": "1515",
    "Asset Category": "EC"
   },
   {
-   "Name": "Cogent Biosciences, Inc.",
-   "Ticker": "COGT",
-   "Identifier": "19240Q201",
-   "Weight": "0.292623",
-   "Market Value": "91371.42",
-   "Shares Held": "3426",
+   "Name": "UNITED THERAPEUTICS CORP",
+   "Ticker": "UTHR",
+   "Identifier": "91307C102",
+   "Weight": "2.48802017",
+   "Market Value": "830175.48",
+   "Shares Held": "1532",
    "Asset Category": "EC"
   },
   {
-   "Name": "Tarsus Pharmaceuticals, Inc.",
-   "Ticker": "TARS",
-   "Identifier": "87650L103",
-   "Weight": "0.291031",
-   "Market Value": "90874.32",
-   "Shares Held": "1136",
+   "Name": "KINIKSA PHARMACEUTICALS INTERNATIONAL PLC",
+   "Ticker": "KNSA",
+   "Identifier": "GB00BRXB0C07",
+   "Weight": "0.8979967",
+   "Market Value": "299633.76",
+   "Shares Held": "4016",
    "Asset Category": "EC"
   },
   {
-   "Name": "Bio-Rad Laboratories, Inc. Class A",
-   "Ticker": "BIO",
-   "Identifier": "090572207",
-   "Weight": "0.272292",
-   "Market Value": "85023.27",
-   "Shares Held": "243",
+   "Name": "GLAUKOS CORP",
+   "Ticker": "GKOS",
+   "Identifier": "377322102",
+   "Weight": "0.42712051",
+   "Market Value": "142516.92",
+   "Shares Held": "868",
    "Asset Category": "EC"
   },
   {
-   "Name": "Corteva Inc",
-   "Ticker": "CTVA",
-   "Identifier": "22052L104",
-   "Weight": "0.224684",
-   "Market Value": "70157.49",
-   "Shares Held": "9147",
+   "Name": "LIGAND PHARMACEUTICALS INC",
+   "Ticker": "LGND",
+   "Identifier": "53220K504",
+   "Weight": "4.4636441",
+   "Market Value": "1489380.16",
+   "Shares Held": "4768",
    "Asset Category": "EC"
   },
   {
-   "Name": "Liquidia Corporation",
-   "Ticker": "LQDA",
-   "Identifier": "53635D202",
-   "Weight": "0.180895",
-   "Market Value": "56484.35",
-   "Shares Held": "871",
+   "Name": "BIONTECH SE",
+   "Ticker": "BNTX",
+   "Identifier": "09075V102",
+   "Weight": "1.15690691",
+   "Market Value": "386024.1",
+   "Shares Held": "3927",
    "Asset Category": "EC"
   },
   {
-   "Name": "Samsung Epis Holdings Co., Ltd.",
-   "Ticker": "0126Z0",
-   "Identifier": "",
-   "Weight": "0.160612",
-   "Market Value": "50151.16",
-   "Shares Held": "163",
-   "Asset Category": ""
+   "Name": "BEONE MEDICINES LTD",
+   "Ticker": "ONC",
+   "Identifier": "07725L102",
+   "Weight": "0.26430837",
+   "Market Value": "88191.54",
+   "Shares Held": "241",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Mineralys Therapeutics, Inc.",
+   "Name": "MODERNA INC",
+   "Ticker": "MRNA",
+   "Identifier": "60770K107",
+   "Weight": "0.60483081",
+   "Market Value": "201813.36",
+   "Shares Held": "1048",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "OMNIAB INC",
+   "Ticker": "—",
+   "Identifier": "68218J202",
+   "Weight": "0",
+   "Market Value": "0",
+   "Shares Held": "240",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "VERACYTE INC",
+   "Ticker": "VCYT",
+   "Identifier": "92337F107",
+   "Weight": "1.00574356",
+   "Market Value": "335585.56",
+   "Shares Held": "7289",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ETON PHARMACEUTICALS INC",
+   "Ticker": "ETON",
+   "Identifier": "29772L108",
+   "Weight": "0.61154858",
+   "Market Value": "204054.87",
+   "Shares Held": "3963",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MEDPACE HOLDINGS INC",
+   "Ticker": "MEDP",
+   "Identifier": "58506Q109",
+   "Weight": "2.64697771",
+   "Market Value": "883214.7",
+   "Shares Held": "1415",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CELCUITY INC",
+   "Ticker": "CELC",
+   "Identifier": "15102K100",
+   "Weight": "0.38679325",
+   "Market Value": "129060.96",
+   "Shares Held": "1623",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "MINERALYS THERAPEUTICS INC",
    "Ticker": "MLYS",
    "Identifier": "603170101",
-   "Weight": "0.140408",
-   "Market Value": "43842.52",
-   "Shares Held": "3238",
+   "Weight": "0.40993483",
+   "Market Value": "136782.59",
+   "Shares Held": "5443",
    "Asset Category": "EC"
   },
   {
-   "Name": "Neurogene Inc.",
-   "Ticker": "NGNE",
-   "Identifier": "64135M105",
-   "Weight": "0.121049",
-   "Market Value": "37797.48",
-   "Shares Held": "1981",
+   "Name": "CRISPR THERAPEUTICS AG",
+   "Ticker": "CRSP",
+   "Identifier": "CH0334081137",
+   "Weight": "0.89345843",
+   "Market Value": "298119.48",
+   "Shares Held": "5389",
    "Asset Category": "EC"
   },
   {
-   "Name": "GeneDx Holdings Corp. Class A",
+   "Name": "REPLIGEN CORP",
+   "Ticker": "RGEN",
+   "Identifier": "759916109",
+   "Weight": "2.05613539",
+   "Market Value": "686068.87",
+   "Shares Held": "3569",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ARGENX SE",
+   "Ticker": "—",
+   "Identifier": "NL0010832176",
+   "Weight": "1.52490036",
+   "Market Value": "508812.15",
+   "Shares Held": "529",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ASTRAZENECA PLC",
+   "Ticker": "AZN",
+   "Identifier": "GB0009895292",
+   "Weight": "0.47182446",
+   "Market Value": "157433.25",
+   "Shares Held": "975",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CORTEVA INC",
+   "Ticker": "CTVA",
+   "Identifier": "22052L104",
+   "Weight": "2.28061266",
+   "Market Value": "760970",
+   "Shares Held": "9800",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "COGENT BIOSCIENCES INC",
+   "Ticker": "COGT",
+   "Identifier": "19240Q201",
+   "Weight": "0.35218543",
+   "Market Value": "117513.4",
+   "Shares Held": "3670",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GUARDANT HEALTH INC",
+   "Ticker": "GH",
+   "Identifier": "40131M109",
+   "Weight": "9.69444533",
+   "Market Value": "3234736.96",
+   "Shares Held": "18136",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ELI LILLY & COMPANY",
+   "Ticker": "LLY",
+   "Identifier": "532457108",
+   "Weight": "2.2297612",
+   "Market Value": "744002.44",
+   "Shares Held": "643",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "JAZZ PHARMACEUTICALS PLC",
+   "Ticker": "JAZZ",
+   "Identifier": "IE00B4Q5ZN47",
+   "Weight": "1.31486669",
+   "Market Value": "438730.4",
+   "Shares Held": "1895",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ARCUTIS BIOTHERAPEUTICS INC",
+   "Ticker": "ARQT",
+   "Identifier": "03969K108",
+   "Weight": "0.37521876",
+   "Market Value": "125198.91",
+   "Shares Held": "4737",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HINGE HEALTH INC",
+   "Ticker": "HNGE",
+   "Identifier": "433313103",
+   "Weight": "0.87923356",
+   "Market Value": "293373.08",
+   "Shares Held": "3017",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BRIDGEBIO PHARMA INC",
+   "Ticker": "BBIO",
+   "Identifier": "10806X102",
+   "Weight": "2.77383422",
+   "Market Value": "925542.8",
+   "Shares Held": "14066",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CADENCE DESIGN SYSTEMS INC",
+   "Ticker": "CDNS",
+   "Identifier": "127387108",
+   "Weight": "0.68279515",
+   "Market Value": "227827.65",
+   "Shares Held": "690",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "STOKE THERAPEUTICS INC",
+   "Ticker": "STOK",
+   "Identifier": "86150R107",
+   "Weight": "0.9474476",
+   "Market Value": "316134",
+   "Shares Held": "12159",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "LIQUIDIA CORP",
+   "Ticker": "LQDA",
+   "Identifier": "53635D202",
+   "Weight": "0.08461251",
+   "Market Value": "28232.58",
+   "Shares Held": "933",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "IQVIA HOLDINGS INC",
+   "Ticker": "IQV",
+   "Identifier": "46266C105",
+   "Weight": "1.03940247",
+   "Market Value": "346816.5",
+   "Shares Held": "1290",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "VERADERMICS INC",
+   "Ticker": "MANE",
+   "Identifier": "922967104",
+   "Weight": "0.46178482",
+   "Market Value": "154083.33",
+   "Shares Held": "1271",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CHARLES RIVER LABORATORIES INTERNATIONAL INC",
+   "Ticker": "CRL",
+   "Identifier": "159864107",
+   "Weight": "1.47386034",
+   "Market Value": "491781.67",
+   "Shares Held": "1667",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "10X GENOMICS INC",
+   "Ticker": "TXG",
+   "Identifier": "88025U109",
+   "Weight": "1.35863975",
+   "Market Value": "453336.12",
+   "Shares Held": "5017",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TARSUS PHARMACEUTICALS INC",
+   "Ticker": "TARS",
+   "Identifier": "87650L103",
+   "Weight": "0.28671629",
+   "Market Value": "95668.37",
+   "Shares Held": "1217",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ROYALTY PHARMA PLC",
+   "Ticker": "RPRX",
+   "Identifier": "GB00BMVP7Y09",
+   "Weight": "0.92279252",
+   "Market Value": "307907.36",
+   "Shares Held": "5276",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "REGENERON PHARMACEUTICALS INC",
+   "Ticker": "REGN",
+   "Identifier": "75886F107",
+   "Weight": "1.95891294",
+   "Market Value": "653628.74",
+   "Shares Held": "862",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GENMAB A/S",
+   "Ticker": "GMAB",
+   "Identifier": "372303206",
+   "Weight": "0.54741657",
+   "Market Value": "182656",
+   "Shares Held": "5120",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "AGILENT TECHNOLOGIES INC",
+   "Ticker": "A",
+   "Identifier": "00846U101",
+   "Weight": "0.67649684",
+   "Market Value": "225726.1",
+   "Shares Held": "1310",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "THERMO FISHER SCIENTIFIC INC",
+   "Ticker": "TMO",
+   "Identifier": "883556102",
+   "Weight": "0.91242353",
+   "Market Value": "304447.55",
+   "Shares Held": "451",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TWIST BIOSCIENCE CORP",
+   "Ticker": "TWST",
+   "Identifier": "90184D100",
+   "Weight": "5.25218997",
+   "Market Value": "1752493.56",
+   "Shares Held": "9069",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TEMPUS AI INC",
+   "Ticker": "TEM",
+   "Identifier": "88023B103",
+   "Weight": "2.1536024",
+   "Market Value": "718590.6",
+   "Shares Held": "8774",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "KRYSTAL BIOTECH INC",
+   "Ticker": "KRYS",
+   "Identifier": "501147102",
+   "Weight": "5.07906097",
+   "Market Value": "1694725.76",
+   "Shares Held": "5096",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "TG THERAPEUTICS INC",
+   "Ticker": "TGTX",
+   "Identifier": "88322Q108",
+   "Weight": "0.48947845",
+   "Market Value": "163323.84",
+   "Shares Held": "2928",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SAMSUNG EPIS HOLDINGS CO LTD",
+   "Ticker": "—",
+   "Identifier": "KR70126Z0002",
+   "Weight": "0.13330644",
+   "Market Value": "44480.24",
+   "Shares Held": "174",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SAMSUNG BIOLOGICS CO LTD",
+   "Ticker": "—",
+   "Identifier": "KR7207940008",
+   "Weight": "0.87780436",
+   "Market Value": "292896.2",
+   "Shares Held": "285",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NATERA INC",
+   "Ticker": "NTRA",
+   "Identifier": "632307104",
+   "Weight": "10.19063872",
+   "Market Value": "3400301.37",
+   "Shares Held": "8227",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "AXSOME THERAPEUTICS INC",
+   "Ticker": "AXSM",
+   "Identifier": "05464T104",
+   "Weight": "0.55371856",
+   "Market Value": "184758.78",
+   "Shares Held": "1002",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "INSMED INC",
+   "Ticker": "INSM",
+   "Identifier": "457669307",
+   "Weight": "0.93318173",
+   "Market Value": "311373.92",
+   "Shares Held": "2728",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BEAM THERAPEUTICS INC",
+   "Ticker": "BEAM",
+   "Identifier": "07373V105",
+   "Weight": "0.59485608",
+   "Market Value": "198485.1",
+   "Shares Held": "8118",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SARTORIUS AG",
+   "Ticker": "—",
+   "Identifier": "DE0007165631",
+   "Weight": "0.85565502",
+   "Market Value": "285505.65",
+   "Shares Held": "969",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "ADAPTIVE BIOTECHNOLOGIES CORP",
+   "Ticker": "ADPT",
+   "Identifier": "00650F109",
+   "Weight": "4.82147206",
+   "Market Value": "1608776.3",
+   "Shares Held": "55667",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "RHYTHM PHARMACEUTICALS INC",
+   "Ticker": "RYTM",
+   "Identifier": "76243J105",
+   "Weight": "0.32017117",
+   "Market Value": "106831.23",
+   "Shares Held": "1122",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BIO-RAD LABORATORIES INC",
+   "Ticker": "BIO",
+   "Identifier": "090572207",
+   "Weight": "0.29431732",
+   "Market Value": "98204.6",
+   "Shares Held": "260",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ANAPTYSBIO INC",
+   "Ticker": "ANAB",
+   "Identifier": "032724106",
+   "Weight": "0.69228751",
+   "Market Value": "230994.96",
+   "Shares Held": "4596",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GRAIL INC",
+   "Ticker": "GRAL",
+   "Identifier": "384747101",
+   "Weight": "2.00477916",
+   "Market Value": "668932.88",
+   "Shares Held": "4774",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GENEDX HOLDINGS CORP",
    "Ticker": "WGS",
    "Identifier": "81663L200",
-   "Weight": "0.098095",
-   "Market Value": "30630.25",
-   "Shares Held": "575",
+   "Weight": "0.13347595",
+   "Market Value": "44536.8",
+   "Shares Held": "616",
    "Asset Category": "EC"
-  },
-  {
-   "Name": "U.S. Dollar",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.047761",
-   "Market Value": "14913.45",
-   "Shares Held": "14913.45",
-   "Asset Category": ""
   }
  ]
 }

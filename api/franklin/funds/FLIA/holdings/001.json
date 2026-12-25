@@ -2,7 +2,7 @@
  "ticker": "FLIA",
  "page": 1,
  "pageSize": 250,
- "totalRows": 93,
+ "totalRows": 137,
  "headers": [
   "Name",
   "Ticker",
@@ -14,841 +14,1237 @@
  ],
  "rows": [
   {
-   "Name": "Institutional Fiduciary Trust Money Market Portfolio",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "11.913607",
-   "Market Value": "50251025.12",
-   "Shares Held": "50251025.12",
-   "Asset Category": ""
+   "Name": "FISERV INC",
+   "Ticker": "—",
+   "Identifier": "337738AY4",
+   "Weight": "0.47984735",
+   "Market Value": "2042091.39",
+   "Shares Held": "2000000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Germany 2.5% 15-FEB-2035",
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004421",
+   "Weight": "0.02775357",
+   "Market Value": "118111.17",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "JAPAN, GOVERNMENT OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "JP1201791N14",
+   "Weight": "2.06569346",
+   "Market Value": "8790993.33",
+   "Shares Held": "2165000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PRPM 2026-NQM3 TRUST",
+   "Ticker": "—",
+   "Identifier": "69393RAE0",
+   "Weight": "0.28303652",
+   "Market Value": "1204521.49",
+   "Shares Held": "1220000",
+   "Asset Category": "ABS-O"
+  },
+  {
+   "Name": "URUGUAY, REPUBLICA ORIENTAL DEL - MINISTERIO DE ECONOMIA Y FINANZAS",
+   "Ticker": "—",
+   "Identifier": "760942BH4",
+   "Weight": "0.27024982",
+   "Market Value": "1150105",
+   "Shares Held": "1210000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "EDP SERVICIOS FINANCIEROS ESPANA SA",
+   "Ticker": "—",
+   "Identifier": "XS3171675393",
+   "Weight": "0.27792183",
+   "Market Value": "1182754.86",
+   "Shares Held": "1100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTAUD__00004984",
+   "Weight": "-0.0380208",
+   "Market Value": "-161805.5",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTDKK__00005004",
+   "Weight": "-0.03062298",
+   "Market Value": "-130322.53",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "BUNDESREPUBLIK DEUTSCHLAND - BUNDESMINISTERIUM DER FINANZEN",
    "Ticker": "—",
    "Identifier": "DE000BU3Z047",
-   "Weight": "5.297233",
-   "Market Value": "22343475.08",
-   "Shares Held": "22000000",
+   "Weight": "3.35876897",
+   "Market Value": "14293948.37",
+   "Shares Held": "13600000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "Spain 1.25% 31-OCT-2030",
+   "Name": "Gs Mortgage Backed Securities Trust 2026-NQM2",
    "Ticker": "—",
-   "Identifier": "ES0000012G34",
-   "Weight": "3.430522",
-   "Market Value": "14469776.66",
-   "Shares Held": "14600000",
-   "Asset Category": "DBT"
+   "Identifier": "362953AA9",
+   "Weight": "0.20118672",
+   "Market Value": "856192.44",
+   "Shares Held": "854059.94",
+   "Asset Category": "ABS-O"
   },
   {
-   "Name": "U.S. Dollar",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "3.428162",
-   "Market Value": "14459821.08",
-   "Shares Held": "14459821.08",
-   "Asset Category": ""
-  },
-  {
-   "Name": "UK Treasury Stock 4.75% 07-DEC-2030",
-   "Ticker": "-",
-   "Identifier": "GB04",
-   "Weight": "3.355532",
-   "Market Value": "14153472.55",
-   "Shares Held": "11040000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Treasury Gilt 0.875% 31-JUL-2033",
-   "Ticker": "TG33",
-   "Identifier": "",
-   "Weight": "3.348099",
-   "Market Value": "14122121.19",
-   "Shares Held": "14200000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Sweden 0.75% 12-MAY-2028",
-   "Ticker": "-",
-   "Identifier": "SE02",
-   "Weight": "3.270097",
-   "Market Value": "13793114.07",
-   "Shares Held": "148800000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Japan 1.5% 20-MAR-2033",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "3.22184",
-   "Market Value": "13589565.24",
-   "Shares Held": "2300000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "European Union 2.75% 04-FEB-2033",
-   "Ticker": "A3K4DW",
-   "Identifier": "",
-   "Weight": "2.910835",
-   "Market Value": "12277760.52",
-   "Shares Held": "12000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of China 2.67% 25-MAY-2033",
-   "Ticker": "230012",
-   "Identifier": "",
-   "Weight": "2.597932",
-   "Market Value": "10957952.98",
-   "Shares Held": "68000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Mexico 8.0% 21-FEB-2036",
+   "Name": "BANK OF NEW ZEALAND",
    "Ticker": "—",
-   "Identifier": "MX0MGO0001L9",
-   "Weight": "2.583918",
-   "Market Value": "10898843.55",
-   "Shares Held": "235000000",
+   "Identifier": "XS3231974745",
+   "Weight": "0.23048635",
+   "Market Value": "980883.16",
+   "Shares Held": "900000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "Government of China 2.52% 25-AUG-2033",
-   "Ticker": "230018",
-   "Identifier": "",
-   "Weight": "2.581077",
-   "Market Value": "10886856.95",
-   "Shares Held": "68000000",
-   "Asset Category": ""
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTEUR__00005215",
+   "Weight": "-0.00297011",
+   "Market Value": "-12639.94",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
   },
   {
-   "Name": "Government of China 2.35% 25-FEB-2034",
-   "Ticker": "019735",
-   "Identifier": "",
-   "Weight": "2.560597",
-   "Market Value": "10800473.41",
-   "Shares Held": "68000000",
-   "Asset Category": ""
+   "Name": "ROMANIA, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "XS2109812508",
+   "Weight": "0.39544721",
+   "Market Value": "1682908.85",
+   "Shares Held": "1790000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Government of China 4.28% 23-OCT-2047",
-   "Ticker": "019577",
-   "Identifier": "",
-   "Weight": "2.264626",
-   "Market Value": "9552084.51",
+   "Name": "IN'LI SA",
+   "Ticker": "—",
+   "Identifier": "FR0013430535",
+   "Weight": "0.26947812",
+   "Market Value": "1146820.86",
+   "Shares Held": "1100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004639",
+   "Weight": "0.01017909",
+   "Market Value": "43319.27",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "CHINA, PEOPLE'S REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "CND10006GPT1",
+   "Weight": "2.56783834",
+   "Market Value": "10927976.59",
+   "Shares Held": "68000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CHINA, PEOPLE'S REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "CND10000JH82",
+   "Weight": "2.21022865",
+   "Market Value": "9406093.28",
    "Shares Held": "45670000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Japan 0.4% 20-JUN-2041",
-   "Ticker": "—",
-   "Identifier": "JP1201771M76",
-   "Weight": "2.164497",
-   "Market Value": "9129745.39",
-   "Shares Held": "2210000000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "Government of China 1.5% 15-APR-2031",
+   "Name": "CHINA, PEOPLE'S REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "CND10007LB61",
+   "Weight": "2.52785099",
+   "Market Value": "10757802",
+   "Shares Held": "68000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTJPY__00005011",
+   "Weight": "-0.00218766",
+   "Market Value": "-9310.05",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "J.P. MORGAN SECURITIES PLC",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004463",
+   "Weight": "0.18712691",
+   "Market Value": "796357.96",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "POWER FINANCE CORP LTD",
+   "Ticker": "—",
+   "Identifier": "73928RAB2",
+   "Weight": "0.23084889",
+   "Market Value": "982426.04",
+   "Shares Held": "1050000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "AMPRION GMBH",
+   "Ticker": "—",
+   "Identifier": "DE000A383BP6",
+   "Weight": "0.31140498",
+   "Market Value": "1325249.43",
+   "Shares Held": "1200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CHINA, PEOPLE'S REPUBLIC OF - MINISTRY OF FINANCE",
    "Ticker": "—",
    "Identifier": "CND1000B9DY2",
-   "Weight": "2.124715",
-   "Market Value": "8961943.9",
+   "Weight": "2.09451065",
+   "Market Value": "8913630.96",
    "Shares Held": "59500000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "Japan 0.5% 20-DEC-2041",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "2.115793",
-   "Market Value": "8924311.56",
-   "Shares Held": "2165000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Greece 3.375% 16-JUN-2036",
-   "Ticker": "-",
-   "Identifier": "GR10Y",
-   "Weight": "1.973643",
-   "Market Value": "8324729.87",
-   "Shares Held": "8300000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Mexico 8.0% 29-APR-2055",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "1.827875",
-   "Market Value": "7709888.57",
-   "Shares Held": "187000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Canada Treasury Bonds 5.0% 01-JUN-2037",
-   "Ticker": "CA135087XW98",
-   "Identifier": "",
-   "Weight": "1.710371",
-   "Market Value": "7214261.1",
-   "Shares Held": "9350000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Spain 4.2% 31-JAN-2037",
-   "Ticker": "OE8D",
-   "Identifier": "",
-   "Weight": "1.590979",
-   "Market Value": "6710672.08",
-   "Shares Held": "6100000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Belgium 2.25% 22-JUN-2057",
+   "Name": "SWEDEN, KINGDOM OF - RIKSGAELDSKONTORET",
    "Ticker": "—",
-   "Identifier": "BE0000343526",
-   "Weight": "1.571896",
-   "Market Value": "6630181.53",
-   "Shares Held": "11000000",
+   "Identifier": "SE0009496367",
+   "Weight": "3.38241895",
+   "Market Value": "14394595.85",
+   "Shares Held": "148800000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "Treasury Gilt 4.5% 07-MAR-2035",
-   "Ticker": "-",
-   "Identifier": "GB08",
-   "Weight": "1.379001",
-   "Market Value": "5816558.73",
-   "Shares Held": "4700000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Treasury Gilt 3.75% 29-JAN-2038",
-   "Ticker": "TG38",
-   "Identifier": "",
-   "Weight": "1.359263",
-   "Market Value": "5733307.83",
-   "Shares Held": "5100000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Canada Treasury Bonds 1.25% 01-JUN-2030",
-   "Ticker": "CA135087K37",
-   "Identifier": "",
-   "Weight": "1.337396",
-   "Market Value": "5641071.28",
-   "Shares Held": "8700000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Italy 2.45% 01-SEP-2050",
-   "Ticker": "IT539840",
-   "Identifier": "",
-   "Weight": "1.151748",
-   "Market Value": "4858017.19",
-   "Shares Held": "6800000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Nykredit Realkredit A/S 4.0% 01-OCT-2056",
+   "Name": "PHILIPPINES, REPUBLIC OF - DEPARTMENT OF FINANCE",
    "Ticker": "—",
-   "Identifier": "DK0009541872",
-   "Weight": "1.132545",
-   "Market Value": "4777021.64",
-   "Shares Held": "34532939.1",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Nykredit Realkredit A/S 3.5% 01-OCT-2056",
-   "Ticker": "—",
-   "Identifier": "DK0009548372",
-   "Weight": "1.060486",
-   "Market Value": "4473080.66",
-   "Shares Held": "33628623.09",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "European Union 0.3% 04-NOV-2050",
-   "Ticker": "—",
-   "Identifier": "EU000A284469",
-   "Weight": "1.053372",
-   "Market Value": "4443073.3",
-   "Shares Held": "10000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Government of South Korea 4.25% 10-DEC-2032",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.886922",
-   "Market Value": "3740994.49",
-   "Shares Held": "4850000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Australia 2.25% 21-MAY-2028",
-   "Ticker": "—",
-   "Identifier": "AU000XCLWAR9",
-   "Weight": "0.879958",
-   "Market Value": "3711620.97",
-   "Shares Held": "5900000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Government of South Korea 4.75% 10-DEC-2030",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.758331",
-   "Market Value": "3198604.72",
-   "Shares Held": "4100000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Queensland Treasury Corp. 3.25% 21-AUG-2029",
-   "Ticker": "AU3SG000186",
-   "Identifier": "",
-   "Weight": "0.727979",
-   "Market Value": "3070578.81",
-   "Shares Held": "4900000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Australia 3.75% 21-MAY-2034",
-   "Ticker": "—",
-   "Identifier": "AU0000249302",
-   "Weight": "0.654553",
-   "Market Value": "2760872.15",
-   "Shares Held": "4500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Japan 0.3% 20-JUN-2028",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.644578",
-   "Market Value": "2718799.25",
-   "Shares Held": "450000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Germany 1.8% 15-AUG-2053",
-   "Ticker": "BB90",
-   "Identifier": "",
-   "Weight": "0.602304",
-   "Market Value": "2540489.25",
-   "Shares Held": "3500000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "New South Wales Treasury Corp. 3.0% 20-MAY-2027",
-   "Ticker": "AU3SG000169",
-   "Identifier": "",
-   "Weight": "0.597228",
-   "Market Value": "2519080.3",
-   "Shares Held": "3900000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "UBS Group AG 4.75% 17-MAR-2032",
-   "Ticker": "—",
-   "Identifier": "CH1255915014",
-   "Weight": "0.59624",
-   "Market Value": "2514913.75",
-   "Shares Held": "2300000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "J.P. Morgan Mortgage Tr  MB FLTG 66",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.589943",
-   "Market Value": "2488351.75",
-   "Shares Held": "2532078.47",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Romania 2.0% 28-JAN-2032",
-   "Ticker": "RUMA",
-   "Identifier": "",
-   "Weight": "0.582672",
-   "Market Value": "2457682.31",
-   "Shares Held": "2690000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "U.S. Bancorp 4.009% 21-MAY-2032",
-   "Ticker": "XS2823993261",
-   "Identifier": "",
-   "Weight": "0.502644",
-   "Market Value": "2120129.05",
-   "Shares Held": "2000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Fiserv, Inc. 1.625% 01-JUL-2030",
-   "Ticker": "XS184343410",
-   "Identifier": "",
-   "Weight": "0.484326",
-   "Market Value": "2042861.77",
-   "Shares Held": "2100000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Nykredit Realkredit A/S 3.375% 10-JAN-2030",
-   "Ticker": "DK3052338",
-   "Identifier": "",
-   "Weight": "0.472486",
-   "Market Value": "1992923.06",
-   "Shares Held": "1900000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Hungary 5.25% 16-JUN-2029",
-   "Ticker": "—",
-   "Identifier": "XS2010026305",
-   "Weight": "0.459354",
-   "Market Value": "1937532.76",
-   "Shares Held": "1960000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Government of Austria 0.9% 20-FEB-2032",
-   "Ticker": "A3K3VY",
-   "Identifier": "",
-   "Weight": "0.449864",
-   "Market Value": "1897506.17",
-   "Shares Held": "2000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "FIGRE Trust 2024-HE3  A 5.937% 25-JUL-2054",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.432608",
-   "Market Value": "1824719.8",
-   "Shares Held": "1826686.96",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Verizon Communications Inc. 4.75% 17-FEB-2034",
-   "Ticker": "13GM",
-   "Identifier": "",
-   "Weight": "0.419302",
-   "Market Value": "1768596.56",
-   "Shares Held": "1500000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Barclays Mortgage Loan Trust 2025-NQM3  A1 5.64% 25-MAY-2065",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.411835",
-   "Market Value": "1737100.37",
-   "Shares Held": "1758643.94",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Verus Securitization Tr  MB 5.77%68",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.396569",
-   "Market Value": "1672708.29",
-   "Shares Held": "1690288.64",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Unilever Capital Corp. 3.4% 06-JUN-2033",
-   "Ticker": "—",
-   "Identifier": "XS2632655135",
-   "Weight": "0.396465",
-   "Market Value": "1672270.94",
-   "Shares Held": "1600000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Canada Treasury Bonds 2.0% 01-DEC-2051",
-   "Ticker": "CA135087H722",
-   "Identifier": "",
-   "Weight": "0.372849",
-   "Market Value": "1572658.04",
-   "Shares Held": "3377000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Bank Gospodarstwa Krajowego SA 5.375% 22-MAY-2033",
-   "Ticker": "US06237MAA18",
-   "Identifier": "",
-   "Weight": "0.362567",
-   "Market Value": "1529290.48",
-   "Shares Held": "1600000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Heathrow Funding Limited 1.125% 08-OCT-2030",
-   "Ticker": "—",
-   "Identifier": "XS2328823104",
-   "Weight": "0.341565",
-   "Market Value": "1440705.12",
-   "Shares Held": "1500000",
-   "Asset Category": "ABS-O"
-  },
-  {
-   "Name": "CORPORATE BOND",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.335934",
-   "Market Value": "1416955.04",
-   "Shares Held": "1416955.04",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Orsted A/S 4.125% 01-MAR-2035",
-   "Ticker": "—",
-   "Identifier": "XS2591032235",
-   "Weight": "0.323373",
-   "Market Value": "1363970.47",
-   "Shares Held": "1300000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Government of Peru 2.783% 23-JAN-2031",
-   "Ticker": "US715638DF6",
-   "Identifier": "",
-   "Weight": "0.322436",
-   "Market Value": "1360020",
-   "Shares Held": "1520000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Commerzbank AG 3.625% 14-JAN-2032",
-   "Ticker": "—",
-   "Identifier": "DE000CZ45ZA0",
-   "Weight": "0.322403",
-   "Market Value": "1359881.37",
-   "Shares Held": "1300000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PETRONAS Capital Ltd. 4.95% 03-JAN-2031",
-   "Ticker": "US716743AV14",
-   "Identifier": "",
-   "Weight": "0.318263",
-   "Market Value": "1342416.34",
-   "Shares Held": "1370000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "EDP Servicios Financieros Espana, S.A. 3.125% 03-DEC-2031",
-   "Ticker": "—",
-   "Identifier": "XS3171675393",
-   "Weight": "0.3175",
-   "Market Value": "1339199.77",
-   "Shares Held": "1300000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Government of the Philippines 5.5% 04-FEB-2035",
-   "Ticker": "US718286DG92",
-   "Identifier": "",
-   "Weight": "0.316093",
-   "Market Value": "1333264.75",
+   "Identifier": "718286DG9",
+   "Weight": "0.3142445",
+   "Market Value": "1337333.6",
    "Shares Held": "1390000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Belfius Bank SA/NV 3.25% 14-NOV-2031",
-   "Ticker": "A4EK3X",
-   "Identifier": "",
-   "Weight": "0.314907",
-   "Market Value": "1328262.05",
-   "Shares Held": "1300000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "ASR Nederland N.V. 7.0% 07-DEC-2043",
-   "Ticker": "—",
-   "Identifier": "XS2554581830",
-   "Weight": "0.31198",
-   "Market Value": "1315915.13",
-   "Shares Held": "1100000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "EFMT 2026-NQM9  MB FLTG 71",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.310838",
-   "Market Value": "1311100.25",
-   "Shares Held": "1328623.6",
-   "Asset Category": ""
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTEUR__00004577",
+   "Weight": "-0.0393782",
+   "Market Value": "-167582.21",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
   },
   {
-   "Name": "Amprion GmbH 3.625% 21-MAY-2031",
+   "Name": "JAPAN, GOVERNMENT OF - MINISTRY OF FINANCE",
    "Ticker": "—",
-   "Identifier": "DE000A383BP6",
-   "Weight": "0.299122",
-   "Market Value": "1261682.65",
-   "Shares Held": "1200000",
+   "Identifier": "JP1103451GC0",
+   "Weight": "2.65041115",
+   "Market Value": "11279382.56",
+   "Shares Held": "1780000000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "Bank of America Corporation 3.261% 28-JAN-2031",
-   "Ticker": "XS298777240",
-   "Identifier": "",
-   "Weight": "0.297069",
-   "Market Value": "1253021.05",
-   "Shares Held": "1200000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Mexico 3.5% 12-FEB-2034",
-   "Ticker": "US91087BAR15",
-   "Identifier": "",
-   "Weight": "0.295992",
-   "Market Value": "1248480",
-   "Shares Held": "1530000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Banco Santander, S.A. 4.875% 18-OCT-2031",
+   "Name": "BNP PARIBAS",
    "Ticker": "—",
-   "Identifier": "XS2705604234",
-   "Weight": "0.288004",
-   "Market Value": "1214788.97",
-   "Shares Held": "1100000",
-   "Asset Category": "DBT"
+   "Identifier": "CCTEUR__00005045",
+   "Weight": "-0.72397027",
+   "Market Value": "-3081007.87",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
   },
   {
-   "Name": "Government of Uruguay 5.442% 14-FEB-2037",
-   "Ticker": "US760942BH42",
-   "Identifier": "",
-   "Weight": "0.278292",
-   "Market Value": "1173821",
-   "Shares Held": "1210000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "PRPM 2026-NQM3 TRUST  MB FLTG 71",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.277806",
-   "Market Value": "1171771.12",
-   "Shares Held": "1184255.9",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Indonesia 5.03% 29-MAY-2031",
-   "Ticker": "US455780EH58",
-   "Identifier": "",
-   "Weight": "0.274382",
-   "Market Value": "1157328.47",
-   "Shares Held": "1180000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Bank of New Zealand 3.05% 20-NOV-2030",
-   "Ticker": "—",
-   "Identifier": "XS3231974745",
-   "Weight": "0.270162",
-   "Market Value": "1139529.65",
-   "Shares Held": "1100000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "RWE Finance Europe B.V. 3.375% 06-JUL-2032",
+   "Name": "RWE FINANCE EUROPE BV",
    "Ticker": "—",
    "Identifier": "XS3430748759",
-   "Weight": "0.26915",
-   "Market Value": "1135262.61",
+   "Weight": "0.2791226",
+   "Market Value": "1187864.96",
    "Shares Held": "1100000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "AXA SA 1.875% 10-JUL-2042",
-   "Ticker": "XS243102944",
-   "Identifier": "",
-   "Weight": "0.268839",
-   "Market Value": "1133950.31",
-   "Shares Held": "1200000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "T-Mobile USA, Inc. 3.15% 11-FEB-2032",
-   "Ticker": "XS2997534768",
-   "Identifier": "",
-   "Weight": "0.266594",
-   "Market Value": "1124480.56",
-   "Shares Held": "1100000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Compass Group PLC 3.5% 15-JAN-2035",
+   "Name": "BANK GOSPODARSTWA KRAJOWEGO SA",
    "Ticker": "—",
-   "Identifier": "XS3232968985",
-   "Weight": "0.265597",
-   "Market Value": "1120274.74",
-   "Shares Held": "1100000",
+   "Identifier": "06237MAA1",
+   "Weight": "0.36315017",
+   "Market Value": "1545461.98",
+   "Shares Held": "1600000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "Credit Agricole Assurances Societe anonyme 1.5% 06-OCT-2031",
-   "Ticker": "FR14005RZ",
-   "Identifier": "",
-   "Weight": "0.264943",
-   "Market Value": "1117517.18",
-   "Shares Held": "1200000",
-   "Asset Category": ""
+   "Name": "J.P. MORGAN SECURITIES PLC",
+   "Ticker": "—",
+   "Identifier": "CCTSEK__00005142",
+   "Weight": "-0.00703858",
+   "Market Value": "-29954.17",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
   },
   {
-   "Name": "CNP Assurances SA 1.25% 27-JAN-2029",
+   "Name": "BNP PARIBAS",
    "Ticker": "—",
-   "Identifier": "FR0014007YA9",
-   "Weight": "0.262169",
-   "Market Value": "1105814.95",
+   "Identifier": "CCTUSD__00004452",
+   "Weight": "0.6064772",
+   "Market Value": "2580991.38",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "ASR NEDERLAND NV",
+   "Ticker": "—",
+   "Identifier": "XS2554581830",
+   "Weight": "0.32590422",
+   "Market Value": "1386954.03",
    "Shares Held": "1100000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "Haleon Netherlands Capital B.V. 1.75% 29-MAR-2030",
+   "Name": "BELFIUS BANK SA/NV",
    "Ticker": "—",
-   "Identifier": "XS2462324828",
-   "Weight": "0.26079",
-   "Market Value": "1099997.92",
-   "Shares Held": "1100000",
+   "Identifier": "BE0390266352",
+   "Weight": "0.32853557",
+   "Market Value": "1398152.27",
+   "Shares Held": "1300000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "In'li Societe anonyme 1.125% 02-JUL-2029",
-   "Ticker": "FR1343053",
-   "Identifier": "",
-   "Weight": "0.257824",
-   "Market Value": "1087488.48",
-   "Shares Held": "1100000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Assa Abloy AB 3.875% 13-SEP-2030",
+   "Name": "Citibank, National Association",
    "Ticker": "—",
-   "Identifier": "XS2678226114",
-   "Weight": "0.254083",
-   "Market Value": "1071711.82",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
+   "Identifier": "CCTCNH__00005107",
+   "Weight": "-0.01979873",
+   "Market Value": "-84257.67",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
   },
   {
-   "Name": "ING Groep N.V. 4.25% 26-AUG-2035",
+   "Name": "BNP PARIBAS",
    "Ticker": "—",
-   "Identifier": "XS2886191589",
-   "Weight": "0.251514",
-   "Market Value": "1060875.54",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
+   "Identifier": "CCTUSD__00004475",
+   "Weight": "-0.31084987",
+   "Market Value": "-1322887.05",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
   },
   {
-   "Name": "Erste Group Bank AG 3.25% 27-AUG-2032",
-   "Ticker": "AT0A3DGG",
-   "Identifier": "",
-   "Weight": "0.244572",
-   "Market Value": "1031594.28",
-   "Shares Held": "1000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "ENGIE SA 3.875% 06-MAR-2036",
-   "Ticker": "—",
-   "Identifier": "FR001400OJC7",
-   "Weight": "0.242906",
-   "Market Value": "1024566.16",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "JSC National Company KazMunayGas 3.5% 14-APR-2033",
-   "Ticker": "US48126PAA03",
-   "Identifier": "",
-   "Weight": "0.239132",
-   "Market Value": "1008648.42",
-   "Shares Held": "1170000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Power Finance Corporation Limited 3.95% 23-APR-2030",
-   "Ticker": "US73928RAB24",
-   "Identifier": "",
-   "Weight": "0.23391",
-   "Market Value": "986619.25",
-   "Shares Held": "1050000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Bulgaria 5.0% 05-MAR-2037",
-   "Ticker": "—",
-   "Identifier": "XS2890436087",
-   "Weight": "0.228083",
-   "Market Value": "962042.37",
-   "Shares Held": "1050000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Asian Development Bank 2.35% 21-JUN-2027",
-   "Ticker": "—",
-   "Identifier": "XS0307424274",
-   "Weight": "0.220768",
-   "Market Value": "931188.17",
-   "Shares Held": "150000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Germany 2.1% 12-APR-2029",
-   "Ticker": "BU3502",
-   "Identifier": "",
-   "Weight": "0.210686",
-   "Market Value": "888662.36",
-   "Shares Held": "850000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Corporacion Nacional del Cobre de Chile 3.0% 30-SEP-2029",
+   "Name": "CORPORACION NACIONAL DEL COBRE DEL CHILE SA",
    "Ticker": "—",
    "Identifier": "USP3143NBE33",
-   "Weight": "0.206385",
-   "Market Value": "870520.93",
+   "Weight": "0.20435329",
+   "Market Value": "869668.45",
    "Shares Held": "940000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "Government of Chile 5.65% 13-JAN-2037",
-   "Ticker": "US168863EE43",
-   "Identifier": "",
-   "Weight": "0.203938",
-   "Market Value": "860200",
-   "Shares Held": "880000",
-   "Asset Category": ""
+   "Name": "INDONESIA, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "455780EH5",
+   "Weight": "0.27042467",
+   "Market Value": "1150849.11",
+   "Shares Held": "1180000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Comision Federal de Electricidad SA de CV 3.875% 26-JUL-2033",
+   "Name": "BANCO SANTANDER SA",
+   "Ticker": "—",
+   "Identifier": "XS2705604234",
+   "Weight": "0.30003675",
+   "Market Value": "1276869.55",
+   "Shares Held": "1100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PERTAMINA HULU ENERGI PT",
+   "Ticker": "—",
+   "Identifier": "74448WAA2",
+   "Weight": "0.13461708",
+   "Market Value": "572891.33",
+   "Shares Held": "590000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "UNITED MEXICAN STATES - SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+   "Ticker": "—",
+   "Identifier": "91087BAR1",
+   "Weight": "0.29210751",
+   "Market Value": "1243125",
+   "Shares Held": "1530000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTDKK__00005148",
+   "Weight": "-0.00326965",
+   "Market Value": "-13914.68",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "NYKREDIT REALKREDIT A/S",
+   "Ticker": "—",
+   "Identifier": "DK0009548372",
+   "Weight": "1.09839007",
+   "Market Value": "4674430.17",
+   "Shares Held": "33800000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "JP MORGAN MORTGAGE TRUST 2024-3",
+   "Ticker": "—",
+   "Identifier": "46661HAE5",
+   "Weight": "0.59559812",
+   "Market Value": "2534693.17",
+   "Shares Held": "2579117.961",
+   "Asset Category": "ABS-O"
+  },
+  {
+   "Name": "US BANCORP",
+   "Ticker": "—",
+   "Identifier": "902973BE5",
+   "Weight": "0.5251348",
+   "Market Value": "2234821.69",
+   "Shares Held": "2000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CHILE, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "168863EE4",
+   "Weight": "0.19954365",
+   "Market Value": "849200",
+   "Shares Held": "880000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "FIGRE TRUST 2024-HE3",
+   "Ticker": "—",
+   "Identifier": "31684GAA0",
+   "Weight": "0.44885885",
+   "Market Value": "1910213.31",
+   "Shares Held": "1908196.73",
+   "Asset Category": "ABS-O"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTMXN__00005167",
+   "Weight": "-0.01510653",
+   "Market Value": "-64289",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "JAPAN, GOVERNMENT OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "JP1201771M76",
+   "Weight": "2.11235691",
+   "Market Value": "8989579.48",
+   "Shares Held": "2210000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MA MONEY RESIDENTIAL SECURITISATION TRUST 2026-2PP",
+   "Ticker": "—",
+   "Identifier": "AU3FN0110359",
+   "Weight": "0.39520316",
+   "Market Value": "1681870.23",
+   "Shares Held": "2420222.36",
+   "Asset Category": "ABS-O"
+  },
+  {
+   "Name": "UNITED KINGDOM - THE LORD COMMISSIONERS OF HER MAJESTY'S TREASURY DEBT MANAGEMENT OFFICE",
+   "Ticker": "—",
+   "Identifier": "GB00BM8Z2S21",
+   "Weight": "3.22574232",
+   "Market Value": "13727825.47",
+   "Shares Held": "13700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BUNDESREPUBLIK DEUTSCHLAND - BUNDESMINISTERIUM DER FINANZEN",
+   "Ticker": "—",
+   "Identifier": "DE000BU35025",
+   "Weight": "0.22006325",
+   "Market Value": "936525.47",
+   "Shares Held": "850000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "UBS GROUP AG",
+   "Ticker": "—",
+   "Identifier": "CH1255915014",
+   "Weight": "0.6238012",
+   "Market Value": "2654717.3",
+   "Shares Held": "2300000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTJPY__00004985",
+   "Weight": "-0.12079841",
+   "Market Value": "-514083.06",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "HALEON NETHERLANDS CAPITAL BV",
+   "Ticker": "—",
+   "Identifier": "XS2462324828",
+   "Weight": "0.27250304",
+   "Market Value": "1159694.06",
+   "Shares Held": "1100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTMXN__00004920",
+   "Weight": "-0.09871103",
+   "Market Value": "-420085.58",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "PERU, REPUBLIC OF - DIRECCION GENERAL DE CREDITO PUBLICO",
+   "Ticker": "—",
+   "Identifier": "715638DF6",
+   "Weight": "0.31786091",
+   "Market Value": "1352724",
+   "Shares Held": "1520000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "AUSTRALIA, COMMONWEALTH OF",
+   "Ticker": "—",
+   "Identifier": "AU0000249302",
+   "Weight": "0.66798304",
+   "Market Value": "2842742.44",
+   "Shares Held": "4500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "QUEENSLAND TREASURY CORP",
+   "Ticker": "—",
+   "Identifier": "AU3SG0001860",
+   "Weight": "0.75922281",
+   "Market Value": "3231032.48",
+   "Shares Held": "4900000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CANADA, HER MAJESTY IN RIGHT OF - DEPARTMENT OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "135087K37",
+   "Weight": "1.32084834",
+   "Market Value": "5621148.16",
+   "Shares Held": "8700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BANK OF AMERICA CORP",
+   "Ticker": "—",
+   "Identifier": "XS2987772402",
+   "Weight": "0.3108274",
+   "Market Value": "1322791.41",
+   "Shares Held": "1200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTEUR__00004679",
+   "Weight": "-0.00552512",
+   "Market Value": "-23513.33",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "POLAND, REPUBLIC OF - STATE TREASURY",
+   "Ticker": "—",
+   "Identifier": "PL0000116851",
+   "Weight": "1.6494125",
+   "Market Value": "7019422.1",
+   "Shares Held": "29200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTEUR__00005147",
+   "Weight": "-0.04881372",
+   "Market Value": "-207737.04",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "AXA SA",
+   "Ticker": "—",
+   "Identifier": "XS2431029441",
+   "Weight": "0.27671626",
+   "Market Value": "1177624.3",
+   "Shares Held": "1200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTGBP__00005044",
+   "Weight": "-0.01332702",
+   "Market Value": "-56715.94",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "PETRONAS CAPITAL LTD",
+   "Ticker": "—",
+   "Identifier": "716743AV1",
+   "Weight": "0.31511082",
+   "Market Value": "1341020.44",
+   "Shares Held": "1370000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NYKREDIT REALKREDIT A/S",
+   "Ticker": "—",
+   "Identifier": "DK0009541872",
+   "Weight": "1.16860043",
+   "Market Value": "4973225.13",
+   "Shares Held": "34700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "EFMT 2026-NQM1",
+   "Ticker": "—",
+   "Identifier": "26848AAE8",
+   "Weight": "0.31200353",
+   "Market Value": "1327796.69",
+   "Shares Held": "1356381.48",
+   "Asset Category": "ABS-O"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTKRW__00005111",
+   "Weight": "0.00280821",
+   "Market Value": "11950.95",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "UNITED KINGDOM - THE LORD COMMISSIONERS OF HER MAJESTY'S TREASURY DEBT MANAGEMENT OFFICE",
+   "Ticker": "—",
+   "Identifier": "GB00BT7J0027",
+   "Weight": "1.38518186",
+   "Market Value": "5894933",
+   "Shares Held": "4700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "J.P. MORGAN SECURITIES PLC",
+   "Ticker": "—",
+   "Identifier": "CCTSEK__00004916",
+   "Weight": "-0.04964781",
+   "Market Value": "-211286.71",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "ERSTE GROUP BANK AG",
+   "Ticker": "—",
+   "Identifier": "AT0000A3DGG2",
+   "Weight": "0.25476435",
+   "Market Value": "1084203.33",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW SOUTH WALES TREASURY CORP",
+   "Ticker": "—",
+   "Identifier": "AU3SG0001696",
+   "Weight": "0.62874916",
+   "Market Value": "2675774.38",
+   "Shares Held": "3900000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BULGARIA, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "XS2890436087",
+   "Weight": "0.22447605",
+   "Market Value": "955305.07",
+   "Shares Held": "1050000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTKRW__00005057",
+   "Weight": "0.00813418",
+   "Market Value": "34616.71",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "CANADA, HER MAJESTY IN RIGHT OF - DEPARTMENT OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "135087H72",
+   "Weight": "0.36142986",
+   "Market Value": "1538140.86",
+   "Shares Held": "3377000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HUNGARY, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "XS2010026305",
+   "Weight": "0.45531503",
+   "Market Value": "1937688.97",
+   "Shares Held": "1960000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BOARD OF TRADE OF THE CITY OF CHICAGO, INC.",
+   "Ticker": "—",
+   "Identifier": "BBG0210FQKQ0",
+   "Weight": "0.05652841",
+   "Market Value": "240568.56",
+   "Shares Held": "-144",
+   "Asset Category": "DIR"
+  },
+  {
+   "Name": "SOUTH KOREA, REPUBLIC OF - MINISTRY OF ECONOMY AND FINANCE",
+   "Ticker": "—",
+   "Identifier": "KR103502GCC8",
+   "Weight": "0.84129598",
+   "Market Value": "3580312.14",
+   "Shares Held": "4850000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ORSTED A/S",
+   "Ticker": "—",
+   "Identifier": "XS2591032235",
+   "Weight": "0.33226756",
+   "Market Value": "1414034.56",
+   "Shares Held": "1300000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "COMISION FEDERAL DE ELECTRICIDAD",
    "Ticker": "—",
    "Identifier": "USP30179BK34",
-   "Weight": "0.202543",
-   "Market Value": "854317.57",
+   "Weight": "0.20224442",
+   "Market Value": "860693.7",
    "Shares Held": "1040000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "GS Mortgage-Backed Securities Trust 2026-HE2  A1 5.32533% 25-OCT-2066",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.195415",
-   "Market Value": "824249.56",
-   "Shares Held": "823245.86",
-   "Asset Category": ""
+   "Name": "CREDIT AGRICOLE ASSURANCES SA",
+   "Ticker": "—",
+   "Identifier": "FR0014005RZ4",
+   "Weight": "0.27496907",
+   "Market Value": "1170188.75",
+   "Shares Held": "1200000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "PT Pertamina Hulu Energi 5.25% 21-MAY-2030",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.134809",
-   "Market Value": "568616.16",
-   "Shares Held": "590000",
-   "Asset Category": ""
+   "Name": "EUROPEAN UNION",
+   "Ticker": "—",
+   "Identifier": "EU000A3K4DW8",
+   "Weight": "2.89331364",
+   "Market Value": "12313105.24",
+   "Shares Held": "11500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CHINA, PEOPLE'S REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "CND10006VQZ5",
+   "Weight": "2.54805695",
+   "Market Value": "10843792.73",
+   "Shares Held": "68000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "EUROPEAN UNION",
+   "Ticker": "—",
+   "Identifier": "EU000A284469",
+   "Weight": "1.09908141",
+   "Market Value": "4677372.29",
+   "Shares Held": "10000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SOUTH KOREA, REPUBLIC OF - MINISTRY OF ECONOMY AND FINANCE",
+   "Ticker": "—",
+   "Identifier": "KR10350270C0",
+   "Weight": "0.72610676",
+   "Market Value": "3090100.15",
+   "Shares Held": "4100000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BARCLAYS MORTGAGE LOAN TRUST 2025-NQM3",
+   "Ticker": "—",
+   "Identifier": "06745VAA6",
+   "Weight": "0.42730924",
+   "Market Value": "1818504.42",
+   "Shares Held": "1840778.386",
+   "Asset Category": "ABS-O"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTKRW__00004785",
+   "Weight": "-0.00644051",
+   "Market Value": "-27408.95",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "J.P. MORGAN SECURITIES PLC",
+   "Ticker": "—",
+   "Identifier": "CCTCAD__00004917",
+   "Weight": "-0.0513477",
+   "Market Value": "-218520.93",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "CNP ASSURANCES SA",
+   "Ticker": "—",
+   "Identifier": "FR0014007YA9",
+   "Weight": "0.27436761",
+   "Market Value": "1167629.12",
+   "Shares Held": "1100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "KAZMUNAYGAS NATIONAL COMPANY JSC",
+   "Ticker": "—",
+   "Identifier": "48126PAA0",
+   "Weight": "0.23769479",
+   "Market Value": "1011560.21",
+   "Shares Held": "1170000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTAUD__00005101",
+   "Weight": "-0.02212597",
+   "Market Value": "-94161.71",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "INSTITUTIONAL FIDUCIARY TRUST",
+   "Ticker": "—",
+   "Identifier": "457756500",
+   "Weight": "10.26572292",
+   "Market Value": "43687944.8",
+   "Shares Held": "43687944.8",
+   "Asset Category": "STIV"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004472",
+   "Weight": "0.0303396",
+   "Market Value": "129116.55",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "VERUS SECURITIZATION TRUST 2026-R1",
+   "Ticker": "—",
+   "Identifier": "92490JAC6",
+   "Weight": "0.416056",
+   "Market Value": "1770613.88",
+   "Shares Held": "1790533.93",
+   "Asset Category": "ABS-O"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004453",
+   "Weight": "0.04673958",
+   "Market Value": "198910.11",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "JAPAN, GOVERNMENT OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "JP1051611P92",
+   "Weight": "0.6536754",
+   "Market Value": "2781853.26",
+   "Shares Held": "450000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Citibank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004466",
+   "Weight": "0.08261521",
+   "Market Value": "351586.43",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004576",
+   "Weight": "0.04089477",
+   "Market Value": "174036.32",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "HEATHROW FUNDING LTD",
+   "Ticker": "—",
+   "Identifier": "XS2328823104",
+   "Weight": "0.35332721",
+   "Market Value": "1503658.3",
+   "Shares Held": "1500000",
+   "Asset Category": "ABS-O"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004449",
+   "Weight": "0.07880988",
+   "Market Value": "335392.02",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "J.P. MORGAN SECURITIES PLC",
+   "Ticker": "—",
+   "Identifier": "CCTCAD__00005137",
+   "Weight": "-0.00904363",
+   "Market Value": "-38487.05",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "SPAIN, KINGDOM OF - MINISTERIO DE ECONOMIA Y HACIENDA",
+   "Ticker": "—",
+   "Identifier": "ES0000012G34",
+   "Weight": "2.62803437",
+   "Market Value": "11184153.45",
+   "Shares Held": "10800000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "AUSTRALIA, COMMONWEALTH OF",
+   "Ticker": "—",
+   "Identifier": "AU000XCLWAR9",
+   "Weight": "0.9223305",
+   "Market Value": "3925171.6",
+   "Shares Held": "5900000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BELGIUM, KINGDOM OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "BE0000343526",
+   "Weight": "1.66358776",
+   "Market Value": "7079747.89",
+   "Shares Held": "11000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SPAIN, KINGDOM OF - MINISTERIO DE ECONOMIA Y HACIENDA",
+   "Ticker": "—",
+   "Identifier": "ES0000012932",
+   "Weight": "1.36412057",
+   "Market Value": "5805302.22",
+   "Shares Held": "5100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTAUD__00005012",
+   "Weight": "-0.01946975",
+   "Market Value": "-82857.64",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTGBP__00004768",
+   "Weight": "-0.03458734",
+   "Market Value": "-147193.71",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "ING GROEP NV",
+   "Ticker": "—",
+   "Identifier": "XS2886191589",
+   "Weight": "0.26305036",
+   "Market Value": "1119466.19",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "POLAND, REPUBLIC OF - STATE TREASURY",
+   "Ticker": "—",
+   "Identifier": "PL0000111498",
+   "Weight": "1.65394329",
+   "Market Value": "7038703.84",
+   "Shares Held": "29200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SPAIN, KINGDOM OF - MINISTERIO DE ECONOMIA Y HACIENDA",
+   "Ticker": "—",
+   "Identifier": "ES0000012B88",
+   "Weight": "1.44101969",
+   "Market Value": "6132562.61",
+   "Shares Held": "5600000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "COMPASS GROUP PLC",
+   "Ticker": "—",
+   "Identifier": "XS3232968985",
+   "Weight": "0.27430101",
+   "Market Value": "1167345.67",
+   "Shares Held": "1100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "UNITED KINGDOM - THE LORD COMMISSIONERS OF HER MAJESTY'S TREASURY DEBT MANAGEMENT OFFICE",
+   "Ticker": "—",
+   "Identifier": "GB00B24FF097",
+   "Weight": "3.42530621",
+   "Market Value": "14577111.58",
+   "Shares Held": "11040000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CANADA, HER MAJESTY IN RIGHT OF - DEPARTMENT OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "135087XW9",
+   "Weight": "1.60886598",
+   "Market Value": "6846867.86",
+   "Shares Held": "9000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "VERIZON COMMUNICATIONS INC",
+   "Ticker": "—",
+   "Identifier": "92343VBX1",
+   "Weight": "0.42829908",
+   "Market Value": "1822716.91",
+   "Shares Held": "1500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "COMMERZBANK AG",
+   "Ticker": "—",
+   "Identifier": "DE000CZ45ZA0",
+   "Weight": "0.33648101",
+   "Market Value": "1431965.78",
+   "Shares Held": "1300000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ENGIE SA",
+   "Ticker": "—",
+   "Identifier": "FR001400OJC7",
+   "Weight": "0.25130602",
+   "Market Value": "1069485.68",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Citibank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTCNH__00004763",
+   "Weight": "-0.00923148",
+   "Market Value": "-39286.52",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "NYKREDIT REALKREDIT A/S",
+   "Ticker": "—",
+   "Identifier": "DK0030523386",
+   "Weight": "0.49400602",
+   "Market Value": "2102346.61",
+   "Shares Held": "1900000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTJPY__00005102",
+   "Weight": "-0.01524817",
+   "Market Value": "-64891.81",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "Citibank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004461",
+   "Weight": "-0.13626599",
+   "Market Value": "-579908.59",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "UNITED KINGDOM - THE LORD COMMISSIONERS OF HER MAJESTY'S TREASURY DEBT MANAGEMENT OFFICE",
+   "Ticker": "—",
+   "Identifier": "GB00BQC4R999",
+   "Weight": "1.3527528",
+   "Market Value": "5756924.29",
+   "Shares Held": "5100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HELLENIC REPUBLIC - MINISTRY OF FINANCE GENERAL ACCOUNTING OFFICE PUBLIC DEBT DIVISION",
+   "Ticker": "—",
+   "Identifier": "GR0124042764",
+   "Weight": "2.02376869",
+   "Market Value": "8612573.64",
+   "Shares Held": "8300000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "UNILEVER CAPITAL CORP",
+   "Ticker": "—",
+   "Identifier": "XS2632655135",
+   "Weight": "0.40937191",
+   "Market Value": "1742168.33",
+   "Shares Held": "1600000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ASIAN DEVELOPMENT BANK",
+   "Ticker": "—",
+   "Identifier": "XS0307424274",
+   "Weight": "0.22548414",
+   "Market Value": "959595.24",
+   "Shares Held": "150000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTGBP__00005003",
+   "Weight": "-0.10478012",
+   "Market Value": "-445913.85",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "UNITED MEXICAN STATES - SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+   "Ticker": "—",
+   "Identifier": "MX0MGO0001L9",
+   "Weight": "2.74868698",
+   "Market Value": "11697616.02",
+   "Shares Held": "235000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004777",
+   "Weight": "0.22347577",
+   "Market Value": "951048.18",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "Citibank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTPLN__00005136",
+   "Weight": "-0.00509374",
+   "Market Value": "-21677.47",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTEUR__00005238",
+   "Weight": "-0.01837503",
+   "Market Value": "-78198.81",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "BNP PARIBAS",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004464",
+   "Weight": "-0.65620429",
+   "Market Value": "-2792615.5",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "ASSA ABLOY AB",
+   "Ticker": "—",
+   "Identifier": "XS2678226114",
+   "Weight": "0.26563477",
+   "Market Value": "1130464.69",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "J.P. MORGAN SECURITIES PLC",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00004456",
+   "Weight": "0.08431561",
+   "Market Value": "358822.82",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "JAPAN, GOVERNMENT OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "JP1201441D44",
+   "Weight": "3.2172456",
+   "Market Value": "13691665.87",
+   "Shares Held": "2300000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MINISTERO DELL'ECONOMIA E DELLE FINANZE - DIPARTIMENTO DEL TESORO",
+   "Ticker": "—",
+   "Identifier": "IT0005398406",
+   "Weight": "1.22948507",
+   "Market Value": "5232332.51",
+   "Shares Held": "7200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Citibank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTPLN__00004992",
+   "Weight": "-0.05075744",
+   "Market Value": "-216008.95",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
   }
  ]
 }

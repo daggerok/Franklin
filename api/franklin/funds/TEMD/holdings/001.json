@@ -2,7 +2,7 @@
  "ticker": "TEMD",
  "page": 1,
  "pageSize": 250,
- "totalRows": 53,
+ "totalRows": 76,
  "headers": [
   "Name",
   "Ticker",
@@ -14,481 +14,688 @@
  ],
  "rows": [
   {
-   "Name": "Commerzbank AG 4.25% 30-MAR-2004",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "9.461674",
-   "Market Value": "4383146.64",
-   "Shares Held": "4450000",
-   "Asset Category": ""
+   "Name": "ARGENTINA, REPUBLIC OF - SUBSECRETARIA DE FINANCIAMIENTO",
+   "Ticker": "—",
+   "Identifier": "040114HU7",
+   "Weight": "1.8373493",
+   "Market Value": "879690",
+   "Shares Held": "1180000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Government of Brazil 10.0% 01-JAN-2033",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "4.903218",
-   "Market Value": "2271429.19",
-   "Shares Held": "15010000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of South Africa 9.0% 31-JAN-2040",
-   "Ticker": "ZAG00012598",
-   "Identifier": "",
-   "Weight": "4.243831",
-   "Market Value": "1965966.51",
-   "Shares Held": "35150000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Colombia 6.25% 09-JUL-2036",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "4.242789",
-   "Market Value": "1965483.81",
-   "Shares Held": "10350000000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of the Dominican Republic 6.85% 27-JAN-2045",
-   "Ticker": "US25714PCW68",
-   "Identifier": "",
-   "Weight": "4.062581",
-   "Market Value": "1882002",
-   "Shares Held": "2040000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "TREASURY ISSUES (SHORT-TERM)",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "3.986986",
-   "Market Value": "1846982.5",
-   "Shares Held": "1846982.5",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Saudi Arabia 5.0% 16-JAN-2034",
-   "Ticker": "US80413TBG31",
-   "Identifier": "",
-   "Weight": "3.817918",
-   "Market Value": "1768661",
-   "Shares Held": "1890000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Panama 6.7% 26-JAN-2036",
-   "Ticker": "US698299AW45",
-   "Identifier": "",
-   "Weight": "3.411151",
-   "Market Value": "1580225",
-   "Shares Held": "1550000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Kazakhstan 4.714% 09-APR-2035",
+   "Name": "KAZAKHSTAN, REPUBLIC OF - MINISTRY OF FINANCE",
    "Ticker": "—",
    "Identifier": "XS2914770974",
-   "Weight": "3.249659",
-   "Market Value": "1505413.37",
+   "Weight": "3.13023795",
+   "Market Value": "1498701.97",
    "Shares Held": "1620000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "Government of Nigeria 10.375% 09-DEC-2034",
-   "Ticker": "US65412AFD90",
-   "Identifier": "",
-   "Weight": "3.137212",
-   "Market Value": "1453322.19",
-   "Shares Held": "1310000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of the Philippines 6.375% 23-OCT-2034",
-   "Ticker": "US718286BG11",
-   "Identifier": "",
-   "Weight": "2.946862",
-   "Market Value": "1365141.9",
-   "Shares Held": "1340000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Romania 6.375% 30-JAN-2034",
-   "Ticker": "US77586RAU41",
-   "Identifier": "",
-   "Weight": "2.922919",
-   "Market Value": "1354050.17",
-   "Shares Held": "1400000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Poland 5.375% 12-FEB-2035",
-   "Ticker": "US857524AH50",
-   "Identifier": "",
-   "Weight": "2.920648",
-   "Market Value": "1352998.24",
-   "Shares Held": "1420000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Ecuador 6.9% 31-JUL-2035",
-   "Ticker": "—",
-   "Identifier": "XS2214238524",
-   "Weight": "2.618295",
-   "Market Value": "1212932.64",
-   "Shares Held": "1432000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Government of Peru 5.5% 30-MAR-2036",
-   "Ticker": "US715638FC12",
-   "Identifier": "",
-   "Weight": "2.610852",
-   "Market Value": "1209484.5",
-   "Shares Held": "1270000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Hungary 5.5% 16-JUN-2034",
-   "Ticker": "FX25",
-   "Identifier": "",
-   "Weight": "2.543752",
-   "Market Value": "1178400.24",
-   "Shares Held": "1220000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Turkey 9.375% 19-JAN-2033",
-   "Ticker": "US900123DG28",
-   "Identifier": "",
-   "Weight": "2.475352",
-   "Market Value": "1146713.82",
-   "Shares Held": "1070000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "CORPORATE BOND",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "2.45967",
-   "Market Value": "1139449.08",
-   "Shares Held": "1139449.08",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Indonesia 4.9% 16-APR-2036",
-   "Ticker": "US455780ED45",
-   "Identifier": "",
-   "Weight": "2.435822",
-   "Market Value": "1128401.16",
-   "Shares Held": "1250000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Uruguay 5.442% 14-FEB-2037",
-   "Ticker": "US760942BH42",
-   "Identifier": "",
-   "Weight": "2.38728",
-   "Market Value": "1105914",
-   "Shares Held": "1140000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Panama 4.5% 15-MAY-2047",
-   "Ticker": "US698299BG85",
-   "Identifier": "",
-   "Weight": "1.964154",
-   "Market Value": "909900",
-   "Shares Held": "1200000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "CBB International Sukuk Programme Co. Wll 5.875% 05-JUN-2032",
-   "Ticker": "US124808AA42",
-   "Identifier": "",
-   "Weight": "1.939736",
-   "Market Value": "898588.11",
-   "Shares Held": "960000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Kenya 6.3% 23-JAN-2034",
-   "Ticker": "58SK",
-   "Identifier": "",
-   "Weight": "1.84878",
-   "Market Value": "856452.4",
-   "Shares Held": "990000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Uzbekistan 3.7% 25-NOV-2030",
-   "Ticker": "US91822Q2C08",
-   "Identifier": "",
-   "Weight": "1.825206",
-   "Market Value": "845531.62",
-   "Shares Held": "930000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Argentina 5.0% 09-JAN-2038",
-   "Ticker": "GD38.CI",
-   "Identifier": "",
-   "Weight": "1.808771",
-   "Market Value": "837918",
-   "Shares Held": "1180000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Malaysia Sovereign Sukuk Bhd. 4.236% 22-APR-2045",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "1.774106",
-   "Market Value": "821859.74",
-   "Shares Held": "1010000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Ivory Coast 8.075% 01-APR-2036",
-   "Ticker": "US221625AV83",
-   "Identifier": "",
-   "Weight": "1.750749",
-   "Market Value": "811039.17",
-   "Shares Held": "790000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Mexico 6.875% 13-MAY-2037",
-   "Ticker": "US91087BBC37",
-   "Identifier": "",
-   "Weight": "1.478566",
-   "Market Value": "684950",
-   "Shares Held": "700000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Egypt 7.625% 29-MAY-2032",
-   "Ticker": "02ZO",
-   "Identifier": "",
-   "Weight": "1.476831",
-   "Market Value": "684145.93",
-   "Shares Held": "710000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Ghana 5.0% 03-JUL-2035",
-   "Ticker": "US374422AP83",
-   "Identifier": "",
-   "Weight": "1.449166",
-   "Market Value": "671329.97",
-   "Shares Held": "770000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Costa Rica 7.0% 04-APR-2044",
-   "Ticker": "US221602AC91",
-   "Identifier": "",
-   "Weight": "1.446902",
-   "Market Value": "670281.4",
-   "Shares Held": "670000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Guatemala 6.6% 13-JUN-2036",
-   "Ticker": "US401494AW96",
-   "Identifier": "",
-   "Weight": "1.359881",
-   "Market Value": "629968.5",
-   "Shares Held": "630000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Colombia 6.125% 18-JAN-2041",
-   "Ticker": "US195325BM66",
-   "Identifier": "",
-   "Weight": "1.188304",
-   "Market Value": "550485",
-   "Shares Held": "650000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Paraguay 6.1% 11-AUG-2044",
-   "Ticker": "US699149AB65",
-   "Identifier": "",
-   "Weight": "1.172988",
-   "Market Value": "543390",
-   "Shares Held": "590000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Oman 6.25% 25-JAN-2031",
-   "Ticker": "US68205LAS25",
-   "Identifier": "",
-   "Weight": "1.12024",
-   "Market Value": "518954.27",
-   "Shares Held": "510000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Sri Lanka 3.35% 15-MAR-2033",
-   "Ticker": "—",
-   "Identifier": "XS2966241791",
-   "Weight": "1.115614",
-   "Market Value": "516811.16",
-   "Shares Held": "550000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Government of Egypt 7.625% 20-MAY-2034",
-   "Ticker": "US03846JAJ97",
-   "Identifier": "",
-   "Weight": "1.032804",
-   "Market Value": "478449.47",
-   "Shares Held": "510000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Hungary 4.75% 24-NOV-2032",
-   "Ticker": "—",
-   "Identifier": "HU0000405550",
-   "Weight": "1.012075",
-   "Market Value": "468846.6",
-   "Shares Held": "166600000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "Government of The Republic of Angola 9.875% 31-MAR-2037",
-   "Ticker": "US035198AL45",
-   "Identifier": "",
-   "Weight": "1.000801",
-   "Market Value": "463623.94",
-   "Shares Held": "500000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of The Republic of Angola 8.75% 14-APR-2032",
-   "Ticker": "RK21",
-   "Identifier": "",
-   "Weight": "0.989256",
-   "Market Value": "458275.79",
-   "Shares Held": "490000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Peru 5.875% 08-AUG-2054",
-   "Ticker": "US715638EC21",
-   "Identifier": "",
-   "Weight": "0.970668",
-   "Market Value": "449664.63",
-   "Shares Held": "500000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Uruguay 4.125% 20-NOV-2045",
-   "Ticker": "URYA",
-   "Identifier": "",
-   "Weight": "0.958935",
-   "Market Value": "444229.5",
-   "Shares Held": "570000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Brazil 10.0% 01-JAN-2035",
-   "Ticker": "-",
-   "Identifier": "BR10",
-   "Weight": "0.916801",
-   "Market Value": "424710.43",
-   "Shares Held": "2910000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Pakistan 7.375% 08-APR-2031",
-   "Ticker": "17PC",
-   "Identifier": "",
-   "Weight": "0.903695",
-   "Market Value": "418639.4",
-   "Shares Held": "440000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Institutional Fiduciary Trust Money Market Portfolio",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.73014",
-   "Market Value": "338239.24",
-   "Shares Held": "338239.24",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Government of Hungary 6.75% 23-JUL-2031",
+   "Name": "HUNGARY, REPUBLIC OF - MINISTRY OF FINANCE",
    "Ticker": "—",
    "Identifier": "HU0000407317",
-   "Weight": "0.681192",
-   "Market Value": "315564.19",
+   "Weight": "0.68907736",
+   "Market Value": "329917.92",
    "Shares Held": "103200000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "Government of Mongolia 6.625% 25-FEB-2030",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.528053",
-   "Market Value": "244621.94",
-   "Shares Held": "250000",
-   "Asset Category": ""
+   "Name": "HUNGARY, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "445545AQ9",
+   "Weight": "2.86111059",
+   "Market Value": "1369848.6",
+   "Shares Held": "1420000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Government of El Salvador 9.65% 21-NOV-2054",
-   "Ticker": "US283875CG53",
-   "Identifier": "",
-   "Weight": "0.498054",
-   "Market Value": "230725",
-   "Shares Held": "220000",
-   "Asset Category": ""
+   "Name": "NIGERIA, FEDERAL REPUBLIC OF - DEBT MANAGEMENT OFFICE (THE)",
+   "Ticker": "—",
+   "Identifier": "65412AFD9",
+   "Weight": "3.13480155",
+   "Market Value": "1500886.94",
+   "Shares Held": "1310000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Government of Benin 7.96% 13-FEB-2038",
-   "Ticker": "US08205QAA67",
-   "Identifier": "",
-   "Weight": "0.433645",
-   "Market Value": "200887.15",
-   "Shares Held": "200000",
-   "Asset Category": ""
+   "Name": "Morgan Stanley Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000534",
+   "Weight": "0.0594404",
+   "Market Value": "28459",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
   },
   {
-   "Name": "Government of Kyrgyzstan 7.75% 03-JUN-2030",
-   "Ticker": "US50158LAA61",
-   "Identifier": "",
-   "Weight": "0.430693",
-   "Market Value": "199519.74",
-   "Shares Held": "200000",
-   "Asset Category": ""
+   "Name": "PHILIPPINES, REPUBLIC OF - DEPARTMENT OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "718286BG1",
+   "Weight": "2.86213619",
+   "Market Value": "1370339.64",
+   "Shares Held": "1340000",
+   "Asset Category": "DBT"
   },
   {
-   "Name": "Government of Oman 6.5% 08-MAR-2047",
-   "Ticker": "US682051AF48",
-   "Identifier": "",
-   "Weight": "0.423851",
-   "Market Value": "196350.18",
-   "Shares Held": "200000",
-   "Asset Category": ""
+   "Name": "Morgan Stanley Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTMYR__00000829",
+   "Weight": "-0.01211165",
+   "Market Value": "-5798.84",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
   },
   {
-   "Name": "Government of Gabon 6.625% 06-FEB-2031",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.417366",
-   "Market Value": "193345.91",
+   "Name": "PANAMA, REPUBLIC OF - MINISTRY OF PLANNING AND ECONOMIC POLICY",
+   "Ticker": "—",
+   "Identifier": "698299BG8",
+   "Weight": "1.86460596",
+   "Market Value": "892740",
+   "Shares Held": "1200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "TURKEY, REPUBLIC OF UNDERSECRETARIAT OF TREASURY",
+   "Ticker": "—",
+   "Identifier": "900123DG2",
+   "Weight": "2.43278215",
+   "Market Value": "1164772.6",
+   "Shares Held": "1070000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "COLOMBIA, REPUBLIC OF - MINISTERO DE HACIENDA Y CREDITO PUBLICO",
+   "Ticker": "—",
+   "Identifier": "COL17CT03748",
+   "Weight": "3.68223419",
+   "Market Value": "1762987.9",
+   "Shares Held": "9090000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Citibank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTEGP__00000858",
+   "Weight": "0.00385935",
+   "Market Value": "1847.79",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "EGYPT, ARAB REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "03846JAJ9",
+   "Weight": "1.00864226",
+   "Market Value": "482919.88",
+   "Shares Held": "510000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ROMANIA, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "77586RAU4",
+   "Weight": "2.79831012",
+   "Market Value": "1339780.86",
+   "Shares Held": "1400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "POLAND, REPUBLIC OF - STATE TREASURY",
+   "Ticker": "—",
+   "Identifier": "857524AH5",
+   "Weight": "2.82740494",
+   "Market Value": "1353710.94",
+   "Shares Held": "1420000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Citibank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000680",
+   "Weight": "-0.02118352",
+   "Market Value": "-10142.29",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "SRI LANKA, GOVERNMENT OF",
+   "Ticker": "—",
+   "Identifier": "XS2966241791",
+   "Weight": "1.08761636",
+   "Market Value": "520731.27",
+   "Shares Held": "550000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Central Bank of Nigeria",
+   "Ticker": "—",
+   "Identifier": "NGO3J1512269",
+   "Weight": "1.02743024",
+   "Market Value": "491915.23",
+   "Shares Held": "670200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Citibank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTEGP__00000636",
+   "Weight": "0.01872514",
+   "Market Value": "8965.26",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "OMAN, GOVERNMENT OF THE SULTANATE OF",
+   "Ticker": "—",
+   "Identifier": "68205LAS2",
+   "Weight": "1.50210934",
+   "Market Value": "719183.1",
+   "Shares Held": "710000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "JPMorgan Chase Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000336",
+   "Weight": "0.05330122",
+   "Market Value": "25519.67",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "COLOMBIA, REPUBLIC OF - MINISTERO DE HACIENDA Y CREDITO PUBLICO",
+   "Ticker": "—",
+   "Identifier": "195325BM6",
+   "Weight": "1.14412689",
+   "Market Value": "547787.5",
+   "Shares Held": "650000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "INDONESIA, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "455780ED4",
+   "Weight": "2.3633289",
+   "Market Value": "1131519.63",
+   "Shares Held": "1250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HSBC BANK PLC",
+   "Ticker": "—",
+   "Identifier": "CCTUYU__00000732",
+   "Weight": "0.00551351",
+   "Market Value": "2639.77",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "Morgan Stanley Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000669",
+   "Weight": "0.05460975",
+   "Market Value": "26146.17",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "PAKISTAN, ISLAMIC REPUBLIC OF",
+   "Ticker": "—",
+   "Identifier": "695847AT0",
+   "Weight": "0.89649862",
+   "Market Value": "429227.51",
+   "Shares Held": "440000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "GABON, REPUBLIC OF - MINISTRY OF PUBLIC ACCOUNTS AND DEBT",
+   "Ticker": "—",
+   "Identifier": "362420AD3",
+   "Weight": "0.40252528",
+   "Market Value": "192721.91",
    "Shares Held": "230000",
-   "Asset Category": ""
+   "Asset Category": "DBT"
   },
   {
-   "Name": "U.S. Dollar",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "-7.486492",
-   "Market Value": "-3468138.35",
-   "Shares Held": "-3468138.35",
-   "Asset Category": ""
+   "Name": "UZBEKISTAN, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "91822Q2C0",
+   "Weight": "1.75800827",
+   "Market Value": "841702.93",
+   "Shares Held": "930000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PERU, REPUBLIC OF - DIRECCION GENERAL DE CREDITO PUBLICO",
+   "Ticker": "—",
+   "Identifier": "715638FC1",
+   "Weight": "2.51224292",
+   "Market Value": "1202817",
+   "Shares Held": "1270000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "URUGUAY, REPUBLICA ORIENTAL DEL - MINISTERIO DE ECONOMIA Y FINANZAS",
+   "Ticker": "—",
+   "Identifier": "760942BH4",
+   "Weight": "2.26317974",
+   "Market Value": "1083570",
+   "Shares Held": "1140000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Morgan Stanley Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000641",
+   "Weight": "-0.40069587",
+   "Market Value": "-191846.02",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "HUNGARY, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "HU0000405550",
+   "Weight": "1.01385853",
+   "Market Value": "485417.34",
+   "Shares Held": "166600000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BENIN, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "08205QAA6",
+   "Weight": "0.42397663",
+   "Market Value": "202992.43",
+   "Shares Held": "200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+   "Ticker": "—",
+   "Identifier": "CCTHUF__00000716",
+   "Weight": "-0.03874967",
+   "Market Value": "-18552.65",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "EL SALVADOR, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "283875CG5",
+   "Weight": "0.5046404",
+   "Market Value": "241612.8",
+   "Shares Held": "220000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MONGOLIA, GOVERNMENT OF",
+   "Ticker": "—",
+   "Identifier": "60937LAJ4",
+   "Weight": "0.5221521",
+   "Market Value": "249997.09",
+   "Shares Held": "250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Morgan Stanley Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000670",
+   "Weight": "0.10079599",
+   "Market Value": "48259.32",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "OMAN, GOVERNMENT OF THE SULTANATE OF",
+   "Ticker": "—",
+   "Identifier": "682051AF4",
+   "Weight": "0.40279388",
+   "Market Value": "192850.51",
+   "Shares Held": "200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "INSTITUTIONAL FIDUCIARY TRUST",
+   "Ticker": "—",
+   "Identifier": "457756500",
+   "Weight": "1.26292034",
+   "Market Value": "604663.68",
+   "Shares Held": "604663.68",
+   "Asset Category": "STIV"
+  },
+  {
+   "Name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+   "Ticker": "—",
+   "Identifier": "CCTINR__00000848",
+   "Weight": "-0.01779663",
+   "Market Value": "-8520.71",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "JPMorgan Chase Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTGBP__00000409",
+   "Weight": "-0.00675717",
+   "Market Value": "-3235.21",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "ANGOLA, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "035198AF7",
+   "Weight": "1.01078904",
+   "Market Value": "483947.72",
+   "Shares Held": "490000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "EGYPT, ARAB REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "EGT9980J1R16",
+   "Weight": "3.80922053",
+   "Market Value": "1823786.69",
+   "Shares Held": "101000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SAUDI ARABIA, KINGDOM OF",
+   "Ticker": "—",
+   "Identifier": "80413TBG3",
+   "Weight": "4.13623432",
+   "Market Value": "1980355.05",
+   "Shares Held": "2090000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "DOMINICAN, REPUBLIC OF - MINISTERIO DE HACIENDA",
+   "Ticker": "—",
+   "Identifier": "25714PCW6",
+   "Weight": "3.31729596",
+   "Market Value": "1588262",
+   "Shares Held": "1690000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "UNITED MEXICAN STATES - SECRETARIA DE HACIENDA Y CREDITO PUBLICO",
+   "Ticker": "—",
+   "Identifier": "91087BBC3",
+   "Weight": "1.43477579",
+   "Market Value": "686945",
+   "Shares Held": "700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "GUATEMALA, REPUBLIC OF - MINISTRY OF PUBLIC FINANCE",
+   "Ticker": "—",
+   "Identifier": "401494AW9",
+   "Weight": "1.31123317",
+   "Market Value": "627795",
+   "Shares Held": "630000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CENTRAL BANK OF NIGERIA",
+   "Ticker": "—",
+   "Identifier": "NGO9G0610265",
+   "Weight": "1.09307972",
+   "Market Value": "523347.03",
+   "Shares Held": "695700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PARAGUAY, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "699149AB6",
+   "Weight": "1.14541662",
+   "Market Value": "548405",
+   "Shares Held": "590000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Citibank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000859",
+   "Weight": "-0.00259197",
+   "Market Value": "-1240.99",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "SOUTH AFRICA, REPUBLIC OF - NATIONAL TREASURY",
+   "Ticker": "—",
+   "Identifier": "ZAG000125980",
+   "Weight": "4.36308074",
+   "Market Value": "2088965.06",
+   "Shares Held": "35150000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ANGOLA, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "035198AL4",
+   "Weight": "1.03928889",
+   "Market Value": "497592.94",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "COSTA RICA, REPUBLIC OF",
+   "Ticker": "—",
+   "Identifier": "221602AC9",
+   "Weight": "1.40708052",
+   "Market Value": "673685",
+   "Shares Held": "670000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "COTE D'IVOIRE, REPUBLIC OF",
+   "Ticker": "—",
+   "Identifier": "221625AV8",
+   "Weight": "1.70138986",
+   "Market Value": "814595.05",
+   "Shares Held": "790000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CBB INTERNATIONAL SUKUK PROGRAMME COMPANY W.L.L.",
+   "Ticker": "—",
+   "Identifier": "124808AA4",
+   "Weight": "1.86517002",
+   "Market Value": "893010.06",
+   "Shares Held": "960000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "JPMORGAN CHASE BANK, NATIONAL ASSOCIATION",
+   "Ticker": "—",
+   "Identifier": "734544",
+   "Weight": "-0.14076046",
+   "Market Value": "-67393.59",
+   "Shares Held": "1",
+   "Asset Category": "DIR"
+  },
+  {
+   "Name": "URUGUAY, REPUBLICA ORIENTAL DEL - MINISTERIO DE ECONOMIA Y FINANZAS",
+   "Ticker": "—",
+   "Identifier": "760942AY8",
+   "Weight": "0.92979662",
+   "Market Value": "445170",
+   "Shares Held": "570000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Morgan Stanley Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000668",
+   "Weight": "-0.01342711",
+   "Market Value": "-6428.66",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
+   "Ticker": "—",
+   "Identifier": "CCTINR__00000715",
+   "Weight": "-0.00762952",
+   "Market Value": "-3652.88",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "JPMorgan Chase Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000683",
+   "Weight": "0.01331535",
+   "Market Value": "6375.15",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "ECUADOR, REPUBLICA DEL - MINISTERIO DE FINANZAS Y CREDITO PUBLICO",
+   "Ticker": "—",
+   "Identifier": "XS2214238524",
+   "Weight": "2.35447388",
+   "Market Value": "1127280",
+   "Shares Held": "1320000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "EGYPT, ARAB REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "03846JX54",
+   "Weight": "1.44415459",
+   "Market Value": "691435.4",
+   "Shares Held": "710000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Central Bank of Nigeria",
+   "Ticker": "—",
+   "Identifier": "NGO5J0501276",
+   "Weight": "1.32423921",
+   "Market Value": "634022.06",
+   "Shares Held": "880600000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BRAZIL, FEDERATIVE REPUBLIC OF - SECRETARIA DO TESOURO NACIONAL",
+   "Ticker": "—",
+   "Identifier": "BRSTNCNTF212",
+   "Weight": "5.91260785",
+   "Market Value": "2830850.94",
+   "Shares Held": "17400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "JPMorgan Chase Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTMXN__00000827",
+   "Weight": "-0.33003665",
+   "Market Value": "-158015.65",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "PANAMA, REPUBLIC OF - MINISTRY OF PLANNING AND ECONOMIC POLICY",
+   "Ticker": "—",
+   "Identifier": "698299AW4",
+   "Weight": "3.2676502",
+   "Market Value": "1564492.5",
+   "Shares Held": "1550000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MALAYSIA SOVEREIGN SUKUK BHD",
+   "Ticker": "—",
+   "Identifier": "56108LAB2",
+   "Weight": "2.44208086",
+   "Market Value": "1169224.66",
+   "Shares Held": "1440000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Morgan Stanley Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000792",
+   "Weight": "0.01570357",
+   "Market Value": "7518.59",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "GHANA, REPUBLIC OF",
+   "Ticker": "—",
+   "Identifier": "374422AP8",
+   "Weight": "1.43150414",
+   "Market Value": "685378.59",
+   "Shares Held": "770000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Morgan Stanley Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000667",
+   "Weight": "0.08007377",
+   "Market Value": "38337.89",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "KYRGYZSTAN, REPUBLIC OF - MINISTRY OF FINANCE",
+   "Ticker": "—",
+   "Identifier": "50158LAA6",
+   "Weight": "0.41497786",
+   "Market Value": "198683.98",
+   "Shares Held": "200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PERU, REPUBLIC OF - DIRECCION GENERAL DE CREDITO PUBLICO",
+   "Ticker": "—",
+   "Identifier": "715638EC2",
+   "Weight": "0.93346969",
+   "Market Value": "446928.6",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "JPMorgan Chase Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000794",
+   "Weight": "0.01356245",
+   "Market Value": "6493.46",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "KENYA, GOVERNMENT OF",
+   "Ticker": "—",
+   "Identifier": "491798AL8",
+   "Weight": "1.81173667",
+   "Market Value": "867427.13",
+   "Shares Held": "990000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "Morgan Stanley Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000795",
+   "Weight": "0.01499321",
+   "Market Value": "7178.48",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
+  },
+  {
+   "Name": "Morgan Stanley Bank, National Association",
+   "Ticker": "—",
+   "Identifier": "CCTUSD__00000793",
+   "Weight": "0.02738939",
+   "Market Value": "13113.55",
+   "Shares Held": "1",
+   "Asset Category": "DFE"
   }
  ]
 }

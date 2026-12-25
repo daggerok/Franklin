@@ -2,7 +2,7 @@
  "ticker": "PEMX",
  "page": 1,
  "pageSize": 250,
- "totalRows": 51,
+ "totalRows": 48,
  "headers": [
   "Name",
   "Ticker",
@@ -14,463 +14,436 @@
  ],
  "rows": [
   {
-   "Name": "Taiwan Semiconductor Manufacturing Co., Ltd.",
-   "Ticker": "2330",
-   "Identifier": "",
-   "Weight": "20.837676",
-   "Market Value": "5489864.35",
-   "Shares Held": "88000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Samsung Electronics Co., Ltd.",
-   "Ticker": "005930",
-   "Identifier": "",
-   "Weight": "9.958122",
-   "Market Value": "2623552.52",
-   "Shares Held": "19431",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Putnam Investment Funds P Government Money Market Fund",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "5.035041",
-   "Market Value": "1326524.63",
-   "Shares Held": "1326524.63",
-   "Asset Category": ""
-  },
-  {
-   "Name": "ICICI Bank Limited",
-   "Ticker": "ICICIBANK",
-   "Identifier": "",
-   "Weight": "4.344695",
-   "Market Value": "1144647.25",
-   "Shares Held": "65125",
-   "Asset Category": ""
-  },
-  {
-   "Name": "SK hynix Inc.",
-   "Ticker": "000660",
-   "Identifier": "",
-   "Weight": "3.796668",
-   "Market Value": "1000264.62",
-   "Shares Held": "1138",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Bharti Airtel Limited",
-   "Ticker": "BHARTIARTL",
-   "Identifier": "",
-   "Weight": "2.90214",
-   "Market Value": "764593.75",
-   "Shares Held": "35678",
-   "Asset Category": ""
-  },
-  {
-   "Name": "KB Financial Group Inc.",
-   "Ticker": "105560",
-   "Identifier": "",
-   "Weight": "2.704825",
-   "Market Value": "712609.29",
-   "Shares Held": "6687",
-   "Asset Category": ""
-  },
-  {
-   "Name": "SK Square Co., Ltd.",
-   "Ticker": "402340",
-   "Identifier": "",
-   "Weight": "2.614378",
-   "Market Value": "688780.17",
-   "Shares Held": "1329",
-   "Asset Category": ""
-  },
-  {
-   "Name": "NTPC Limited",
-   "Ticker": "NTPC",
-   "Identifier": "",
-   "Weight": "2.612508",
-   "Market Value": "688287.72",
-   "Shares Held": "200105",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Larsen & Toubro Limited",
-   "Ticker": "LT",
-   "Identifier": "",
-   "Weight": "2.483015",
-   "Market Value": "654171.47",
-   "Shares Held": "14175",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Aditya Birla Capital Ltd.",
-   "Ticker": "ABCAPITAL",
-   "Identifier": "",
-   "Weight": "2.174992",
-   "Market Value": "573020.34",
-   "Shares Held": "132396",
-   "Asset Category": ""
-  },
-  {
-   "Name": "First Abu Dhabi Bank P.J.S.C.",
-   "Ticker": "FAB",
-   "Identifier": "",
-   "Weight": "1.90417",
-   "Market Value": "501669.9",
-   "Shares Held": "84447",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Apollo Hospitals Enterprise Limited",
-   "Ticker": "APOLLOHOSP",
-   "Identifier": "",
-   "Weight": "1.867868",
-   "Market Value": "492105.71",
-   "Shares Held": "4818",
-   "Asset Category": ""
-  },
-  {
-   "Name": "FirstRand Limited",
-   "Ticker": "FSR",
-   "Identifier": "",
-   "Weight": "1.858767",
-   "Market Value": "489708.21",
-   "Shares Held": "97364",
-   "Asset Category": ""
-  },
-  {
-   "Name": "OTP Bank Nyrt",
-   "Ticker": "OTP",
-   "Identifier": "",
-   "Weight": "1.751014",
-   "Market Value": "461319.68",
-   "Shares Held": "4040",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Nan Ya Plastics Corporation",
-   "Ticker": "1303",
-   "Identifier": "",
-   "Weight": "1.662301",
-   "Market Value": "437947.49",
-   "Shares Held": "79000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Itau Unibanco Holding SA Pfd",
-   "Ticker": "ITUB3",
-   "Identifier": "",
-   "Weight": "1.618614",
-   "Market Value": "426437.65",
-   "Shares Held": "61403",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Grupo Financiero Banorte SAB de CV Class O",
-   "Ticker": "GFNORTE/O",
-   "Identifier": "",
-   "Weight": "1.541018",
-   "Market Value": "405994.34",
-   "Shares Held": "39920",
-   "Asset Category": ""
-  },
-  {
-   "Name": "CTBC Financial Holding Company Ltd.",
-   "Ticker": "2891",
-   "Identifier": "",
-   "Weight": "1.487488",
-   "Market Value": "391891.48",
-   "Shares Held": "235000",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Anglogold Ashanti PLC",
-   "Ticker": "AU",
-   "Identifier": "",
-   "Weight": "1.395085",
-   "Market Value": "367547.18",
-   "Shares Held": "4871",
-   "Asset Category": ""
-  },
-  {
-   "Name": "Accton Technology Corp.",
-   "Ticker": "2345",
-   "Identifier": "",
-   "Weight": "1.371443",
-   "Market Value": "361318.39",
+   "Name": "ACCTON TECHNOLOGY CORP",
+   "Ticker": "—",
+   "Identifier": "TW0002345006",
+   "Weight": "1.68498336",
+   "Market Value": "526006.37",
    "Shares Held": "8000",
-   "Asset Category": ""
+   "Asset Category": "EC"
   },
   {
-   "Name": "Etihad Etisalat Co.",
-   "Ticker": "7020",
-   "Identifier": "",
-   "Weight": "1.335877",
-   "Market Value": "351948.13",
-   "Shares Held": "21916",
-   "Asset Category": ""
+   "Name": "YAGEO CORP",
+   "Ticker": "—",
+   "Identifier": "TW0002327004",
+   "Weight": "0.54732226",
+   "Market Value": "170859.25",
+   "Shares Held": "11000",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Petroleo Brasileiro SA Pfd",
-   "Ticker": "PETR3",
-   "Identifier": "",
-   "Weight": "1.323683",
-   "Market Value": "348735.56",
-   "Shares Held": "48000",
-   "Asset Category": ""
+   "Name": "DELTA ELECTRONICS INC",
+   "Ticker": "—",
+   "Identifier": "TW0002308004",
+   "Weight": "2.43827005",
+   "Market Value": "761162.16",
+   "Shares Held": "15000",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Far Eastone Telecommunications Co., Ltd.",
-   "Ticker": "4904",
-   "Identifier": "",
-   "Weight": "1.30998",
-   "Market Value": "345125.52",
-   "Shares Held": "112000",
-   "Asset Category": ""
+   "Name": "INTERNATIONAL CONTAINER TERMINAL SERVICES INC",
+   "Ticker": "—",
+   "Identifier": "PHY411571011",
+   "Weight": "1.83920626",
+   "Market Value": "574150.6",
+   "Shares Held": "36500",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Companhia de Saneamento Basico do Estado de Sao Paulo SABESP",
-   "Ticker": "SBSP3",
-   "Identifier": "",
-   "Weight": "1.229914",
-   "Market Value": "324031.39",
-   "Shares Held": "66390",
-   "Asset Category": ""
+   "Name": "SK SQUARE CO LTD",
+   "Ticker": "—",
+   "Identifier": "KR7402340004",
+   "Weight": "2.42086835",
+   "Market Value": "755729.82",
+   "Shares Held": "1038",
+   "Asset Category": "EC"
   },
   {
-   "Name": "National Bank of Greece S.A.",
-   "Ticker": "ETE",
-   "Identifier": "",
-   "Weight": "1.212838",
-   "Market Value": "319532.59",
-   "Shares Held": "19454",
-   "Asset Category": ""
+   "Name": "RASAN INFORMATION TECHNOLOGY COMPANY",
+   "Ticker": "—",
+   "Identifier": "SA162GIK1SH5",
+   "Weight": "1.06126533",
+   "Market Value": "331298.42",
+   "Shares Held": "9556",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Hon Hai Precision Industry Co., Ltd.",
-   "Ticker": "2317",
-   "Identifier": "",
-   "Weight": "1.208154",
-   "Market Value": "318298.54",
-   "Shares Held": "48000",
-   "Asset Category": ""
+   "Name": "VISTA ENERGY SAB DE CV",
+   "Ticker": "VIST",
+   "Identifier": "92837L109",
+   "Weight": "0.97492085",
+   "Market Value": "304344",
+   "Shares Held": "4320",
+   "Asset Category": "EC"
   },
   {
-   "Name": "MTN Group Limited",
-   "Ticker": "MTN",
-   "Identifier": "",
-   "Weight": "1.157888",
-   "Market Value": "305055.63",
-   "Shares Held": "23914",
-   "Asset Category": ""
+   "Name": "ETIHAD ETISALAT COMPANY",
+   "Ticker": "—",
+   "Identifier": "SA000A0DM9P2",
+   "Weight": "1.06915535",
+   "Market Value": "333761.47",
+   "Shares Held": "20168",
+   "Asset Category": "EC"
   },
   {
-   "Name": "PKO Bank Polski SA",
-   "Ticker": "PKO",
-   "Identifier": "",
-   "Weight": "1.049789",
-   "Market Value": "276576.03",
-   "Shares Held": "10962",
-   "Asset Category": ""
+   "Name": "PUTNAM INVESTMENT FUNDS",
+   "Ticker": "—",
+   "Identifier": "74680A869",
+   "Weight": "2.13137772",
+   "Market Value": "665358.65",
+   "Shares Held": "665358.65",
+   "Asset Category": "STIV"
   },
   {
-   "Name": "Marico Limited",
-   "Ticker": "MARICO",
-   "Identifier": "",
-   "Weight": "0.994606",
-   "Market Value": "262037.49",
-   "Shares Held": "25316",
-   "Asset Category": ""
+   "Name": "GE VERNOVA T&D INDIA LTD",
+   "Ticker": "—",
+   "Identifier": "INE200A01026",
+   "Weight": "1.14664881",
+   "Market Value": "357952.84",
+   "Shares Held": "7900",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Samsung Electro-Mechanics Co., Ltd",
-   "Ticker": "009150",
-   "Identifier": "",
-   "Weight": "0.990119",
-   "Market Value": "260855.35",
-   "Shares Held": "376",
-   "Asset Category": ""
+   "Name": "APOLLO HOSPITALS ENTERPRISES LTD",
+   "Ticker": "—",
+   "Identifier": "INE437A01024",
+   "Weight": "1.3838759",
+   "Market Value": "432008.74",
+   "Shares Held": "4602",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Mahindra & Mahindra Ltd.",
-   "Ticker": "M&M",
-   "Identifier": "",
-   "Weight": "0.984147",
-   "Market Value": "259282",
-   "Shares Held": "6870",
-   "Asset Category": ""
+   "Name": "ASIA VITAL COMPONENTS COMPANY LTD",
+   "Ticker": "—",
+   "Identifier": "TW0003017000",
+   "Weight": "0.9198027",
+   "Market Value": "287137.6",
+   "Shares Held": "4000",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Powszechny Zaklad Ubezpieczen Spolka Akcyjna",
-   "Ticker": "PZU",
-   "Identifier": "",
-   "Weight": "0.948434",
-   "Market Value": "249873.1",
-   "Shares Held": "15348",
-   "Asset Category": ""
+   "Name": "TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY LTD",
+   "Ticker": "—",
+   "Identifier": "TW0002330008",
+   "Weight": "21.1514972",
+   "Market Value": "6602927.07",
+   "Shares Held": "88000",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Tata Consultancy Services Limited",
-   "Ticker": "TCS",
-   "Identifier": "",
-   "Weight": "0.919907",
-   "Market Value": "242357.34",
-   "Shares Held": "9002",
-   "Asset Category": ""
+   "Name": "ANGLOGOLD ASHANTI PLC",
+   "Ticker": "—",
+   "Identifier": "GB00BRXH2664",
+   "Weight": "1.41523133",
+   "Market Value": "441797.06",
+   "Shares Held": "5832",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Embraer S.A.",
-   "Ticker": "EMBJ3",
-   "Identifier": "",
-   "Weight": "0.884523",
-   "Market Value": "233035.27",
-   "Shares Held": "11400",
-   "Asset Category": ""
+   "Name": "KB FINANCIAL GROUP INC",
+   "Ticker": "—",
+   "Identifier": "KR7105560007",
+   "Weight": "2.6846264",
+   "Market Value": "838067.97",
+   "Shares Held": "7091",
+   "Asset Category": "EC"
   },
   {
-   "Name": "BBB Foods, Inc. Class A",
-   "Ticker": "TBBB",
-   "Identifier": "",
-   "Weight": "0.811101",
-   "Market Value": "213691.53",
-   "Shares Held": "3281",
-   "Asset Category": ""
+   "Name": "FAR EASTONE TELECOMMUNICATIONS COMPANY LTD",
+   "Ticker": "—",
+   "Identifier": "TW0004904008",
+   "Weight": "1.07194678",
+   "Market Value": "334632.88",
+   "Shares Held": "103000",
+   "Asset Category": "EC"
   },
   {
-   "Name": "GE Vernova T&D India Limited",
-   "Ticker": "GVT&D",
-   "Identifier": "",
-   "Weight": "0.810236",
-   "Market Value": "213463.51",
-   "Shares Held": "4817",
-   "Asset Category": ""
+   "Name": "LARSEN & TOUBRO LTD",
+   "Ticker": "—",
+   "Identifier": "INE018A01030",
+   "Weight": "1.57114371",
+   "Market Value": "490468.7",
+   "Shares Held": "11881",
+   "Asset Category": "EC"
   },
   {
-   "Name": "APR Co.,Ltd.",
-   "Ticker": "278470",
-   "Identifier": "",
-   "Weight": "0.754285",
-   "Market Value": "198722.75",
-   "Shares Held": "899",
-   "Asset Category": ""
+   "Name": "NATIONAL BANK OF GREECE SA",
+   "Ticker": "—",
+   "Identifier": "GRS003003035",
+   "Weight": "1.0231055",
+   "Market Value": "319385.95",
+   "Shares Held": "17203",
+   "Asset Category": "EC"
   },
   {
-   "Name": "International Container Terminal Services, Inc.",
-   "Ticker": "ICT",
-   "Identifier": "",
-   "Weight": "0.746901",
-   "Market Value": "196777.46",
-   "Shares Held": "15800",
-   "Asset Category": ""
+   "Name": "BANK CENTRAL ASIA TBK PT",
+   "Ticker": "—",
+   "Identifier": "ID1000109507",
+   "Weight": "0.38554153",
+   "Market Value": "120355.67",
+   "Shares Held": "342400",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Asia Vital Components Co., Ltd.",
-   "Ticker": "3017",
-   "Identifier": "",
-   "Weight": "0.727576",
-   "Market Value": "191686.05",
+   "Name": "OTP BANK NYRT",
+   "Ticker": "—",
+   "Identifier": "HU0000061726",
+   "Weight": "2.19002638",
+   "Market Value": "683667.18",
+   "Shares Held": "4620",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HYOSUNG HEAVY INDUSTRIES CORP",
+   "Ticker": "—",
+   "Identifier": "KR7298040007",
+   "Weight": "0.62452662",
+   "Market Value": "194960.37",
+   "Shares Held": "115",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "FIRSTRAND LTD",
+   "Ticker": "—",
+   "Identifier": "ZAE000066304",
+   "Weight": "1.86289879",
+   "Market Value": "581546.77",
+   "Shares Held": "97364",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "APR CO LTD",
+   "Ticker": "—",
+   "Identifier": "KR7278470000",
+   "Weight": "0.87429906",
+   "Market Value": "272932.59",
+   "Shares Held": "1216",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "SABESP - COMPANHIA DE SANEAMENTO BASICO DO ESTADO DE SAO PAULO SA",
+   "Ticker": "—",
+   "Identifier": "BRSBSPACNOR5",
+   "Weight": "1.38267897",
+   "Market Value": "431635.09",
+   "Shares Held": "78990",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "CTBC FINANCIAL HOLDING CO LTD",
+   "Ticker": "—",
+   "Identifier": "TW0002891009",
+   "Weight": "1.65962935",
+   "Market Value": "518091.53",
+   "Shares Held": "258000",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "KOREA INVESTMENT HOLDINGS COMPANY LTD",
+   "Ticker": "—",
+   "Identifier": "KR7071051007",
+   "Weight": "0.97523263",
+   "Market Value": "304441.33",
+   "Shares Held": "2884",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "ELITE MATERIAL COMPANY LTD",
+   "Ticker": "—",
+   "Identifier": "TW0002383007",
+   "Weight": "1.41092577",
+   "Market Value": "440452.98",
    "Shares Held": "3000",
-   "Asset Category": ""
+   "Asset Category": "EC"
   },
   {
-   "Name": "Ather Energy Limited",
-   "Ticker": "ATHERENERG",
-   "Identifier": "",
-   "Weight": "0.699148",
-   "Market Value": "184196.41",
-   "Shares Held": "7919",
-   "Asset Category": ""
+   "Name": "POWSZECHNY ZAKLAD UBEZPIECZEN SA",
+   "Ticker": "—",
+   "Identifier": "PLPZU0000011",
+   "Weight": "0.93548676",
+   "Market Value": "292033.74",
+   "Shares Held": "15348",
+   "Asset Category": "EC"
   },
   {
-   "Name": "U.S. Dollar",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.697458",
-   "Market Value": "183751.19",
-   "Shares Held": "183751.19",
-   "Asset Category": ""
+   "Name": "MTN GROUP LTD",
+   "Ticker": "—",
+   "Identifier": "ZAE000042164",
+   "Weight": "1.04665084",
+   "Market Value": "326736.17",
+   "Shares Held": "26336",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Lenskart Solutions Limited",
-   "Ticker": "LENSKART",
-   "Identifier": "",
-   "Weight": "0.621172",
-   "Market Value": "163653.09",
-   "Shares Held": "21211",
-   "Asset Category": ""
+   "Name": "SAMSUNG ELECTRONICS CO LTD",
+   "Ticker": "—",
+   "Identifier": "KR7005930003",
+   "Weight": "10.82875301",
+   "Market Value": "3380444.69",
+   "Shares Held": "18360",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Rasan Information Technology Co.",
-   "Ticker": "8313",
-   "Identifier": "",
-   "Weight": "0.513979",
-   "Market Value": "135412.12",
-   "Shares Held": "3442",
-   "Asset Category": ""
+   "Name": "TIM SA (BRAZIL)",
+   "Ticker": "—",
+   "Identifier": "BRTIMSACNOR5",
+   "Weight": "0.24747144",
+   "Market Value": "77253.91",
+   "Shares Held": "20155",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Unimicron Technology Corp.",
-   "Ticker": "3037",
-   "Identifier": "",
-   "Weight": "0.427028",
-   "Market Value": "112504.15",
-   "Shares Held": "7000",
-   "Asset Category": ""
+   "Name": "SAMSUNG ELECTRO MECHANICS",
+   "Ticker": "—",
+   "Identifier": "KR7009150004",
+   "Weight": "0.95965287",
+   "Market Value": "299577.75",
+   "Shares Held": "374",
+   "Asset Category": "EC"
   },
   {
-   "Name": "S-Oil Corporation",
-   "Ticker": "010950",
-   "Identifier": "",
-   "Weight": "0.414012",
-   "Market Value": "109074.97",
-   "Shares Held": "1512",
-   "Asset Category": ""
+   "Name": "POWSZECHNA KASA OSZCZEDNOSCI BANK POLSKI SA",
+   "Ticker": "—",
+   "Identifier": "PLPKO0000016",
+   "Weight": "1.05204891",
+   "Market Value": "328421.3",
+   "Shares Held": "10962",
+   "Asset Category": "EC"
   },
   {
-   "Name": "MediaTek Inc",
-   "Ticker": "2454",
-   "Identifier": "",
-   "Weight": "0.402489",
-   "Market Value": "106039.09",
-   "Shares Held": "1000",
-   "Asset Category": ""
+   "Name": "ETERNAL LTD",
+   "Ticker": "—",
+   "Identifier": "INE758T01015",
+   "Weight": "0.50886269",
+   "Market Value": "158853.21",
+   "Shares Held": "50114",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Sterlite Technologies Limited",
-   "Ticker": "STLTECH",
-   "Identifier": "",
-   "Weight": "0.378892",
-   "Market Value": "99822.45",
-   "Shares Held": "16551",
-   "Asset Category": ""
+   "Name": "TATA CONSULTANCY SERVICES LTD",
+   "Ticker": "—",
+   "Identifier": "INE467B01029",
+   "Weight": "0.88513465",
+   "Market Value": "276315.17",
+   "Shares Held": "11145",
+   "Asset Category": "EC"
   },
   {
-   "Name": "Yageo Corporation",
-   "Ticker": "2327",
-   "Identifier": "",
-   "Weight": "0.365795",
-   "Market Value": "96371.71",
-   "Shares Held": "10000",
-   "Asset Category": ""
+   "Name": "SK HYNIX INC",
+   "Ticker": "—",
+   "Identifier": "KR7000660001",
+   "Weight": "4.39280459",
+   "Market Value": "1371315.14",
+   "Shares Held": "1138",
+   "Asset Category": "EC"
   },
   {
-   "Name": "HYUNDAI GLOVIS Co., Ltd.",
-   "Ticker": "086280",
-   "Identifier": "",
-   "Weight": "0.154863",
-   "Market Value": "40799.91",
-   "Shares Held": "236",
-   "Asset Category": ""
+   "Name": "HDFC ASSET MANAGEMENT COMPANY LTD",
+   "Ticker": "—",
+   "Identifier": "INE127D01025",
+   "Weight": "0.41969086",
+   "Market Value": "131016.17",
+   "Shares Held": "4779",
+   "Asset Category": "EC"
   },
   {
-   "Name": "EQUITY OTHER",
-   "Ticker": "-",
-   "Identifier": "",
-   "Weight": "0.003379",
-   "Market Value": "890.25",
-   "Shares Held": "890.25",
-   "Asset Category": ""
+   "Name": "ITAU UNIBANCO HOLDING SA",
+   "Ticker": "—",
+   "Identifier": "BRITUBACNPR1",
+   "Weight": "2.26864499",
+   "Market Value": "708209.79",
+   "Shares Held": "83703",
+   "Asset Category": "EP"
+  },
+  {
+   "Name": "MAHINDRA & MAHINDRA LTD",
+   "Ticker": "—",
+   "Identifier": "INE101A01026",
+   "Weight": "2.34857809",
+   "Market Value": "733162.75",
+   "Shares Held": "20584",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "BHARTI AIRTEL LTD",
+   "Ticker": "—",
+   "Identifier": "INE397D01024",
+   "Weight": "2.34301694",
+   "Market Value": "731426.71",
+   "Shares Held": "35390",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ICICI BANK LTD",
+   "Ticker": "—",
+   "Identifier": "INE090A01021",
+   "Weight": "2.92795481",
+   "Market Value": "914028.54",
+   "Shares Held": "60758",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "ADITYA BIRLA CAPITAL LTD",
+   "Ticker": "—",
+   "Identifier": "INE674K01013",
+   "Weight": "1.5896192",
+   "Market Value": "496236.25",
+   "Shares Held": "117112",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "AL RAJHI BANK",
+   "Ticker": "—",
+   "Identifier": "SA0007879113",
+   "Weight": "1.26576208",
+   "Market Value": "395136.79",
+   "Shares Held": "23724",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "HON HAI PRECISION INDUSTRY COMPANY LTD",
+   "Ticker": "—",
+   "Identifier": "TW0002317005",
+   "Weight": "1.04280647",
+   "Market Value": "325536.06",
+   "Shares Held": "42000",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "GRUPO FINANCIERO BANORTE SAB DE CV",
+   "Ticker": "—",
+   "Identifier": "MXP370711014",
+   "Weight": "1.37383336",
+   "Market Value": "428873.73",
+   "Shares Held": "37032",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "EMBRAER - EMPRESA BRASILEIRA DE AERONAUTICA SA",
+   "Ticker": "—",
+   "Identifier": "BREMBJACNOR1",
+   "Weight": "1.16955022",
+   "Market Value": "365102.04",
+   "Shares Held": "21300",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "KIA CORP",
+   "Ticker": "—",
+   "Identifier": "KR7000270009",
+   "Weight": "1.18248096",
+   "Market Value": "369138.67",
+   "Shares Held": "3990",
+   "Asset Category": "EC"
+  },
+  {
+   "Name": "NTPC LTD",
+   "Ticker": "—",
+   "Identifier": "INE733E01010",
+   "Weight": "2.16897837",
+   "Market Value": "677096.56",
+   "Shares Held": "186048",
+   "Asset Category": "EC"
   }
  ]
 }
