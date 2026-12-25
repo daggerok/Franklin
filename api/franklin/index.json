@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T04:47:12Z",
+ "generatedAt": "2026-12-25T12:11:14Z",
  "source": {
   "provider": "Franklin Templeton",
   "market": "us",
@@ -33,6 +33,7 @@
    "exchange": "Cboe",
    "closePrice": "$36.99",
    "closePriceValue": 36.99,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.24%",
    "premiumDiscountValue": -0.24,
@@ -45,6 +46,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -10.17,
      "ytdText": "-10.17%",
      "yr1": -12.2,
@@ -148,7 +150,7 @@
     "returnsBasis": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
     "performanceAsOf": "2026-11-30"
    },
-   "dividendYieldSource": null,
+   "dividendYieldSource": "indicated",
    "distributionFrequency": "Annually",
    "holdings": 58,
    "history": 1717
@@ -172,6 +174,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$37.81",
    "closePriceValue": 37.81,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.91%",
    "premiumDiscountValue": 0.91,
@@ -184,6 +187,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 14.4,
      "ytdText": "14.40%",
      "yr1": 21.8,
@@ -311,6 +315,7 @@
    "exchange": "NYSEArca",
    "closePrice": "$41.09",
    "closePriceValue": 41.09,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.54%",
    "premiumDiscountValue": 0.54,
@@ -323,6 +328,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 9.12,
      "ytdText": "9.12%",
      "yr1": 11.65,
@@ -450,6 +456,7 @@
    "exchange": "NASDAQ - XNAS",
    "closePrice": "$15.72",
    "closePriceValue": 15.72,
+   "closePriceAsOfDate": null,
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.00%",
    "premiumDiscountValue": 0,
@@ -462,6 +469,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Sep 30 2026",
+     "ytdAsOf": null,
      "ytd": 13.28,
      "ytdText": "13.28%",
      "yr1": 10.13,
@@ -592,6 +600,7 @@
    "exchange": "Cboe",
    "closePrice": "$28.66",
    "closePriceValue": 28.66,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "2.69%",
    "premiumDiscountValue": 2.69,
@@ -604,6 +613,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -47.44,
      "ytdText": "-47.44%",
      "yr1": -35.91,
@@ -731,6 +741,7 @@
    "exchange": "Cboe",
    "closePrice": "$11.92",
    "closePriceValue": 11.92,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "2.41%",
    "premiumDiscountValue": 2.41,
@@ -743,6 +754,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -50.56,
      "ytdText": "-50.56%",
      "yr1": -46.39,
@@ -870,6 +882,7 @@
    "exchange": "Cboe",
    "closePrice": "$12.52",
    "closePriceValue": 12.52,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "2.37%",
    "premiumDiscountValue": 2.37,
@@ -882,6 +895,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -48.74,
      "ytdText": "-48.74%",
      "yr1": -39.6,
@@ -1009,6 +1023,7 @@
    "exchange": "Cboe",
    "closePrice": "$46.33",
    "closePriceValue": 46.33,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.02%",
    "premiumDiscountValue": 0.02,
@@ -1021,6 +1036,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -2.76,
      "ytdText": "-2.76%",
      "yr1": -6.39,
@@ -1148,6 +1164,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$48.28",
    "closePriceValue": 48.28,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.37%",
    "premiumDiscountValue": -0.37,
@@ -1160,6 +1177,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -15.14,
      "ytdText": "-15.14%",
      "yr1": -15.07,
@@ -1287,6 +1305,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$32.40",
    "closePriceValue": 32.4014,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "1.03%",
    "premiumDiscountValue": 1.03,
@@ -1299,6 +1318,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 3.81,
      "ytdText": "3.81%",
      "yr1": 9.2,
@@ -1426,6 +1446,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$30.86",
    "closePriceValue": 30.8599,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.82%",
    "premiumDiscountValue": 0.82,
@@ -1438,6 +1459,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 7.8,
      "ytdText": "7.80%",
      "yr1": 12.4,
@@ -1565,6 +1587,7 @@
    "exchange": "Cboe",
    "closePrice": "$22.49",
    "closePriceValue": 22.49,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.18%",
    "premiumDiscountValue": 0.18,
@@ -1577,6 +1600,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 3.47,
      "ytdText": "3.47%",
      "yr1": 3.43,
@@ -1704,6 +1728,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$18.67",
    "closePriceValue": 18.67,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.21%",
    "premiumDiscountValue": 0.21,
@@ -1716,6 +1741,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 1.19,
      "ytdText": "1.19%",
      "yr1": 7.75,
@@ -1843,6 +1869,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$51.76",
    "closePriceValue": 51.76,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.23%",
    "premiumDiscountValue": 0.23,
@@ -1855,6 +1882,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 6.15,
      "ytdText": "6.15%",
      "yr1": 11.41,
@@ -1982,6 +2010,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$20.58",
    "closePriceValue": 20.58,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.10%",
    "premiumDiscountValue": 0.1,
@@ -1994,6 +2023,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -0.56,
      "ytdText": "-0.56%",
      "yr1": -0.71,
@@ -2121,6 +2151,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$18.94",
    "closePriceValue": 18.94,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.21%",
    "premiumDiscountValue": 0.21,
@@ -2133,6 +2164,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -19.62,
      "ytdText": "-19.62%",
      "yr1": -21.31,
@@ -2260,6 +2292,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$20.41",
    "closePriceValue": 20.41,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.05%",
    "premiumDiscountValue": -0.05,
@@ -2272,6 +2305,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -1.17,
      "ytdText": "-1.17%",
      "yr1": -1.37,
@@ -2399,6 +2433,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$37.46",
    "closePriceValue": 37.4581,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.15%",
    "premiumDiscountValue": 0.15,
@@ -2411,6 +2446,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 2.92,
      "ytdText": "2.92%",
      "yr1": 7.55,
@@ -2538,6 +2574,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$33.28",
    "closePriceValue": 33.28,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.76%",
    "premiumDiscountValue": 0.76,
@@ -2550,6 +2587,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -0.75,
      "ytdText": "-0.75%",
      "yr1": 4.31,
@@ -2677,6 +2715,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$35.62",
    "closePriceValue": 35.62,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.28%",
    "premiumDiscountValue": 0.28,
@@ -2689,6 +2728,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 5.92,
      "ytdText": "5.92%",
      "yr1": 11.97,
@@ -2816,6 +2856,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$32.20",
    "closePriceValue": 32.2,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "1.26%",
    "premiumDiscountValue": 1.26,
@@ -2828,6 +2869,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -4.33,
      "ytdText": "-4.33%",
      "yr1": 0.42,
@@ -2955,6 +2997,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$19.57",
    "closePriceValue": 19.57,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.00%",
    "premiumDiscountValue": 0,
@@ -2967,6 +3010,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -0.45,
      "ytdText": "-0.45%",
      "yr1": -0.72,
@@ -3094,6 +3138,7 @@
    "exchange": "Cboe",
    "closePrice": "$23.21",
    "closePriceValue": 23.21,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.04%",
    "premiumDiscountValue": 0.04,
@@ -3106,6 +3151,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 1.25,
      "ytdText": "1.25%",
      "yr1": 1.81,
@@ -3233,6 +3279,7 @@
    "exchange": "Cboe",
    "closePrice": "$19.80",
    "closePriceValue": 19.8,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.05%",
    "premiumDiscountValue": 0.05,
@@ -3245,6 +3292,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 1.98,
      "ytdText": "1.98%",
      "yr1": 1.41,
@@ -3372,6 +3420,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$36.45",
    "closePriceValue": 36.45,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.61%",
    "premiumDiscountValue": 0.61,
@@ -3384,6 +3433,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -2.72,
      "ytdText": "-2.72%",
      "yr1": -2.17,
@@ -3487,7 +3537,7 @@
     "returnsBasis": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
     "performanceAsOf": "2026-11-30"
    },
-   "dividendYieldSource": null,
+   "dividendYieldSource": "indicated",
    "distributionFrequency": "Semi-annually",
    "holdings": 277,
    "history": 2232
@@ -3511,6 +3561,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$42.70",
    "closePriceValue": 42.7,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.68%",
    "premiumDiscountValue": 0.68,
@@ -3523,6 +3574,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 18.7,
      "ytdText": "18.70%",
      "yr1": 19.25,
@@ -3650,6 +3702,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$37.94",
    "closePriceValue": 37.94,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "1.12%",
    "premiumDiscountValue": 1.12,
@@ -3662,6 +3715,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 10.06,
      "ytdText": "10.06%",
      "yr1": 12.91,
@@ -3789,6 +3843,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$46.94",
    "closePriceValue": 46.94,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "1.70%",
    "premiumDiscountValue": 1.7,
@@ -3801,6 +3856,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 50.94,
      "ytdText": "50.94%",
      "yr1": 64.74,
@@ -3928,6 +3984,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$23.79",
    "closePriceValue": 23.79,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.38%",
    "premiumDiscountValue": 0.38,
@@ -3940,6 +3997,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 0.4,
      "ytdText": "0.40%",
      "yr1": 8.32,
@@ -4067,6 +4125,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$21.96",
    "closePriceValue": 21.96,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.18%",
    "premiumDiscountValue": 0.18,
@@ -4079,6 +4138,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -3.14,
      "ytdText": "-3.14%",
      "yr1": -0.51,
@@ -4206,6 +4266,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$23.42",
    "closePriceValue": 23.42,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.17%",
    "premiumDiscountValue": 0.17,
@@ -4218,6 +4279,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -1.95,
      "ytdText": "-1.95%",
      "yr1": 0.71,
@@ -4345,6 +4407,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$34.65",
    "closePriceValue": 34.65,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.14%",
    "premiumDiscountValue": 0.14,
@@ -4357,6 +4420,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 2.17,
      "ytdText": "2.17%",
      "yr1": 11.85,
@@ -4484,6 +4548,7 @@
    "exchange": "Cboe",
    "closePrice": "$74.27",
    "closePriceValue": 74.27,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.08%",
    "premiumDiscountValue": 0.08,
@@ -4496,6 +4561,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 7.56,
      "ytdText": "7.56%",
      "yr1": 6.95,
@@ -4623,6 +4689,7 @@
    "exchange": "Cboe",
    "closePrice": "$60.82",
    "closePriceValue": 60.82,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.02%",
    "premiumDiscountValue": -0.02,
@@ -4635,6 +4702,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 9.06,
      "ytdText": "9.06%",
      "yr1": 11.16,
@@ -4762,6 +4830,7 @@
    "exchange": "Cboe",
    "closePrice": "$48.22",
    "closePriceValue": 48.2236,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.03%",
    "premiumDiscountValue": 0.03,
@@ -4774,6 +4843,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 12.72,
      "ytdText": "12.72%",
      "yr1": 15.19,
@@ -4901,6 +4971,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "—",
    "closePriceValue": null,
+   "closePriceAsOfDate": null,
    "closePriceSource": null,
    "premiumDiscount": "—",
    "premiumDiscountValue": null,
@@ -4913,6 +4984,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "",
+     "ytdAsOf": null,
      "ytd": null,
      "ytdText": "—",
      "yr1": null,
@@ -5043,6 +5115,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$29.33",
    "closePriceValue": 29.33,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.34%",
    "premiumDiscountValue": -0.34,
@@ -5055,6 +5128,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -1.89,
      "ytdText": "-1.89%",
      "yr1": -1.51,
@@ -5182,6 +5256,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$27.94",
    "closePriceValue": 27.94,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.00%",
    "premiumDiscountValue": 0,
@@ -5194,6 +5269,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 9.01,
      "ytdText": "9.01%",
      "yr1": 10.26,
@@ -5321,6 +5397,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$43.62",
    "closePriceValue": 43.62,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.97%",
    "premiumDiscountValue": 0.97,
@@ -5333,6 +5410,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 3.98,
      "ytdText": "3.98%",
      "yr1": 12.18,
@@ -5460,6 +5538,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$78.96",
    "closePriceValue": 78.96,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "2.05%",
    "premiumDiscountValue": 2.05,
@@ -5472,6 +5551,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 36.69,
      "ytdText": "36.69%",
      "yr1": 47.89,
@@ -5599,6 +5679,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$24.87",
    "closePriceValue": 24.87,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.20%",
    "premiumDiscountValue": 0.2,
@@ -5611,6 +5692,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 3.42,
      "ytdText": "3.42%",
      "yr1": 3.6,
@@ -5738,6 +5820,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$27.47",
    "closePriceValue": 27.4747,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.07%",
    "premiumDiscountValue": -0.07,
@@ -5750,6 +5833,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 6.9,
      "ytdText": "6.90%",
      "yr1": 7.74,
@@ -5877,6 +5961,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$28.07",
    "closePriceValue": 28.07,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.21%",
    "premiumDiscountValue": 0.21,
@@ -5889,6 +5974,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 14.47,
      "ytdText": "14.47%",
      "yr1": null,
@@ -6016,6 +6102,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$6.85",
    "closePriceValue": 6.85,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.29%",
    "premiumDiscountValue": 0.29,
@@ -6028,6 +6115,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -2.81,
      "ytdText": "-2.81%",
      "yr1": -0.46,
@@ -6155,6 +6243,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$8.52",
    "closePriceValue": 8.52,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.12%",
    "premiumDiscountValue": 0.12,
@@ -6167,6 +6256,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -1.42,
      "ytdText": "-1.42%",
      "yr1": 0.6,
@@ -6294,6 +6384,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$10.79",
    "closePriceValue": 10.785,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.23%",
    "premiumDiscountValue": 0.23,
@@ -6306,6 +6397,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -2.69,
      "ytdText": "-2.69%",
      "yr1": 0.02,
@@ -6433,6 +6525,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$8.20",
    "closePriceValue": 8.2,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.11%",
    "premiumDiscountValue": 0.11,
@@ -6445,6 +6538,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -4.25,
      "ytdText": "-4.25%",
      "yr1": -0.99,
@@ -6572,6 +6666,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$9.75",
    "closePriceValue": 9.75,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.10%",
    "premiumDiscountValue": 0.1,
@@ -6584,6 +6679,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 1.24,
      "ytdText": "1.24%",
      "yr1": 2.12,
@@ -6711,6 +6807,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$7.32",
    "closePriceValue": 7.32,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.14%",
    "premiumDiscountValue": 0.14,
@@ -6723,6 +6820,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -2.66,
      "ytdText": "-2.66%",
      "yr1": 0.09,
@@ -6850,6 +6948,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$8.28",
    "closePriceValue": 8.28,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.12%",
    "premiumDiscountValue": 0.12,
@@ -6862,6 +6961,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -2.21,
      "ytdText": "-2.21%",
      "yr1": 0.26,
@@ -6989,6 +7089,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$7.30",
    "closePriceValue": 7.305,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.07%",
    "premiumDiscountValue": 0.07,
@@ -7001,6 +7102,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -3.18,
      "ytdText": "-3.18%",
      "yr1": -0.49,
@@ -7128,6 +7230,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$7.90",
    "closePriceValue": 7.9,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.13%",
    "premiumDiscountValue": 0.13,
@@ -7140,6 +7243,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -2.12,
      "ytdText": "-2.12%",
      "yr1": 0.44,
@@ -7267,6 +7371,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$8.11",
    "closePriceValue": 8.11,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.25%",
    "premiumDiscountValue": 0.25,
@@ -7279,6 +7384,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -2.09,
      "ytdText": "-2.09%",
      "yr1": 0.2,
@@ -7406,6 +7512,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$88.78",
    "closePriceValue": 88.78,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.01%",
    "premiumDiscountValue": -0.01,
@@ -7418,6 +7525,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 1.98,
      "ytdText": "1.98%",
      "yr1": 2.39,
@@ -7545,6 +7653,7 @@
    "exchange": "Cboe",
    "closePrice": "$44.71",
    "closePriceValue": 44.71,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.04%",
    "premiumDiscountValue": 0.04,
@@ -7557,6 +7666,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 24.36,
      "ytdText": "24.36%",
      "yr1": 16.17,
@@ -7684,6 +7794,7 @@
    "exchange": "NYSEArca",
    "closePrice": "$67.76",
    "closePriceValue": 67.7609,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.36%",
    "premiumDiscountValue": 0.36,
@@ -7696,6 +7807,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": null,
      "ytdText": "—",
      "yr1": 17.9,
@@ -7823,6 +7935,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$28.68",
    "closePriceValue": 28.68,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.17%",
    "premiumDiscountValue": 0.17,
@@ -7835,6 +7948,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 5.67,
      "ytdText": "5.67%",
      "yr1": 7.54,
@@ -7962,6 +8076,7 @@
    "exchange": "Cboe",
    "closePrice": "$86.06",
    "closePriceValue": 86.06,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.12%",
    "premiumDiscountValue": -0.12,
@@ -7974,6 +8089,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -1.32,
      "ytdText": "-1.32%",
      "yr1": -6.37,
@@ -8077,7 +8193,7 @@
     "returnsBasis": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
     "performanceAsOf": "2026-11-30"
    },
-   "dividendYieldSource": null,
+   "dividendYieldSource": "indicated",
    "distributionFrequency": "Semi-annually",
    "holdings": 81,
    "history": 1717
@@ -8101,6 +8217,7 @@
    "exchange": "NASDAQ - XNMS",
    "closePrice": "$85.05",
    "closePriceValue": 85.05,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.00%",
    "premiumDiscountValue": 0,
@@ -8113,6 +8230,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 2.7,
      "ytdText": "2.70%",
      "yr1": -0.2,
@@ -8240,6 +8358,7 @@
    "exchange": "NASDAQ - XNMS",
    "closePrice": "$44.96",
    "closePriceValue": 44.96,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.07%",
    "premiumDiscountValue": -0.07,
@@ -8252,6 +8371,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 14.81,
      "ytdText": "14.81%",
      "yr1": 14.86,
@@ -8379,6 +8499,7 @@
    "exchange": "Cboe",
    "closePrice": "$42.93",
    "closePriceValue": 42.93,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.94%",
    "premiumDiscountValue": 0.94,
@@ -8391,6 +8512,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 21.89,
      "ytdText": "21.89%",
      "yr1": 22.51,
@@ -8518,6 +8640,7 @@
    "exchange": "NASDAQ - XNMS",
    "closePrice": "$24.42",
    "closePriceValue": 24.42,
+   "closePriceAsOfDate": "Oct 20 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.53%",
    "premiumDiscountValue": 0.53,
@@ -8530,6 +8653,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Sep 30 2026",
+     "ytdAsOf": null,
      "ytd": 0.02,
      "ytdText": "0.02%",
      "yr1": 0.66,
@@ -8660,6 +8784,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$24.86",
    "closePriceValue": 24.86,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.08%",
    "premiumDiscountValue": -0.08,
@@ -8672,6 +8797,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -12.55,
      "ytdText": "-12.55%",
      "yr1": -7.42,
@@ -8799,6 +8925,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$67.90",
    "closePriceValue": 67.8957,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "1.50%",
    "premiumDiscountValue": 1.5,
@@ -8811,6 +8938,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 12.99,
      "ytdText": "12.99%",
      "yr1": 21.96,
@@ -8938,6 +9066,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$25.10",
    "closePriceValue": 25.0977,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.32%",
    "premiumDiscountValue": 0.32,
@@ -8950,6 +9079,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 2.63,
      "ytdText": "2.63%",
      "yr1": 1.68,
@@ -9077,6 +9207,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$44.58",
    "closePriceValue": 44.58,
+   "closePriceAsOfDate": "Dec 23 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.00%",
    "premiumDiscountValue": 0,
@@ -9089,6 +9220,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -1.97,
      "ytdText": "-1.97%",
      "yr1": -3.02,
@@ -9216,6 +9348,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$53.29",
    "closePriceValue": 53.29,
+   "closePriceAsOfDate": "Dec 23 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.09%",
    "premiumDiscountValue": 0.09,
@@ -9228,6 +9361,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 18.06,
      "ytdText": "18.06%",
      "yr1": 20.43,
@@ -9355,6 +9489,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$10.56",
    "closePriceValue": 10.56,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "2.10%",
    "premiumDiscountValue": 2.1,
@@ -9367,6 +9502,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -49.72,
      "ytdText": "-49.72%",
      "yr1": null,
@@ -9494,6 +9630,7 @@
    "exchange": "NASDAQ - XNMS",
    "closePrice": "$50.58",
    "closePriceValue": 50.58,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.06%",
    "premiumDiscountValue": -0.06,
@@ -9506,6 +9643,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 17.45,
      "ytdText": "17.45%",
      "yr1": 22.61,
@@ -9633,6 +9771,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$23.86",
    "closePriceValue": 23.865,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.92%",
    "premiumDiscountValue": 0.92,
@@ -9645,6 +9784,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "",
+     "ytdAsOf": null,
      "ytd": null,
      "ytdText": "—",
      "yr1": null,
@@ -9772,6 +9912,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$26.51",
    "closePriceValue": 26.5143,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.57%",
    "premiumDiscountValue": 0.57,
@@ -9784,6 +9925,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 2.22,
      "ytdText": "2.22%",
      "yr1": 9.57,
@@ -9911,6 +10053,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$58.91",
    "closePriceValue": 58.9115,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.02%",
    "premiumDiscountValue": -0.02,
@@ -9923,6 +10066,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 11.55,
      "ytdText": "11.55%",
      "yr1": 11.97,
@@ -10050,6 +10194,7 @@
    "exchange": "NASDAQ - XNAS",
    "closePrice": "$23.97",
    "closePriceValue": 23.97,
+   "closePriceAsOfDate": null,
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.13%",
    "premiumDiscountValue": 0.13,
@@ -10062,6 +10207,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Sep 30 2026",
+     "ytdAsOf": null,
      "ytd": 0.2,
      "ytdText": "0.20%",
      "yr1": -0.43,
@@ -10192,6 +10338,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$64.70",
    "closePriceValue": 64.7,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.09%",
    "premiumDiscountValue": 0.09,
@@ -10204,6 +10351,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 8.64,
      "ytdText": "8.64%",
      "yr1": 7.83,
@@ -10331,6 +10479,7 @@
    "exchange": "NASDAQ - XNAS",
    "closePrice": "$23.75",
    "closePriceValue": 23.755,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.04%",
    "premiumDiscountValue": 0.04,
@@ -10343,6 +10492,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -1.19,
      "ytdText": "-1.19%",
      "yr1": -1.3,
@@ -10470,6 +10620,7 @@
    "exchange": "Cboe",
    "closePrice": "$27.49",
    "closePriceValue": 27.49,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.04%",
    "premiumDiscountValue": -0.04,
@@ -10482,6 +10633,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 4.06,
      "ytdText": "4.06%",
      "yr1": -4.14,
@@ -10585,7 +10737,7 @@
     "returnsBasis": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
     "performanceAsOf": "2026-11-30"
    },
-   "dividendYieldSource": null,
+   "dividendYieldSource": "indicated",
    "distributionFrequency": "Annually",
    "holdings": 61,
    "history": 1494
@@ -10609,6 +10761,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$37.68",
    "closePriceValue": 37.684,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.98%",
    "premiumDiscountValue": 0.98,
@@ -10621,6 +10774,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 12.96,
      "ytdText": "12.96%",
      "yr1": 21.44,
@@ -10748,6 +10902,7 @@
    "exchange": "Nyse Arca",
    "closePrice": "$8.85",
    "closePriceValue": 8.85,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "2.55%",
    "premiumDiscountValue": 2.55,
@@ -10760,6 +10915,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": -56.84,
      "ytdText": "-56.84%",
      "yr1": -57.56,
@@ -10887,6 +11043,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$31.76",
    "closePriceValue": 31.76,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.06%",
    "premiumDiscountValue": -0.06,
@@ -10899,6 +11056,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 21.41,
      "ytdText": "21.41%",
      "yr1": 27.46,
@@ -11026,6 +11184,7 @@
    "exchange": "NYSE Arca",
    "closePrice": "$24.79",
    "closePriceValue": 24.79,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "-0.20%",
    "premiumDiscountValue": -0.2,
@@ -11038,6 +11197,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "",
+     "ytdAsOf": null,
      "ytd": null,
      "ytdText": "—",
      "yr1": null,
@@ -11165,6 +11325,7 @@
    "exchange": "NASDAQ - XNMS",
    "closePrice": "$56.71",
    "closePriceValue": 56.71,
+   "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
    "premiumDiscount": "0.00%",
    "premiumDiscountValue": 0,
@@ -11177,6 +11338,7 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
+     "ytdAsOf": null,
      "ytd": 9.36,
      "ytdText": "9.36%",
      "yr1": 12.68,
