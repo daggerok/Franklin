@@ -37,6 +37,7 @@ type IndexFund = {
   inceptionDate: string;
   exchange: string;
   closePrice: string;
+  closePriceAsOfDate?: string | null; // the day of closePrice, may differ from the NAV day in asOfDate
   premiumDiscount: string;
   cusip?: string | null;
   isin?: string | null;
@@ -75,6 +76,7 @@ type FundRow = TableRow & {
   inceptionDate: string;
   exchange: string;
   closePrice: string;
+  closePriceAsOfDate?: string | null; // the day of closePrice, may differ from the NAV day in asOfDate
   premiumDiscount: string;
   ytd: number;
   yr1: number;
@@ -162,7 +164,7 @@ const COLUMN_TOOLTIPS: Record<string, string> = {
   Expense: 'Gross Expense Ratio — Total annual fund operating expenses as a % of assets.',
   'Dividend Yield': 'Dividend Yield — the trailing-12-month yield published by franklintempleton.com when present; otherwise indicated (regular distributions of a year / last close) from the Yahoo dividend history.',
   'SEC Yield': 'SEC Yield (30-Day) — The 30-day SEC yield as published by franklintempleton.com (mostly fixed income funds); "—" when Franklin lists none for the fund.',
-  'YTD Return': 'YTD Return — Market-price total return since the start of the year, computed from adjusted closes (Yahoo). Not an official NAV return.',
+  'YTD Return': 'YTD Return — Market-price total return since the start of the year, computed from adjusted closes (Yahoo). Not an official NAV return. It is refreshed daily: its own date is YTD As Of on the Overview tab, not the month-end date of the other returns.',
   'TR 1Y': 'TR 1Y (1-Year Total Return) — NAV total return over the past year, including reinvested distributions.',
   'TR 3Y': 'TR 3Y (3-Year Total Return) — Cumulative market-price return over 3 years, derived exactly from the 3Y CAGR: (1 + CAGR 3Y)^3 - 1 (adjusted closes).',
   'TR 5Y': 'TR 5Y (5-Year Total Return) — Cumulative market-price return over 5 years, derived exactly from the 5Y CAGR: (1 + CAGR 5Y)^5 - 1 (adjusted closes).',
@@ -3913,12 +3915,14 @@ function renderOverviewTable(fund: FundRow): void {
     { section: 'Cost', metric: 'TER (Gross Expense Ratio)', value: fund.ter },
     { section: 'Price', metric: 'NAV', value: fund.nav },
     { section: 'Price', metric: 'Close Price', value: fund.closePrice },
+    { section: 'Price', metric: 'Close Price As Of', value: fund.closePriceAsOfDate },
     { section: 'Price', metric: 'Premium / Discount', value: fund.premiumDiscount },
     { section: 'Price', metric: 'As Of', value: fund.asOfDate },
     { section: 'Assets', metric: 'Net Assets', value: formatMoney(fund.aumValue) },
     { section: 'Assets', metric: 'Net Assets (published)', value: fund.aum },
     { section: 'Returns', metric: 'Month-End As Of', value: monthEnd.asOfDate },
-    { section: 'Returns', metric: 'YTD (ME)', value: formatPercent(monthEnd.ytd) },
+    { section: 'Returns', metric: 'YTD', value: formatPercent(monthEnd.ytd) },
+    { section: 'Returns', metric: 'YTD As Of', value: monthEnd.ytdAsOf },
     { section: 'Returns', metric: '1Y (ME)', value: formatPercent(monthEnd.yr1) },
     { section: 'Returns', metric: '3Y CAGR (ME)', value: formatPercent(monthEnd.yr3) },
     { section: 'Returns', metric: '5Y CAGR (ME)', value: formatPercent(monthEnd.yr5) },
