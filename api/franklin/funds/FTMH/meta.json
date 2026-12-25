@@ -33,9 +33,9 @@
   "asOfDate": "2026-12-23"
  },
  "marketPrice": {
-  "display": "$10.84",
-  "value": 10.84,
-  "asOfDate": "2026-12-21",
+  "display": "$10.79",
+  "value": 10.785,
+  "asOfDate": "2026-12-24",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
@@ -173,7 +173,7 @@
   "exDate": "Dec 1 2026"
  },
  "holdings": {
-  "totalRows": 504,
+  "totalRows": 610,
   "pageSize": 250,
   "pageCount": 3,
   "pages": [
@@ -181,9 +181,9 @@
    "./holdings/002.json",
    "./holdings/003.json"
   ],
-  "asOfDate": "2026-07-31",
-  "asOf": "Jul 31 2026",
-  "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-038559, report period 2026-07-31)"
+  "asOfDate": "2026-12-23",
+  "asOf": "Dec 23 2026",
+  "source": "TradingView"
  },
  "history": {
   "totalRows": 293,

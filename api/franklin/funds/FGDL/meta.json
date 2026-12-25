@@ -28,27 +28,27 @@
   "net": 0.19
  },
  "nav": {
-  "display": "$47.99",
-  "value": 47.99,
-  "asOfDate": "2026-12-22"
+  "display": "$48.46",
+  "value": 48.462,
+  "asOfDate": "2026-12-24"
  },
  "marketPrice": {
-  "display": "$47.87",
-  "value": 47.87,
-  "asOfDate": "2026-12-22",
+  "display": "$48.28",
+  "value": 48.2801,
+  "asOfDate": "2026-12-24",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "-0.25%",
-  "value": -0.25,
-  "asOfDate": "2026-12-22",
+  "display": "-0.38%",
+  "value": -0.38,
+  "asOfDate": "2026-12-24",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$376.68 M",
-  "value": 376680000,
-  "asOfDate": "2026-12-22",
+  "display": "$373.98 M",
+  "value": 373981850,
+  "asOfDate": "2026-12-24",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -107,15 +107,15 @@
   "exDate": "—"
  },
  "holdings": {
-  "totalRows": 2,
+  "totalRows": 1,
   "pageSize": 250,
   "pageCount": 1,
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-22",
-  "asOf": "Dec 22 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-22)"
+  "asOfDate": "2026-12-23",
+  "asOf": "Dec 23 2026",
+  "source": "TradingView"
  },
  "history": {
   "totalRows": 1127,

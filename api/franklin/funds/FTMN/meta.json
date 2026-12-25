@@ -29,26 +29,26 @@
  },
  "nav": {
   "display": "$8.17",
-  "value": 8.17,
-  "asOfDate": "2026-12-22"
+  "value": 8.171,
+  "asOfDate": "2026-12-23"
  },
  "marketPrice": {
-  "display": "$8.17",
-  "value": 8.17,
-  "asOfDate": "2026-12-22",
+  "display": "$8.20",
+  "value": 8.2,
+  "asOfDate": "2026-12-24",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.00%",
-  "value": 0,
-  "asOfDate": "2026-12-22",
+  "display": "0.11%",
+  "value": 0.11,
+  "asOfDate": "2026-12-23",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$279.90 M",
-  "value": 279900000,
-  "asOfDate": "2026-12-22",
+  "display": "$279.89 M",
+  "value": 279887353.174,
+  "asOfDate": "2026-12-23",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -178,15 +178,15 @@
   "exDate": "Dec 18 2026"
  },
  "holdings": {
-  "totalRows": 219,
+  "totalRows": 230,
   "pageSize": 250,
   "pageCount": 1,
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-08-31",
-  "asOf": "Aug 31 2026",
-  "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-041663, report period 2026-08-31)"
+  "asOfDate": "2026-12-23",
+  "asOf": "Dec 23 2026",
+  "source": "TradingView"
  },
  "history": {
   "totalRows": 283,
