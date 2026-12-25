@@ -28,27 +28,28 @@
   "net": 0.55
  },
  "nav": {
-  "display": "$24.78",
-  "value": 24.78,
-  "asOfDate": "2026-12-23"
+  "display": "$24.96",
+  "value": 24.96,
+  "asOfDate": "2026-12-24"
  },
  "marketPrice": {
   "display": "$25.10",
-  "value": 25.0977,
+  "value": 25.1,
   "asOfDate": "2026-12-24",
   "source": "official product page Market Price"
  },
+ "closePriceAsOfDate": "Dec 24 2026",
  "premiumDiscount": {
-  "display": "0.32%",
-  "value": 0.32,
-  "asOfDate": "2026-12-23",
+  "display": "0.56%",
+  "value": 0.56,
+  "asOfDate": "2026-12-24",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$6.20 M",
-  "value": 6200000,
-  "asOfDate": "2026-12-23",
+  "display": "$6.24 M",
+  "value": 6240000,
+  "asOfDate": "2026-12-27",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -65,6 +66,7 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
+   "ytdAsOf": null,
    "ytd": 2.63,
    "ytdText": "2.63%",
    "yr1": 1.68,
@@ -95,9 +97,9 @@
   }
  },
  "distributions": {
-  "frequency": "Semi-annually",
-  "frequencyCode": "06 - Semi-annually",
-  "paymentsPerYear": 2,
+  "frequency": "Annually",
+  "frequencyCode": "12 - Annually",
+  "paymentsPerYear": 1,
   "headers": [
    "Ex-Date",
    "Dividend"

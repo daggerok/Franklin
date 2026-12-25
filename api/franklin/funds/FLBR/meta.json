@@ -38,6 +38,7 @@
   "asOfDate": "2026-12-24",
   "source": "official product page Market Price"
  },
+ "closePriceAsOfDate": "Dec 24 2026",
  "premiumDiscount": {
   "display": "0.21%",
   "value": 0.21,
@@ -65,8 +66,9 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": 1.19,
-   "ytdText": "1.19%",
+   "ytdAsOf": "Dec 24 2026",
+   "ytd": 2.22,
+   "ytdText": "2.22%",
    "yr1": 7.75,
    "yr1Text": "7.75%",
    "yr3": 7.25,

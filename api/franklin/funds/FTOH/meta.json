@@ -38,6 +38,7 @@
   "asOfDate": "2026-12-24",
   "source": "official product page Market Price"
  },
+ "closePriceAsOfDate": "Dec 24 2026",
  "premiumDiscount": {
   "display": "0.13%",
   "value": 0.13,
@@ -54,8 +55,8 @@
  "yields": {
   "dividendYield": 4.54,
   "dividendYieldText": "4.54%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 23 2026",
-  "dividendYieldAsOfDate": "2026-12-23",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 24 2026",
+  "dividendYieldAsOfDate": "2026-12-24",
   "secYield": 4.33,
   "secYieldText": "4.33%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -65,8 +66,9 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytd": -2.12,
-   "ytdText": "-2.12%",
+   "ytdAsOf": "Dec 24 2026",
+   "ytd": -2,
+   "ytdText": "-2.00%",
    "yr1": 0.44,
    "yr1Text": "0.44%",
    "yr3": 3.03,
