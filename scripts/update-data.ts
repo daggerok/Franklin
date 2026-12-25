@@ -682,6 +682,8 @@ export type CatalogFund = {
   returns: CatalogReturns;
   /** ISO date the published returns are as of (the issuer performance table date), null when unknown. */
   performanceAsOf?: string | null;
+  /** The day of `returns.ytd`; the other returns are as of `performanceAsOf`. */
+  ytdAsOfDate?: string | null;
   fundPage: string;
   source: 'franklin' | 'previous index' | 'seed' | 'official sitemap';
   factSheet?: string;
@@ -733,6 +735,8 @@ export type ProductPageSummary = {
   distributionRateBasis: string | null;
   factSheet: string | null;
   ytdReturn: number | null;
+  /** The day of `returns.ytd`, printed right after it: the page refreshes YTD daily, the other returns monthly. */
+  ytdAsOfDate: string | null;
   returns: CatalogReturns;
   performanceAsOf: string | null;
   /** As-of date printed above the page's Holdings table (null when there is no table). */
@@ -796,6 +800,17 @@ export const RETURNS_BASIS = 'official Franklin Templeton average annual total r
 export function parsePerformanceAsOf(text: string): string | null {
   const match = /Average Annual Total Returns[^\n]*?As of\s+(\d{1,2}\/\d{1,2}\/\d{2,4})/i.exec(String(text ?? ''));
   return match ? isoDateOrNull(toIsoDate(match[1])) : null;
+}
+
+/** The day of the finder's YTD column: the "As of" cell above it in the table head, not the month end of the other returns (review B-25). */
+export function parseCatalogYtdAsOf(text: string): string | null {
+  const lines = String(text ?? '').split('\n');
+  const head = lines.findIndex((line) => /^\|.*\|\s*YTD Total Returns/i.test(line));
+  for (let i = head - 1; i >= 0 && i >= head - 4; i -= 1) {
+    const match = /^\|[^|]*\|\s*As of\s+(\d{1,2}\/\d{1,2}\/\d{4})\s*\|/i.exec(lines[i]);
+    if (match) return calendarIso(match[1]);
+  }
+  return null;
 }
 
 function isoDateOrNull(value: unknown): string | null {
@@ -1263,6 +1278,30 @@ export function blockAsOf(lines: TextLine[], label: JsonRecord | null): string |
  * read "As of 10/22/2026" on Friday night and "As of 10/25/2026" on Sunday), and a rerun must neither move the date
  * back nor forward for the same number.
  */
+/**
+ * The ISO day of the published closing price (review B-28): the date the product page prints with its Market Price, the published
+ * date while the price is still the published one, or the day of the history close. Null when unknown, never the date of another figure.
+ */
+export function closePriceDate(price: number | null, official: boolean, page: { price: number | null; date: string | null } | null, published: { value?: unknown; asOfDate?: unknown } | null | undefined, historyDate: string): string | null {
+  if (price === null) return null;
+  if (!official) return isoDateOrNull(historyDate);
+  if (page && page.price !== null) return isoDateOrNull(page.date);
+  return numberOrNull(published?.value) === price ? isoDateOrNull(published?.asOfDate) : null;
+}
+
+/** The "As of" date the product page prints within one line after its YTD figure, or null (review B-25). */
+export function ytdDate(text: string, ytd: number): string | null {
+  for (const match of text.matchAll(/YTD[\s\S]{0,400}?([-+]?\d+(?:\.\d+)?)\s*%[ \t]*\n?[ \t]*As of[ \t]+(\d{1,2}\/\d{1,2}\/\d{4})/gi)) if (numberOrNull(match[1]) === ytd) return calendarIso(match[2]);
+  return null;
+}
+
+/** The day of the YTD that gets published: the one its source (product page or finder) prints, or the published one while the figure is still the published one. */
+export function publishedYtdDate(ytd: number | null, source: string | null, published: { ytd?: unknown; ytdAsOf?: unknown } | null | undefined): string | null {
+  if (ytd === null) return null;
+  if (source) return source;
+  return numberOrNull(published?.ytd) === ytd ? calendarIso(published?.ytdAsOf) : null;
+}
+
 /** The index row date: the freshest official figure date first (NAV, market price, net assets), the holdings date only when none is published; shown as "Oct 31 2026". */
 export function indexAsOfDate(meta: { nav?: { asOfDate?: unknown }; marketPrice?: { asOfDate?: unknown }; aum?: { asOfDate?: unknown }; holdings?: { asOf?: unknown } } | null | undefined): string {
   const figure = cleanText(meta?.nav?.asOfDate) || cleanText(meta?.marketPrice?.asOfDate) || cleanText(meta?.aum?.asOfDate);
@@ -1388,6 +1427,7 @@ export function parseFranklinCatalog(text: string): CatalogFund[] {
   const lines = source.split('\n');
   const funds = new Map<string, CatalogFund>();
   const catalogAsOf = parsePerformanceAsOf(source);
+  const catalogYtdAsOf = parseCatalogYtdAsOf(source);
 
   // The finder page renders a markdown table with rows like:
   // | Checkbox | [Fund Name - **TICKER**](https://.../products/.../TICKER) | YTD | 1Y | 3Y | 5Y | Since Inception + date | Expense Ratio | Total Net Assets | Fact Sheet |
@@ -1581,7 +1621,7 @@ export function parseFranklinCatalog(text: string): CatalogFund[] {
       if (netAssets !== null) fund.netAssets = netAssets;
       if (inception) fund.inception = inception;
       // merge returns
-      if (ytd !== null) fund.returns.ytd = ytd;
+      if (ytd !== null) { fund.returns.ytd = ytd; fund.ytdAsOfDate = catalogYtdAsOf; }
       if (yr1 !== null) fund.returns.yr1 = yr1;
       if (yr3 !== null) fund.returns.yr3 = yr3;
       if (yr5 !== null) fund.returns.yr5 = yr5;
@@ -2164,6 +2204,7 @@ export function parseFranklinProductPage(text: string, ticker: string): ProductP
     return null;
   };
   const ytdValue = extractYtd();
+  const ytdAsOfDate = ytdValue === null ? null : ytdDate(fullText, ytdValue);
   if (ytdValue !== null) returns.ytd = ytdValue;
 
   // Helper to extract returns like "96.86%1 Year" or "44.10%3 Years" etc.
@@ -2273,6 +2314,7 @@ export function parseFranklinProductPage(text: string, ticker: string): ProductP
     distributionRateBasis: rate?.basis ?? null,
     factSheet,
     ytdReturn: null,
+    ytdAsOfDate,
     returns,
     performanceAsOf: parsePerformanceAsOf(source),
     holdingsAsOfDate: parseHoldingsAsOf(lines),
@@ -3498,6 +3540,7 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
               (fund.returns as any)[k] = v;
             }
           }
+          if (summary.returns.ytd !== null) fund.ytdAsOfDate = summary.ytdAsOfDate;
           if (summary.performanceAsOf && hasAnyReturn(summary.returns)) fund.performanceAsOf = summary.performanceAsOf;
         }
 
@@ -3820,6 +3863,9 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
     // One notice per fund naming what a partial page could not give.
     if (keptSections.length) console.log(`[ ${'kept'.padEnd(9)} ] ${ticker}: product page came back partial, kept the published ${keptSections.join(', ')}`);
 
+    const priceDate = closePriceDate(closePrice, fund.close !== null, summary ? { price: summary.marketPrice, date: summary.marketPriceAsOfDate } : null, prevMeta?.marketPrice, historyCloseDate);
+
+    const ytdAsOfDate = publishedYtdDate(ytd, fund.ytdAsOfDate ?? null, prevMeta?.returns?.monthEnd);
     // Build meta.json
     const meta = {
       ticker,
@@ -3859,11 +3905,10 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
       marketPrice: {
         display: closePrice !== null ? `$${closePrice.toFixed(2)}` : '—',
         value: closePrice,
-        asOfDate: closePriceKind && !closePriceKind.startsWith('official')
-          ? (historyRows.length ? toIsoDate(historyRows[historyRows.length - 1].Date) : null)
-          : (summary?.marketPriceAsOfDate || cleanText(prevMeta?.marketPrice?.asOfDate) || null),
+        asOfDate: priceDate,
         source: closePriceKind,
       },
+      closePriceAsOfDate: priceDate ? formatDate(priceDate) : null,
       premiumDiscount: {
         display: fund.premiumDiscount !== null ? `${fund.premiumDiscount.toFixed(2)}%` : '—',
         value: fund.premiumDiscount,
@@ -3893,6 +3938,7 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
         performanceAsOf,
         monthEnd: {
           asOfDate: performanceAsOf ? formatDate(performanceAsOf) : '',
+          ytdAsOf: ytdAsOfDate ? formatDate(ytdAsOfDate) : null,
           ytd,
           ytdText: ytd !== null ? `${ytd.toFixed(2)}%` : '—',
           yr1,
@@ -4109,6 +4155,8 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
       exchange: fund.exchange || meta?.identifiers?.exchange || null,
       closePrice: closePriceValue !== null ? `$${closePriceValue.toFixed(2)}` : (meta?.marketPrice?.display || '—'),
       closePriceValue,
+      // from meta.json only while it holds this very price
+      closePriceAsOfDate: closePriceValue !== null && numberOrNull(meta?.marketPrice?.value) === closePriceValue && isoDateOrNull(meta?.marketPrice?.asOfDate) ? formatDate(meta?.marketPrice?.asOfDate) : null,
       closePriceSource: meta?.marketPrice?.source || (fund.close !== null ? 'official product page Market Price' : null),
       premiumDiscount: fund.premiumDiscount !== null ? `${fund.premiumDiscount.toFixed(2)}%` : (meta?.premiumDiscount?.display || '—'),
       premiumDiscountValue: plausiblePremiumDiscount(fund.premiumDiscount ?? meta?.premiumDiscount?.value),
@@ -4121,6 +4169,7 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
       returns: {
         monthEnd: {
           asOfDate: performanceAsOf ? formatDate(performanceAsOf) : '',
+          ytdAsOf: ytd !== null && numberOrNull(meta?.returns?.monthEnd?.ytd) === ytd ? (meta?.returns?.monthEnd?.ytdAsOf ?? null) : null,
           ytd,
           ytdText: ytd !== null ? `${ytd.toFixed(2)}%` : '—',
           yr1: tr1y,
