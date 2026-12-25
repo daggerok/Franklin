@@ -67,8 +67,8 @@
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
    "ytdAsOf": null,
-   "ytd": 2.63,
-   "ytdText": "2.63%",
+   "ytd": null,
+   "ytdText": "—",
    "yr1": 1.68,
    "yr1Text": "1.68%",
    "yr3": null,
@@ -97,9 +97,9 @@
   }
  },
  "distributions": {
-  "frequency": "Annually",
-  "frequencyCode": "12 - Annually",
-  "paymentsPerYear": 1,
+  "frequency": "Semi-annually",
+  "frequencyCode": "06 - Semi-annually",
+  "paymentsPerYear": 2,
   "headers": [
    "Ex-Date",
    "Dividend"

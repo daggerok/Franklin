@@ -22,10 +22,10 @@
   "benchmark": "Bloomberg 3-year Municipal Bond Index"
  },
  "expenseRatio": {
-  "display": "0.22%",
-  "value": 0.22,
+  "display": "0.21%",
+  "value": 0.21,
   "gross": 0.22,
-  "net": 0.22
+  "net": 0.21
  },
  "nav": {
   "display": "$9.74",
@@ -67,8 +67,8 @@
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
    "ytdAsOf": null,
-   "ytd": 1.24,
-   "ytdText": "1.24%",
+   "ytd": null,
+   "ytdText": "—",
    "yr1": 2.12,
    "yr1Text": "2.12%",
    "yr3": 3.4,
