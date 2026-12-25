@@ -12,6 +12,7 @@ import {
   closePriceDate,
   closedFund,
   publishedYtdDate,
+  datedYtd,
   keptAdjClose,
   PREMIUM_COMPUTED_SOURCE,
   asOfFromKind,
@@ -366,6 +367,11 @@ SEC 30-Day Yield 2.09%
     expect(publishedYtdDate(4.3, '2026-12-24', published)).toBe('2026-12-24');
     expect(publishedYtdDate(4.2, null, { ytd: 4.2, ytdAsOf: 'Dec 3 2026' })).toBe('2026-12-03');
     expect([publishedYtdDate(4.3, null, published), publishedYtdDate(4.2, null, { ytd: 4.2 }), publishedYtdDate(null, null, published)]).toEqual([null, null, null]);
+    // a YTD without a date is not published
+    expect(datedYtd(4.3, null, published)).toEqual({ ytd: null, ytdAsOfDate: null });
+    expect(datedYtd(4.2, null, { ytd: 4.2, ytdAsOf: null })).toEqual({ ytd: null, ytdAsOfDate: null });
+    expect(datedYtd(4.2, null, published)).toEqual({ ytd: 4.2, ytdAsOfDate: '2026-12-23' });
+    expect(datedYtd(0, '2026-12-24', null)).toEqual({ ytd: 0, ytdAsOfDate: '2026-12-24' });
     const price = { value: 28.6, asOfDate: '2026-12-23' };
     expect(closePriceDate(28.66, true, { price: 28.66, date: '2026-12-24' }, price, '2026-12-22')).toBe('2026-12-24');
     expect([closePriceDate(28.6, true, null, price, '2026-12-22'), closePriceDate(28.66, true, null, price, '2026-12-22')]).toEqual(['2026-12-23', null]);
@@ -1381,8 +1387,23 @@ describe('pipeline 5', () => {
     };
   };
 
+  test('a YTD without a date goes out as null in the index and meta, a dated one with its day', inTempRoot(async () => {
+    const published = async (line: string) => {
+      livePage(() => pageMd().replace('## Portfolio', `${line}\n## Portfolio`));
+      await run({ SKIP_FRANKLIN: 'false', TICKERS: 'FLCH', CONCURRENCY: '1' });
+      const row = index().funds.find((fund: any) => fund.ticker === 'FLCH');
+      const { monthEnd } = JSON.parse(readFileSync(join(feed(), 'funds', 'FLCH', 'meta.json'), 'utf8')).returns;
+      return [row.metrics.ytd, row.returns.monthEnd.ytd, row.returns.monthEnd.ytdAsOf, monthEnd.ytd, monthEnd.ytdAsOf, monthEnd.ytdText];
+    };
+    expect(await published('YTD Total Returns At NAV 5.50%')).toEqual([null, null, null, null, null, '—']);
+    const dated = [5.5, 5.5, 'Dec 24 2026', 5.5, 'Dec 24 2026', '5.50%'];
+    expect(await published('YTD Total Returns At NAV 5.50% As of 12/24/2026')).toEqual(dated);
+    // a later undated figure does not replace the dated one
+    expect(await published('YTD Total Returns At NAV 6.60%')).toEqual(dated);
+  }), 60_000);
+
   test('a fund younger than one year publishes no 1-year, 3-year or since-inception return (index and meta)', inTempRoot(async () => {
-    livePage(() => pageMd().replace('Fund Inception Date 02/06/2018', 'Fund Inception Date 01/15/2026').replace('## Portfolio', 'YTD Total Returns At NAV 5.50%\n## Portfolio'));
+    livePage(() => pageMd().replace('Fund Inception Date 02/06/2018', 'Fund Inception Date 01/15/2026').replace('## Portfolio', 'YTD Total Returns At NAV 5.50% As of 12/24/2026\n## Portfolio'));
     await run({ SKIP_FRANKLIN: 'false', TICKERS: 'FLCH', CONCURRENCY: '1' });
     const metrics = index().funds.find((row: any) => row.ticker === 'FLCH').metrics;
     expect([typeof metrics.ytd, metrics.tr1y, metrics.cagr3y, metrics.siAnn, metrics.performanceAsOf]).toEqual(['number', null, null, null, '2026-08-31']);

@@ -111,7 +111,7 @@ Each fund carries a derived `metrics` object that powers the catalog columns sha
 - `returnsBasis` - always a non-empty text describing how the returns are computed: official Franklin Templeton average annual total returns at market price (finder and product page), 3Y/5Y/10Y cumulative figures compounded from the official annualized values, not derived from Yahoo Finance
 - `performanceAsOf` - ISO date (`YYYY-MM-DD`) the returns are as of: the "Average Annual Total Returns As of ..." date of the Franklin performance table (a month-end or quarter-end, not the NAV or holdings date), kept from the previous run when a page is unavailable; `null` when unknown or when the fund has no returns. The hub uses it to flag stale returns. YTD is refreshed daily by the issuer, so it can be newer than this date
 - `closePriceAsOfDate` (index row and `meta.json`) - the date of `closePrice`, like `Dec 24 2026`; it can differ from `asOfDate` (the NAV date), `null` when unknown
-- `returns.monthEnd.ytdAsOf` - the date of `ytd`, which the issuer refreshes daily; the other figures of the block are as of `asOfDate`; `null` when the page prints none
+- `returns.monthEnd.ytdAsOf` - the date of `ytd`, which the issuer refreshes daily; the other figures of the block are as of `asOfDate`. A YTD without a date is not published: `ytd` and `ytdAsOf` are both `null` and the site shows a dash
 
 Caveats:
 
