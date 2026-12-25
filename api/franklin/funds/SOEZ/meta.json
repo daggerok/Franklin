@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/47315/SINGLCLASS/franklin-solana-etf/SOEZ",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-23)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-24)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/SOEZ?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -29,7 +29,7 @@
  },
  "nav": {
   "display": "$10.34",
-  "value": 10.343,
+  "value": 10.34,
   "asOfDate": "2026-12-24"
  },
  "marketPrice": {
@@ -40,22 +40,22 @@
  },
  "closePriceAsOfDate": "Dec 24 2026",
  "premiumDiscount": {
-  "display": "2.10%",
-  "value": 2.1,
+  "display": "2.13%",
+  "value": 2.13,
   "asOfDate": "2026-12-24",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$8.19 M",
-  "value": 8188000,
-  "asOfDate": "2026-12-24",
+  "display": "$8.27 M",
+  "value": 8270000,
+  "asOfDate": "2026-12-27",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": null,
-  "dividendYieldText": "—",
-  "dividendYieldKind": "not computable: irregular or unknown distribution frequency",
+  "dividendYield": 4.59,
+  "dividendYieldText": "4.59%",
+  "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -97,9 +97,9 @@
   }
  },
  "distributions": {
-  "frequency": "Irregular",
-  "frequencyCode": "99 - Irregular",
-  "paymentsPerYear": null,
+  "frequency": "Monthly",
+  "frequencyCode": "01 - Monthly",
+  "paymentsPerYear": 12,
   "headers": [
    "Ex-Date",
    "Dividend"
@@ -161,9 +161,9 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-23",
-  "asOf": "Dec 23 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-23)"
+  "asOfDate": "2026-12-24",
+  "asOf": "Dec 24 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-24)"
  },
  "history": {
   "totalRows": 267,
