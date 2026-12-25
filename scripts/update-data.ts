@@ -1302,6 +1302,12 @@ export function publishedYtdDate(ytd: number | null, source: string | null, publ
   return numberOrNull(published?.ytd) === ytd ? calendarIso(published?.ytdAsOf) : null;
 }
 
+/** YTD and its day go out together: a YTD nobody can date is not published, the site shows a dash (owner 2026-12-25). */
+export function datedYtd(ytd: number | null, source: string | null, published: { ytd?: unknown; ytdAsOf?: unknown } | null | undefined): { ytd: number | null; ytdAsOfDate: string | null } {
+  const ytdAsOfDate = publishedYtdDate(ytd, source, published);
+  return { ytd: ytdAsOfDate ? ytd : null, ytdAsOfDate };
+}
+
 /** The index row date: the freshest official figure date first (NAV, market price, net assets), the holdings date only when none is published; shown as "Oct 31 2026". */
 export function indexAsOfDate(meta: { nav?: { asOfDate?: unknown }; marketPrice?: { asOfDate?: unknown }; aum?: { asOfDate?: unknown }; holdings?: { asOf?: unknown } } | null | undefined): string {
   const figure = cleanText(meta?.nav?.asOfDate) || cleanText(meta?.marketPrice?.asOfDate) || cleanText(meta?.aum?.asOfDate);
@@ -2971,6 +2977,7 @@ function parsePreviousFund(ticker: string, row: JsonRecord): CatalogFund {
     secYield: plausibleSecYield(row.metrics?.secYield),
     asOfDate: row.asOfDate || null,
     performanceAsOf: isoDateOrNull(row.metrics?.performanceAsOf),
+    ytdAsOfDate: calendarIso(row.returns?.monthEnd?.ytdAsOf),
     returns: {
       ytd: row.metrics?.ytd ?? row.returns?.monthEnd?.ytd ?? null,
       yr1: row.metrics?.tr1y ?? row.returns?.monthEnd?.yr1 ?? null,
@@ -3557,13 +3564,17 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
         if (summary.inception) fund.inception = summary.inception;
         // Merge returns from product page (primary, more recent than catalog)
         if (summary.returns) {
-          for (const k of ['ytd', 'yr1', 'yr3', 'yr5', 'yr10', 'sinceInception'] as (keyof CatalogReturns)[]) {
+          for (const k of ['yr1', 'yr3', 'yr5', 'yr10', 'sinceInception'] as (keyof CatalogReturns)[]) {
             const v = (summary.returns as any)[k];
             if (v !== null && v !== undefined) {
               (fund.returns as any)[k] = v;
             }
           }
-          if (summary.returns.ytd !== null) fund.ytdAsOfDate = summary.ytdAsOfDate;
+          // an undated YTD of the page never replaces a dated one (finder or published)
+          if (summary.returns.ytd !== null && (summary.ytdAsOfDate || !fund.ytdAsOfDate)) {
+            fund.returns.ytd = summary.returns.ytd;
+            fund.ytdAsOfDate = summary.ytdAsOfDate;
+          }
           if (summary.performanceAsOf && hasAnyReturn(summary.returns)) fund.performanceAsOf = summary.performanceAsOf;
         }
 
@@ -3832,7 +3843,7 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
     // The shared age rule: no 1-year or since-inception return before the first anniversary, no 3, 5 or 10-year one before those
     fund.returns = withoutYoungReturns(fund.returns, fund.inception, fund.performanceAsOf ?? isoDateOrNull(prevMeta?.returns?.performanceAsOf), RETURN_HORIZONS);
     // Returns: use catalog returns + derived from Yahoo if needed
-    const ytd = fund.returns.ytd;
+    const { ytd, ytdAsOfDate } = datedYtd(fund.returns.ytd, fund.ytdAsOfDate ?? null, prevMeta?.returns?.monthEnd);
     const yr1 = fund.returns.yr1;
     const yr3 = fund.returns.yr3;
     const yr5 = fund.returns.yr5;
@@ -3888,7 +3899,6 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
 
     const priceDate = closePriceDate(closePrice, fund.close !== null, summary ? { price: summary.marketPrice, date: summary.marketPriceAsOfDate } : null, prevMeta?.marketPrice, historyCloseDate);
 
-    const ytdAsOfDate = publishedYtdDate(ytd, fund.ytdAsOfDate ?? null, prevMeta?.returns?.monthEnd);
     // Build meta.json
     const meta = {
       ticker,
@@ -4137,7 +4147,7 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
 
     // the age rule also covers the rows this run did not refresh: no horizon the fund is too young for
     const returns = withoutYoungReturns(fund.returns, fund.inception, fund.performanceAsOf ?? isoDateOrNull(meta?.returns?.performanceAsOf), RETURN_HORIZONS);
-    const ytd = returns.ytd ?? meta?.returns?.monthEnd?.ytd ?? null;
+    const { ytd, ytdAsOfDate } = datedYtd(returns.ytd ?? numberOrNull(meta?.returns?.monthEnd?.ytd), fund.ytdAsOfDate ?? null, meta?.returns?.monthEnd);
     const tr1y = returns.yr1 ?? null;
     const yr10 = tenYearEligible(fund.inception) ? (returns.yr10 ?? null) : null;
     const cagr3y = returns.yr3 ?? null;
@@ -4192,7 +4202,7 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
       returns: {
         monthEnd: {
           asOfDate: performanceAsOf ? formatDate(performanceAsOf) : '',
-          ytdAsOf: ytd !== null && numberOrNull(meta?.returns?.monthEnd?.ytd) === ytd ? (meta?.returns?.monthEnd?.ytdAsOf ?? null) : null,
+          ytdAsOf: ytdAsOfDate ? formatDate(ytdAsOfDate) : null,
           ytd,
           ytdText: ytd !== null ? `${ytd.toFixed(2)}%` : '—',
           yr1: tr1y,
