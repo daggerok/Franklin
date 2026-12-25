@@ -11,7 +11,7 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/41786/SINGLCLASS/franklin-crypto-index-etf/EZPZ",
-  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-23)",
+  "holdingsSource": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-24)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/EZPZ?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
   "nportDoc": null
@@ -29,26 +29,26 @@
  },
  "nav": {
   "display": "$12.23",
-  "value": 12.233,
+  "value": 12.23,
   "asOfDate": "2026-12-24"
  },
  "marketPrice": {
   "display": "$12.52",
-  "value": 12.5175,
+  "value": 12.52,
   "asOfDate": "2026-12-24",
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "2.33%",
-  "value": 2.33,
+  "display": "2.37%",
+  "value": 2.37,
   "asOfDate": "2026-12-24",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$10.76 M",
-  "value": 10764000,
-  "asOfDate": "2026-12-24",
+  "display": "$11.01 M",
+  "value": 11010000,
+  "asOfDate": "2026-12-27",
   "source": "official product page Total Net Assets"
  },
  "yields": {
@@ -113,9 +113,9 @@
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-12-23",
-  "asOf": "Dec 23 2026",
-  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-23)"
+  "asOfDate": "2026-12-24",
+  "asOf": "Dec 24 2026",
+  "source": "Franklin Templeton official product page Portfolio holdings (daily, 2026-12-24)"
  },
  "history": {
   "totalRows": 463,

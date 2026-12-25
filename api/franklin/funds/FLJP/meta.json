@@ -43,7 +43,7 @@
   "value": 1.12,
   "asOfDate": "2026-12-23",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
   "display": "$3.89 B",
@@ -52,8 +52,8 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 0.45,
-  "dividendYieldText": "0.45%",
+  "dividendYield": 0.89,
+  "dividendYieldText": "0.89%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "dividendYieldAsOfDate": null,
   "secYield": null,

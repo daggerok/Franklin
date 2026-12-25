@@ -22,15 +22,15 @@
   "benchmark": "Bloomberg Municipal Bond Index"
  },
  "expenseRatio": {
-  "display": "0.35%",
-  "value": 0.35,
+  "display": "0.36%",
+  "value": 0.36,
   "gross": 0.36,
-  "net": 0.35
+  "net": 0.36
  },
  "nav": {
-  "display": "$8.08",
-  "value": 8.076,
-  "asOfDate": "2026-12-23"
+  "display": "$8.09",
+  "value": 8.09,
+  "asOfDate": "2026-12-24"
  },
  "marketPrice": {
   "display": "$8.11",
@@ -39,16 +39,16 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.54%",
-  "value": 0.54,
-  "asOfDate": "2026-12-23",
+  "display": "0.25%",
+  "value": 0.25,
+  "asOfDate": "2026-12-24",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "Yahoo Finance regular-session close of the NAV date"
+  "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$133.57 M",
-  "value": 133573147.368,
-  "asOfDate": "2026-12-23",
+  "display": "$139.86 M",
+  "value": 139860000,
+  "asOfDate": "2026-12-27",
   "source": "official product page Total Net Assets"
  },
  "yields": {

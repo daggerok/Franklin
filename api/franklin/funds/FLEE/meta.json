@@ -39,8 +39,8 @@
   "source": "official product page Market Price"
  },
  "premiumDiscount": {
-  "display": "0.17%",
-  "value": 0.17,
+  "display": "0.15%",
+  "value": 0.15,
   "asOfDate": "2026-12-23",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "Yahoo Finance regular-session close of the NAV date"
@@ -52,8 +52,8 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 2.32,
-  "dividendYieldText": "2.32%",
+  "dividendYield": 3.26,
+  "dividendYieldText": "3.26%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "dividendYieldAsOfDate": null,
   "secYield": null,

@@ -22,10 +22,10 @@
   "benchmark": "Bloomberg Municipal Bond Index"
  },
  "expenseRatio": {
-  "display": "0.36%",
-  "value": 0.36,
+  "display": "0.35%",
+  "value": 0.35,
   "gross": 0.36,
-  "net": 0.36
+  "net": 0.35
  },
  "nav": {
   "display": "$8.24",
@@ -43,7 +43,7 @@
   "value": 0.12,
   "asOfDate": "2026-12-23",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
   "display": "$211.33 M",
