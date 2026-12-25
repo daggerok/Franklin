@@ -1677,6 +1677,18 @@ export function parseCatalogText(text: string): CatalogFund[] {
   return parseFranklinCatalog(text);
 }
 
+/** The finder prints the daily YTD with its day, the product pages often neither: takes only those two, for the funds the finder lists (review B-25). */
+export function applyFinderYtd(catalog: Map<string, CatalogFund>, finder: CatalogFund[]): number {
+  let applied = 0;
+  for (const found of finder) {
+    const fund = catalog.get(found.ticker);
+    if (!fund || found.returns.ytd === null || !found.ytdAsOfDate) continue;
+    catalog.set(found.ticker, { ...fund, returns: { ...fund.returns, ytd: found.returns.ytd }, ytdAsOfDate: found.ytdAsOfDate });
+    applied += 1;
+  }
+  return applied;
+}
+
 // ---------------------------------------------------------------------------
 // Product page parsing
 // ---------------------------------------------------------------------------
@@ -3417,6 +3429,17 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
 
   // Q27: a TICKERS entry outside the live catalog and the published funds stops the run before any fund request
   assertKnownTickers(config.tickers ? Array.from(config.tickers) : null, knownTickers(live, previousRows), 'the Franklin catalog or published feed');
+
+  // The daily YTD and its day come from the finder table; without it the published values stay
+  if (!config.skipFranklin) {
+    try {
+      const finder = await fetchIssuerText(FRANKLIN_CATALOG_URL, '[ finder    ]', { ...config, maxRetries: 0 }, (text) => /YTD Total Returns/i.test(text),
+        'text/html,text/plain;q=0.9,*/*;q=0.8', { maxProxies: CATALOG_PROXY_COUNT, cache: false, renderTimeoutSeconds: PRODUCT_RENDER_TIMEOUT_SECONDS, skipPlainHttpProxy: true });
+      console.log(`[ finder    ] dated YTD for ${applyFinderYtd(catalog, parseFranklinCatalog(finder.text))} funds`);
+    } catch (e) {
+      console.warn(`[ finder    ] unavailable (${e instanceof Error ? e.message : String(e)}); published YTD stays`);
+    }
+  }
 
   // Apply filters BEFORE batching (as per contract)
   let filtered = [...catalog.values()].filter((f) => passesFilters(f, config));

@@ -44,6 +44,7 @@ import {
   normalizeNumberText,
   numberOrNull,
   parseAumRange,
+  applyFinderYtd,
   parseCatalogText,
   parseChart,
   parseConfig,
@@ -355,6 +356,12 @@ SEC 30-Day Yield 2.09%
     const head = '|  | As of 12/24/2026 | Show Performance (%) As of 11/30/2026 |  | As of 12/27/2026 |  |\n| --- | --- |\n|  | Fund Name | YTD Total Returns at Market Price | 1 Year |\n';
     expect(parseCatalogText(catalog.replace('| Checkbox', `${head}| Checkbox`)).map((fund) => fund.ytdAsOfDate)).toEqual(['2026-12-24', '2026-12-24', '2026-12-24']);
     expect(parseCatalogText(catalog)[0].ytdAsOfDate).toBeNull();
+    // the run takes only the dated YTD of the funds it already has
+    const dated = parseCatalogText(catalog.replace('| Checkbox', `${head}| Checkbox`));
+    const known = new Map([[dated[0].ticker, { ...dated[0], name: 'kept', ytdAsOfDate: null, returns: { ...dated[0].returns, ytd: -1 } }]]);
+    expect(applyFinderYtd(known, dated)).toBe(1);
+    expect([known.size, known.get(dated[0].ticker)?.name, known.get(dated[0].ticker)?.returns.ytd, known.get(dated[0].ticker)?.ytdAsOfDate]).toEqual([1, 'kept', dated[0].returns.ytd, '2026-12-24']);
+    expect(applyFinderYtd(known, parseCatalogText(catalog))).toBe(0);
     const published = { ytd: 4.2, ytdAsOf: 'Dec 23 2026' };
     expect(publishedYtdDate(4.3, '2026-12-24', published)).toBe('2026-12-24');
     expect(publishedYtdDate(4.2, null, { ytd: 4.2, ytdAsOf: 'Dec 3 2026' })).toBe('2026-12-03');
@@ -947,6 +954,7 @@ describe('pipeline 2', () => {
     const requests: string[] = [];
     (globalThis as any).fetch = async (input: unknown) => {
       const url = String(input);
+      if (url.endsWith('/investments/options/exchange-traded-funds')) throw new Error('offline'); // the finder, not a product page
       requests.push(url);
       if (url.includes('finance/chart')) {
         const t = Math.floor(Date.now() / 86_400_000) * 86_400;
@@ -1000,6 +1008,7 @@ describe('pipeline 2', () => {
     (globalThis as any).fetch = async (input: unknown, init?: { headers?: Record<string, string> }) => {
       const url = String(input);
       if (!url.includes('franklintempleton.com/investments')) throw new Error('offline');
+      if (url.endsWith('/investments/options/exchange-traded-funds')) throw new Error('offline'); // the finder, not a product page
       seen.push({ url, headers: init?.headers ?? {} });
       // as live: the direct request gets the bare SPA shell, r.jina.ai/http:// the redirect stub, a burst a 429
       if (!url.startsWith('https://r.jina.ai/')) return new Response('<html><app-root></app-root></html>');
@@ -1027,6 +1036,7 @@ describe('pipeline 2', () => {
     (globalThis as any).fetch = async (input: unknown) => {
       const url = String(input);
       if (!url.includes('franklintempleton.com/investments')) throw new Error('offline');
+      if (url.endsWith('/investments/options/exchange-traded-funds')) throw new Error('offline'); // the finder, not a product page
       if (!url.startsWith('https://r.jina.ai/')) return new Response('<html><app-root></app-root></html>'); // the SPA shell
       proxied += 1;
       return new Response(answers.shift() ?? empty);
