@@ -53,9 +53,9 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 0.22,
-  "dividendYieldText": "0.22%",
-  "dividendYieldKind": "indicated: latest distribution 0.0940 x 2/year / market price 86.06",
+  "dividendYield": null,
+  "dividendYieldText": "—",
+  "dividendYieldKind": "indicated yield not computable: no regular distribution in the last 12 months of the price history",
   "dividendYieldAsOfDate": null,
   "secYield": null,
   "secYieldText": "—",
@@ -66,9 +66,9 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytdAsOf": null,
-   "ytd": null,
-   "ytdText": "—",
+   "ytdAsOf": "Dec 24 2026",
+   "ytd": -1.32,
+   "ytdText": "-1.32%",
    "yr1": -6.37,
    "yr1Text": "-6.37%",
    "yr3": 20.25,

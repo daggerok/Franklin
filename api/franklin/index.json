@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T22:10:14Z",
+ "generatedAt": "2026-12-26T10:37:52Z",
  "source": {
   "provider": "Franklin Templeton",
   "market": "us",
@@ -150,7 +150,7 @@
     "returnsBasis": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
     "performanceAsOf": "2026-11-30"
    },
-   "dividendYieldSource": null,
+   "dividendYieldSource": "indicated",
    "distributionFrequency": "Annually",
    "holdings": 58,
    "history": 1717
@@ -2447,8 +2447,8 @@
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
      "ytdAsOf": "Dec 24 2026",
-     "ytd": 4.23,
-     "ytdText": "4.23%",
+     "ytd": 5.53,
+     "ytdText": "5.53%",
      "yr1": 7.55,
      "yr1Text": "7.55%",
      "yr3": 14.77,
@@ -2477,7 +2477,7 @@
     }
    },
    "metrics": {
-    "ytd": 4.23,
+    "ytd": 5.53,
     "tr1y": 7.55,
     "tr3y": 51.18,
     "tr5y": 55.99,
@@ -3010,9 +3010,9 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
-     "ytdAsOf": null,
-     "ytd": null,
-     "ytdText": "—",
+     "ytdAsOf": "Dec 24 2026",
+     "ytd": -0.5,
+     "ytdText": "-0.50%",
      "yr1": -0.72,
      "yr1Text": "-0.72%",
      "yr3": 3.24,
@@ -3041,7 +3041,7 @@
     }
    },
    "metrics": {
-    "ytd": null,
+    "ytd": -0.5,
     "tr1y": -0.72,
     "tr3y": 10.04,
     "tr5y": -2.18,
@@ -3246,7 +3246,7 @@
     "vsQqq10y": null,
     "beta1yQqq": 0.09,
     "corr1yQqq": 0.57,
-    "upCapture3yQqq": 19.68,
+    "upCapture3yQqq": 19.67,
     "downCapture3yQqq": -2.84,
     "relStrength3mQqq": 7.04,
     "stressReturnQqq": -0.43,
@@ -3537,7 +3537,7 @@
     "returnsBasis": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
     "performanceAsOf": "2026-11-30"
    },
-   "dividendYieldSource": null,
+   "dividendYieldSource": "indicated",
    "distributionFrequency": "Semi-annually",
    "holdings": 277,
    "history": 2232
@@ -5692,9 +5692,9 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
-     "ytdAsOf": null,
-     "ytd": null,
-     "ytdText": "—",
+     "ytdAsOf": "Dec 24 2026",
+     "ytd": 3.46,
+     "ytdText": "3.46%",
      "yr1": 3.6,
      "yr1Text": "3.60%",
      "yr3": 4.94,
@@ -5723,7 +5723,7 @@
     }
    },
    "metrics": {
-    "ytd": null,
+    "ytd": 3.46,
     "tr1y": 3.6,
     "tr3y": 15.56,
     "tr5y": 21.55,
@@ -5811,20 +5811,20 @@
    "isin": "US35473P3635",
    "ter": "0.49%",
    "terValue": 0.49,
-   "nav": "$27.31",
-   "navValue": 27.31,
-   "aum": "$121.53 M",
-   "aumValue": 121530000,
-   "asOfDate": "Dec 23 2026",
+   "nav": "$27.50",
+   "navValue": 27.5,
+   "aum": "$122.39 M",
+   "aumValue": 122390000,
+   "asOfDate": "Dec 24 2026",
    "inceptionDate": "Aug 28 2025",
    "exchange": "NYSE Arca",
-   "closePrice": "$27.47",
-   "closePriceValue": 27.4747,
+   "closePrice": "$27.49",
+   "closePriceValue": 27.49,
    "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
-   "premiumDiscount": "-0.07%",
-   "premiumDiscountValue": -0.07,
-   "premiumDiscountAsOfDate": "2026-12-23",
+   "premiumDiscount": "-0.04%",
+   "premiumDiscountValue": -0.04,
+   "premiumDiscountAsOfDate": "2026-12-24",
    "distributions": {
     "frequency": "Quarterly",
     "exDate": "Sep 18 2026",
@@ -7078,8 +7078,8 @@
    "dataFile": "./funds/FTNY/meta.json",
    "cusip": "746729763",
    "isin": "US7467297633",
-   "ter": "0.36%",
-   "terValue": 0.36,
+   "ter": "0.37%",
+   "terValue": 0.37,
    "nav": "$7.30",
    "navValue": 7.3,
    "aum": "$588.00 M",
@@ -7087,12 +7087,12 @@
    "asOfDate": "Dec 24 2026",
    "inceptionDate": "Sep 2 1983",
    "exchange": "NYSE Arca",
-   "closePrice": "$7.30",
-   "closePriceValue": 7.305,
+   "closePrice": "$7.31",
+   "closePriceValue": 7.31,
    "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
-   "premiumDiscount": "0.07%",
-   "premiumDiscountValue": 0.07,
+   "premiumDiscount": "0.14%",
+   "premiumDiscountValue": 0.14,
    "premiumDiscountAsOfDate": "2026-12-24",
    "distributions": {
     "frequency": "Monthly",
@@ -7659,7 +7659,7 @@
    "premiumDiscountValue": 0.04,
    "premiumDiscountAsOfDate": "2026-12-24",
    "distributions": {
-    "frequency": "Annually",
+    "frequency": "Semi-annually",
     "exDate": "Dec 18 2026",
     "dividend": "0.009"
    },
@@ -7771,7 +7771,7 @@
     "performanceAsOf": "2026-11-30"
    },
    "dividendYieldSource": "indicated",
-   "distributionFrequency": "Annually",
+   "distributionFrequency": "Semi-annually",
    "holdings": 68,
    "history": 1717
   },
@@ -8089,9 +8089,9 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
-     "ytdAsOf": null,
-     "ytd": null,
-     "ytdText": "—",
+     "ytdAsOf": "Dec 24 2026",
+     "ytd": -1.32,
+     "ytdText": "-1.32%",
      "yr1": -6.37,
      "yr1Text": "-6.37%",
      "yr3": 20.25,
@@ -8120,7 +8120,7 @@
     }
    },
    "metrics": {
-    "ytd": null,
+    "ytd": -1.32,
     "tr1y": -6.37,
     "tr3y": 73.88,
     "tr5y": 51.55,
@@ -8193,7 +8193,7 @@
     "returnsBasis": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
     "performanceAsOf": "2026-11-30"
    },
-   "dividendYieldSource": "indicated",
+   "dividendYieldSource": null,
    "distributionFrequency": "Semi-annually",
    "holdings": 81,
    "history": 1717
@@ -8775,20 +8775,20 @@
    "isin": "US7467295082",
    "ter": "11.77%",
    "terValue": 11.77,
-   "nav": "$24.59",
-   "navValue": 24.59,
-   "aum": "$249.58 M",
-   "aumValue": 249580000,
-   "asOfDate": "Dec 23 2026",
+   "nav": "$24.83",
+   "navValue": 24.83,
+   "aum": "$252.05 M",
+   "aumValue": 252050000,
+   "asOfDate": "Dec 24 2026",
    "inceptionDate": "Sep 29 2022",
    "exchange": "NYSE Arca",
    "closePrice": "$24.86",
    "closePriceValue": 24.86,
    "closePriceAsOfDate": "Dec 24 2026",
    "closePriceSource": "official product page Market Price",
-   "premiumDiscount": "-0.08%",
-   "premiumDiscountValue": -0.08,
-   "premiumDiscountAsOfDate": "2026-12-23",
+   "premiumDiscount": "0.12%",
+   "premiumDiscountValue": 0.12,
+   "premiumDiscountAsOfDate": "2026-12-24",
    "distributions": {
     "frequency": "Quarterly",
     "exDate": "Oct 6 2026",
@@ -8938,9 +8938,9 @@
    "returns": {
     "monthEnd": {
      "asOfDate": "Nov 30 2026",
-     "ytdAsOf": null,
-     "ytd": null,
-     "ytdText": "—",
+     "ytdAsOf": "Dec 24 2026",
+     "ytd": 10.78,
+     "ytdText": "10.78%",
      "yr1": 21.96,
      "yr1Text": "21.96%",
      "yr3": 24.99,
@@ -8969,7 +8969,7 @@
     }
    },
    "metrics": {
-    "ytd": null,
+    "ytd": 10.78,
     "tr1y": 21.96,
     "tr3y": 95.27,
     "tr5y": null,
@@ -9196,8 +9196,8 @@
    "dataFile": "./funds/PGRO/meta.json",
    "cusip": "746729409",
    "isin": "US7467294093",
-   "ter": "0.50%",
-   "terValue": 0.5,
+   "ter": "0.49%",
+   "terValue": 0.49,
    "nav": "$44.86",
    "navValue": 44.86,
    "aum": "$201.89 M",
@@ -9337,8 +9337,8 @@
    "dataFile": "./funds/PVAL/meta.json",
    "cusip": "746729300",
    "isin": "US7467293004",
-   "ter": "0.56%",
-   "terValue": 0.56,
+   "ter": "0.55%",
+   "terValue": 0.55,
    "nav": "$53.63",
    "navValue": 53.63,
    "aum": "$16.82 B",
@@ -10737,7 +10737,7 @@
     "returnsBasis": "official Franklin Templeton average annual total returns at market price (finder and product page, as of the month-end shown in performanceAsOf; YTD is refreshed daily); 3Y/5Y/10Y cumulative figures are compounded from the official annualized values; not derived from Yahoo Finance",
     "performanceAsOf": "2026-11-30"
    },
-   "dividendYieldSource": null,
+   "dividendYieldSource": "indicated",
    "distributionFrequency": "Annually",
    "holdings": 61,
    "history": 1494
