@@ -4,7 +4,7 @@
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
@@ -96,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -283,7 +283,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -571,7 +571,7 @@ let SEC_UA = '';
 const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 const PROXY_SLEEP_SECONDS = 3.2;
 
-let API_ROOT = new URL('../api/franklin/', import.meta.url);
+let API_ROOT = new URL('../api/franklin/', pathToFileURL(__filename).href);
 let INDEX_FILE = new URL('index.json', API_ROOT);
 let STATE_FILE = new URL('update-state.json', API_ROOT);
 /** Test hook: redirect every write below another directory (must end with a slash). */
@@ -1291,7 +1291,7 @@ export function closePriceDate(price: number | null, official: boolean, page: { 
 
 /** The "As of" date the product page prints within one line after its YTD figure, or null (review B-25). */
 export function ytdDate(text: string, ytd: number): string | null {
-  for (const match of text.matchAll(/YTD[\s\S]{0,400}?([-+]?\d+(?:\.\d+)?)\s*%[ \t]*\n?[ \t]*As of[ \t]+(\d{1,2}\/\d{1,2}\/\d{4})/gi)) if (numberOrNull(match[1]) === ytd) return calendarIso(match[2]);
+  for (const match of Array.from(text.matchAll(/YTD[\s\S]{0,400}?([-+]?\d+(?:\.\d+)?)\s*%[ \t]*\n?[ \t]*As of[ \t]+(\d{1,2}\/\d{1,2}\/\d{4})/gi))) if (numberOrNull(match[1]) === ytd) return calendarIso(match[2]);
   return null;
 }
 
@@ -1402,10 +1402,10 @@ function lookupLabel(lines: TextLine[], pattern: string | RegExp): JsonRecord | 
 function linkUrls(source: string, pattern: RegExp): string[] {
   const urls: string[] = [];
   const re = /https?:\/\/[^\s"'<>]+\.(?:csv|xlsx|xls|pdf)/gi;
-  for (const m of String(source ?? '').matchAll(re)) {
+  for (const m of Array.from(String(source ?? '').matchAll(re))) {
     if (pattern.test(m[0])) urls.push(m[0]);
   }
-  return [...new Set(urls)];
+  return Array.from(new Set(urls));
 }
 
 function canonicalFundPage(url: string, ticker: string): string {
@@ -1442,7 +1442,7 @@ export function parseFranklinCatalog(text: string): CatalogFund[] {
 
   for (let idx = 0; idx < lines.length; idx++) {
     const line = lines[idx];
-    for (const match of line.matchAll(tickerLinkPattern)) {
+    for (const match of Array.from(line.matchAll(tickerLinkPattern))) {
       const rawName = cleanText(match[1].replace(/\s*-\s*$/, ''));
       const ticker = sanitizeTicker(match[2]);
       const fundPage = match[3];
@@ -1643,7 +1643,7 @@ export function parseFranklinCatalog(text: string): CatalogFund[] {
     // Fallback: try to find any franklintempleton product links with ticker pattern in URL
     const genericPattern = /https?:\/\/[^\/\s]*franklintempleton\.com\/[^\s]*?\/([A-Z]{2,6})(?:[^\w]|$)/g;
     for (const line of lines) {
-      for (const m of line.matchAll(genericPattern)) {
+      for (const m of Array.from(line.matchAll(genericPattern))) {
         const ticker = sanitizeTicker(m[1]);
         if (!ticker || ticker.length < 2 || ticker.length > 6) continue;
         if (funds.has(ticker)) continue;
@@ -1676,7 +1676,7 @@ export function parseFranklinCatalog(text: string): CatalogFund[] {
 
   if (!funds.size) throw new Error('Franklin product finder: no ETF rows found');
 
-  return [...funds.values()].sort((a, b) => a.ticker.localeCompare(b.ticker));
+  return Array.from(funds.values()).sort((a, b) => a.ticker.localeCompare(b.ticker));
 }
 
 export function parseCatalogText(text: string): CatalogFund[] {
@@ -2076,7 +2076,7 @@ export function parseFranklinProductPage(text: string, ticker: string): ProductP
     const upper = String(raw ?? '').toUpperCase();
     const m = /[A-Z0-9]{9}/.exec(upper.replace(/[^A-Z0-9]/g, ' ')) || /([A-Z0-9]{9})/.exec(upper);
     // Prefer last 9-char alphanumeric that looks like CUSIP (contains digit)
-    const all = [...upper.matchAll(/[A-Z0-9]{9}/g)].map((x) => x[0]);
+    const all = Array.from(upper.matchAll(/[A-Z0-9]{9}/g)).map((x) => x[0]);
     const candidate = all.reverse().find((c) => /\d/.test(c)) || all[0] || '';
     if (candidate) return candidate;
     const cleaned = upper.replace(/[^A-Z0-9]/g, '');
@@ -2089,7 +2089,7 @@ export function parseFranklinProductPage(text: string, ticker: string): ProductP
   };
   const extractIsin = (raw: string): string => {
     const upper = String(raw ?? '').toUpperCase();
-    const all = [...upper.matchAll(/[A-Z0-9]{12}/g)].map((x) => x[0]);
+    const all = Array.from(upper.matchAll(/[A-Z0-9]{12}/g)).map((x) => x[0]);
     const candidate = all.reverse().find((c) => c.startsWith('US')) || all[0] || '';
     if (candidate) return candidate;
     const cleaned = upper.replace(/[^A-Z0-9]/g, '');
@@ -2138,7 +2138,7 @@ export function parseFranklinProductPage(text: string, ticker: string): ProductP
         if (cand !== null && cand > 5) return cand;
       }
       // If still small, keep but try to find larger in next lines
-      const allNavs = [...full.matchAll(/\$([\d,]+\.\d+)/g)].map(x => numberOrNull(x[1])).filter((n): n is number => n !== null && n > 10);
+      const allNavs = Array.from(full.matchAll(/\$([\d,]+\.\d+)/g)).map(x => numberOrNull(x[1])).filter((n): n is number => n !== null && n > 10);
       if (allNavs.length) return allNavs[0];
     }
     if (v !== null) return v;
@@ -3449,7 +3449,7 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
   }
 
   // Apply filters BEFORE batching (as per contract)
-  let filtered = [...catalog.values()].filter((f) => passesFilters(f, config));
+  let filtered = Array.from(catalog.values()).filter((f) => passesFilters(f, config));
   console.log(`[ filter    ] ${filtered.length} of ${catalog.size} funds pass filters`);
   // Closed funds leave the run here, before any request and before the MAX_FETCHES budget: never fetched, guarded or reported.
   const open = withoutClosedFunds(filtered, (fund) => fund.ticker, CLOSED_FUNDS);
@@ -4101,7 +4101,7 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
   }
 
   // Build index.json
-  const allFunds = [...catalog.values()]
+  const allFunds = Array.from(catalog.values())
     .filter((f) => {
       // Keep all catalog funds, but ensure we have meta for processed ones; unprocessed keep previous values
       return true;
@@ -4317,7 +4317,7 @@ export const CONTROL_NAMES = [
   ...['PERFORMANCE', 'TOTAL_RETURN'].flatMap((prefix) => ['YTD', '1Y', '3Y', '5Y', '10Y'].map((period) => `${prefix}_${period}`)),
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 const BRAND_ENV_ALIASES: Record<string, string> = { HISTORY_PAGE_SIZE: 'HISTORICAL_PAGE_SIZE' };
 
 export function resolveControls(
@@ -4389,7 +4389,7 @@ export async function main(argv: string[] = process.argv.slice(2), env: Record<s
 }
 
 
-if (import.meta.main) {
+if (require.main === module) {
   main().catch((e) => {
     console.error(e);
     process.exitCode = 1;
