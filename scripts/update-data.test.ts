@@ -1,4 +1,5 @@
 /// <reference types="bun" />
+/// <reference lib="esnext" />
 import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -116,7 +117,7 @@ afterEach(() => {
   Object.assign(process.env, realEnv);
 });
 
-const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const read = (path: string) => readFileSync(new URL(`../${path}`, pathToFileURL(__filename).href), 'utf8');
 const file = () => JSON.parse(read('scripts/update-data.config.json'));
 const noReturns = { ytd: null, yr1: null, yr3: null, yr5: null, yr10: null, sinceInception: null };
 // index rows carry the seven 52-week keys of the range-52w block, the nine swing keys of the swing block and the eight dividend keys of the dividends block and the 32 benchmark keys of the benchmark block in front of returnsBasis and performanceAsOf
