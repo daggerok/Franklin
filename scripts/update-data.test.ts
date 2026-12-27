@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import {
   ADJ_CLOSE_NOISE,
-  CLOSED_FUNDS,
+  CLOSED_FUNDS, REMOVED_FUNDS,
   CONTROL_NAMES,
   HOLDINGS_GUARD_RELAX,
   closePriceDate,
@@ -825,7 +825,7 @@ describe('pipeline', () => {
     expect(lines.filter((line) => line.startsWith('[ catalog   ]'))).toEqual(['[ catalog   ] 81 Franklin ETFs (definitive 81 seed fixture)']);
     expect(lines.findIndex((line) => line.startsWith('[ catalog   ]'))).toBeLessThan(lines.findIndex((line) => line.startsWith('[ filter    ]')));
     expect(lines.at(-2)).toMatch(/^\[ done      \] 2 funds: \d+ updated, \d+ unchanged, 0 kept, 0 skipped, 0 failed in \d+\.\ds$/);
-    expect(lines.at(-1)).toMatch(/^\[ done      \] counts: 81 funds \/ [\d,]+ holdings rows \/ [\d,]+ history rows$/);
+    expect(lines.at(-1)).toMatch(/^\[ done      \] counts: 77 funds \/ [\d,]+ holdings rows \/ [\d,]+ history rows$/);
   }), 30_000);
 
   test('a second identical run writes nothing', inTempRoot(async () => {
@@ -953,7 +953,7 @@ describe('pipeline 2', () => {
     }
     expect(runs).toEqual([['LVHD'], ['DIVI'], ['FLCH']]);
     expect(readFileSync(summary, 'utf8')).toContain('1 of 3 funds refreshed, 2 keep their published files, oldest remaining published as-of: 2026-02-10 (DIVI)');
-    expect(index().funds.length).toBe(81);
+    expect(index().funds.length).toBe(77);
   }), 30_000);
 
   test('a partial product page keeps the published official sections (zero diff); a full page lacking a field is an honest null', inTempRoot(async () => {
@@ -1203,10 +1203,21 @@ describe('pipeline 3', () => {
       const rows = index().funds;
       expect(rows).toHaveLength(JSON.parse(first['/index.json']).funds.length);
       expect(rows.find((row: any) => row.ticker === 'FLCH')).toMatchObject({ status: 'closed', closedDate: '2026-10-01', closedSource: entry.source, dataFile: './funds/FLCH/meta.json' });
-      expect(rows.filter((row: any) => row.status === 'closed').map((row: any) => row.ticker).sort()).toEqual(['FLCH', ...CLOSED_FUNDS.filter((fund) => fund !== entry).map((fund) => fund.ticker)].sort());
+      expect(rows.filter((row: any) => row.status === 'closed').map((row: any) => row.ticker).sort()).toEqual(['FLCH', ...CLOSED_FUNDS.filter((fund) => fund !== entry && !REMOVED_FUNDS.includes(fund.ticker)).map((fund) => fund.ticker)].sort());
       await run();
       expect(snapshot(feed())).toEqual(closed);
+      // on the REMOVED_FUNDS list: a run with TICKERS keeps it, a full run drops its row and files, and the next one does not bring it back
+      REMOVED_FUNDS.push('FLCH');
+      await run({ SKIP_FRANKLIN: 'false', TICKERS: 'FLRU', CONCURRENCY: '1' });
+      expect(index().funds.some((row: any) => row.ticker === 'FLCH')).toBe(true);
+      for (let i = 0; i < 2; i++) {
+        await run();
+        expect(index().funds.filter((row: any) => REMOVED_FUNDS.includes(row.ticker))).toEqual([]);
+        expect(index().funds.length).toBeGreaterThan(10);
+        expect(Object.keys(snapshot(feed())).filter((path) => path.includes('FLCH'))).toEqual([]);
+      }
     } finally {
+      if (REMOVED_FUNDS.includes('FLCH')) REMOVED_FUNDS.splice(REMOVED_FUNDS.indexOf('FLCH'), 1);
       CLOSED_FUNDS.splice(CLOSED_FUNDS.indexOf(entry), 1);
     }
   }), 60000);
@@ -1495,7 +1506,7 @@ describe('pipeline 6', () => {
     expect(snapshot(feed())).toEqual(before);
     await run({ SKIP_FRANKLIN: 'false', TICKERS: 'FLCH', CONCURRENCY: '1' });
     const tickers = index().funds.map((row: any) => row.ticker);
-    expect([tickers.length, tickers.indexOf('NOPE')]).toEqual([81, -1]);
+    expect([tickers.length, tickers.indexOf('NOPE')]).toEqual([77, -1]);
   }), 60_000);
 
   test('NEW FUNDS announces a fund on its first successful publish, a failed new fund as not published yet (Q28)', inTempRoot(async () => {
