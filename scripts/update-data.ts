@@ -645,6 +645,8 @@ export const CLOSED_FUNDS: ClosedFund[] = [
   { ticker: 'MULT', closed: '2026-10-27', source: 'https://www.sec.gov/Archives/edgar/data/1655589/000165558926001234/c497.htm' },
   { ticker: 'USFI', closed: '2026-10-27', source: 'https://www.sec.gov/Archives/edgar/data/1655589/000165558926001234/c497.htm' },
 ];
+/** Funds of CLOSED_FUNDS that leave the feed for good: no index row, no files (owner 2026-12-27). A closed fund that is not here keeps its row. */
+export const REMOVED_FUNDS: string[] = ['DVAL', 'FLRU', 'MULT', 'USFI'];
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const TRUTHY = new Set(['1', 'true', 'yes', 'y', 'on']);
 const AUM_BOUNDS = { nano: [0, 10_000_000], micro: [10_000_000, 300_000_000], small: [300_000_000, 2_000_000_000], mid: [2_000_000_000, 10_000_000_000], large: [10_000_000_000, undefined] } as const;
@@ -4112,7 +4114,7 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
   let totalHistory = 0;
   const indexFunds: JsonRecord[] = [];
 
-  for (const fund of allFunds) {
+  for (const fund of withoutRemovedFunds(allFunds, previousRows, { full: !config.tickers, removed: REMOVED_FUNDS })) {
     const ticker = fund.ticker.toUpperCase();
     const metaPath = new URL(`funds/${ticker}/meta.json`, API_ROOT);
     let meta: JsonRecord | null = null;
@@ -4281,6 +4283,7 @@ async function runUpdater(config: UpdaterConfig): Promise<void> {
   await writeJsonIfChanged(INDEX_FILE, indexData);
   await writePriceRanges(API_ROOT, indexData.funds, { rows: config.skipYahoo ? {} : rangeRows.seen, onError: (ticker, error) => outputNote(`[ ranges    ] ${ticker}: ${error instanceof Error ? error.message : String(error)}; published price ranges kept`) });
   await writeCandles(API_ROOT, indexData.funds, { rows: config.skipYahoo ? {} : candleRows.seen, onError: (ticker, error) => outputNote(`[ candles   ] ${ticker}: ${error instanceof Error ? error.message : String(error)}; published candles kept`) });
+  await deleteRemovedFunds(API_ROOT, indexData.funds, REMOVED_FUNDS); // removed-funds block
   await reportStaleNav(indexFunds); // stale-nav block: a brand whose newest NAV date stands still is a warning in the run
   // Q28: a fund is announced on its first successful publish (a catalog-only row is not published), new catalog-only rows as pending
   const newFunds = newFundsLines(newFundsReport(previousRows, indexFunds));
@@ -7882,3 +7885,35 @@ export async function reportStaleNav(rows: ReadonlyArray<StaleNavRow>, now?: Dat
   }
 }
 // </stale-nav>
+
+// <removed-funds> shared block of .claude/tools/etfs/etf-std/removed-funds.block.ts, applied by apply-block.ts: never edit it in one repo
+/**
+ * The index rows without the `removed` funds and without the `unlaunched` ones that have no data yet (such a fund appears by itself
+ * once its first data is published). A run with TICKERS keeps what is published. Both lists are proven by hand, so no cap is needed.
+ */
+export function withoutRemovedFunds<T extends object>(rows: ReadonlyArray<T>, previous: ReadonlyArray<object>, options: { full: boolean; removed: ReadonlyArray<string>; unlaunched?: ReadonlyArray<string> }): T[] {
+  const tickerOf = (row: object): string => String((row as { ticker?: unknown }).ticker);
+  const published = previous.map(tickerOf);
+  const out: string[] = [];
+  const kept = rows.filter((row) => {
+    const ticker = tickerOf(row);
+    const gone = options.removed.indexOf(ticker) >= 0 || ((options.unlaunched ?? []).indexOf(ticker) >= 0 && !(row as { dataFile?: unknown }).dataFile);
+    if (!gone || (!options.full && published.indexOf(ticker) >= 0)) return true;
+    if (published.indexOf(ticker) >= 0) out.push(ticker);
+    return false;
+  });
+  if (out.length) console.log(`REMOVED FUNDS: ${out.sort().join(', ')}`);
+  return kept;
+}
+
+/** Deletes funds/<T>/ of the removed funds that have no index row any more. */
+export async function deleteRemovedFunds(feedRoot: URL | string, rows: ReadonlyArray<object>, removed: ReadonlyArray<string>): Promise<void> {
+  const fs = await import('node:fs/promises');
+  const { pathToFileURL } = await import('node:url');
+  const root = feedRoot instanceof URL ? new URL(feedRoot.href.replace(/\/?$/, '/')) : new URL(pathToFileURL(String(feedRoot).replace(/\/?$/, '/')).href);
+  const listed = rows.map((row) => String((row as { ticker?: unknown }).ticker));
+  for (const ticker of removed) {
+    if (listed.indexOf(ticker) < 0 && /^[A-Z0-9][A-Z0-9.-]*$/.test(ticker)) await fs.rm(new URL(`funds/${ticker}/`, root), { recursive: true, force: true });
+  }
+}
+// </removed-funds>
