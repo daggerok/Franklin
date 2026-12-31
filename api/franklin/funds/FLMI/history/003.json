@@ -2,7 +2,7 @@
  "ticker": "FLMI",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2333,
+ "totalRows": 2335,
  "headers": [
   "Date",
   "Close",
@@ -2340,6 +2340,20 @@
    "Adj Close": "23.42",
    "Volume": "1575300",
    "searchIndex": "2026-12-24 23.420000076293945"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "23.46",
+   "Adj Close": "23.46",
+   "Volume": "4838900",
+   "searchIndex": "2026-12-28 23.459999084472656"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "23.52",
+   "Adj Close": "23.52",
+   "Volume": "4275000",
+   "searchIndex": "2026-12-29 23.520000457763672"
   }
  ]
 }

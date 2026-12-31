@@ -2,7 +2,7 @@
  "ticker": "FTOH",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 283,
+ "totalRows": 285,
  "headers": [
   "Date",
   "Close",
@@ -1990,6 +1990,20 @@
    "Adj Close": "7.90",
    "Volume": "67700",
    "searchIndex": "2026-12-24 7.900000095367432"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "7.93",
+   "Adj Close": "7.93",
+   "Volume": "353300",
+   "searchIndex": "2026-12-28 7.929999828338623"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "7.94",
+   "Adj Close": "7.94",
+   "Volume": "212700",
+   "searchIndex": "2026-12-29 7.940000057220459"
   }
  ]
 }

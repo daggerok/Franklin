@@ -2,7 +2,7 @@
  "ticker": "FTMH",
  "page": 1,
  "pageSize": 250,
- "totalRows": 504,
+ "totalRows": 572,
  "headers": [
   "Name",
   "Ticker",
@@ -14,336 +14,426 @@
  ],
  "rows": [
   {
-   "Name": "BOARD OF TRADE OF THE CITY OF CHICAGO, INC.",
-   "Ticker": "—",
-   "Identifier": "BBG01ZB05Y17",
-   "Weight": "-0.05913123",
-   "Market Value": "-334402.85",
-   "Shares Held": "295",
-   "Asset Category": "DIR"
-  },
-  {
-   "Name": "BLACK DESERT PUB INFRASTRUCTURE DIST UTAH",
-   "Ticker": "—",
-   "Identifier": "09204TAA9",
-   "Weight": "0.52378681",
-   "Market Value": "2962153.95",
-   "Shares Held": "2922944.4",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LOWELL COLLEGIATE CHARTER SCHOOL (MA)",
-   "Ticker": "—",
-   "Identifier": "547649AC7",
-   "Weight": "0.3856625",
-   "Market Value": "2181024.17",
-   "Shares Held": "2290000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "HAMILTON (OH), COUNTY OF",
-   "Ticker": "—",
-   "Identifier": "40727RCA4",
-   "Weight": "0.13224657",
-   "Market Value": "747889.6",
-   "Shares Held": "785000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NORTH LAS VEGAS NEV",
-   "Ticker": "—",
-   "Identifier": "66041HJE5",
-   "Weight": "0.11660196",
-   "Market Value": "659415.12",
-   "Shares Held": "650000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "TERRA LAGO CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "88104DAB7",
-   "Weight": "0.04482007",
-   "Market Value": "253469.45",
-   "Shares Held": "250000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CAPITAL TR AUTH FLA",
-   "Ticker": "—",
-   "Identifier": "14054WDC6",
-   "Weight": "0.14262677",
-   "Market Value": "806592.35",
-   "Shares Held": "825000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "GAS WORX CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "367200AB8",
-   "Weight": "0.01796758",
-   "Market Value": "101611.44",
-   "Shares Held": "100000",
-   "Asset Category": "DBT"
-  },
-  {
    "Name": "UTAH INFRASTRUCTURE AGENCY (UT)",
    "Ticker": "—",
    "Identifier": "917467DB5",
-   "Weight": "0.08260892",
-   "Market Value": "467175.42",
+   "Weight": "0.06564567",
+   "Market Value": "453133.98",
    "Shares Held": "450000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "GARDENS AT HAMMOCK BEACH CMNTY DEV DIST FLA",
+   "Name": "MARYLAND ECONOMIC DEVELOPMENT CORP (MD)",
    "Ticker": "—",
-   "Identifier": "36549DAB9",
-   "Weight": "0.05460266",
-   "Market Value": "308792.61",
-   "Shares Held": "305000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WAXAHACHIE TEX",
-   "Ticker": "—",
-   "Identifier": "94411PAK6",
-   "Weight": "0.12595878",
-   "Market Value": "712330.44",
-   "Shares Held": "726000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "ARLINGTON HIGHER EDUCATION FINANCE CORP (TX)",
-   "Ticker": "—",
-   "Identifier": "041806L73",
-   "Weight": "0.11997979",
-   "Market Value": "678517.69",
-   "Shares Held": "850000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NEW MEMPHIS ARENA PUBLIC BUILDING AUTHORITY OF MEMPHIS AND SHELBY COUNTY (TN)",
-   "Ticker": "—",
-   "Identifier": "64542UFN9",
-   "Weight": "0.21057175",
-   "Market Value": "1190839.33",
-   "Shares Held": "1450000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
-   "Ticker": "—",
-   "Identifier": "744396KH4",
-   "Weight": "0.19361619",
-   "Market Value": "1094951.13",
+   "Identifier": "57422FAF3",
+   "Weight": "0.14337354",
+   "Market Value": "989668.13",
    "Shares Held": "1250000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "NASHVILLE AND DAVIDSON COUNTY HEALTH AND EDUCATION FACILITIES BOARD OF THE METROPOLITAN GOVERNMENT (TN)",
+   "Name": "HARMONY WEST CMNTY DEV DIST FLA",
    "Ticker": "—",
-   "Identifier": "592029AB8",
-   "Weight": "0.08759996",
-   "Market Value": "495401.12",
-   "Shares Held": "490000",
+   "Identifier": "413305AP8",
+   "Weight": "0.16709823",
+   "Market Value": "1153433.1",
+   "Shares Held": "1150000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "E-470 PUBLIC HIGHWAY AUTHORITY (CO)",
+   "Name": "CALIFORNIA MUN FIN AUTH",
    "Ticker": "—",
-   "Identifier": "26822LLT9",
-   "Weight": "0.0918251",
-   "Market Value": "519295.4",
+   "Identifier": "130483NS5",
+   "Weight": "0.22524996",
+   "Market Value": "1554838.56",
+   "Shares Held": "1600000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "DETROIT (MI), CITY OF",
+   "Ticker": "—",
+   "Identifier": "251093S84",
+   "Weight": "0.68845715",
+   "Market Value": "4752230.36",
+   "Shares Held": "6024671",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CSCDA COMMUNITY IMPROVEMENT AUTHORITY (CA)",
+   "Ticker": "—",
+   "Identifier": "126292AW1",
+   "Weight": "0.51929478",
+   "Market Value": "3584549.1",
+   "Shares Held": "5500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PRINCETON TEX",
+   "Ticker": "—",
+   "Identifier": "742400EC4",
+   "Weight": "0.13515196",
+   "Market Value": "932916.8",
    "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "TEXAS TRANSPORTATION COMMISSION (TX)",
+   "Name": "ANNA (TX), CITY OF",
    "Ticker": "—",
-   "Identifier": "88283NAJ1",
-   "Weight": "0.14464348",
-   "Market Value": "817997.4",
-   "Shares Held": "1500000",
+   "Identifier": "035713BF2",
+   "Weight": "0.01830958",
+   "Market Value": "126385.97",
+   "Shares Held": "131000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "PALM GATE CMNTY DEV DIST FLA",
+   "Name": "CEDAR CROSSINGS CMNTY DEV DIST FLA",
    "Ticker": "—",
-   "Identifier": "69663TAG4",
-   "Weight": "0.11449539",
-   "Market Value": "647501.92",
-   "Shares Held": "675000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CALIFORNIA INFRASTRUCTURE ECONOMIC DEVELOPMENT BANK (CA)",
-   "Ticker": "—",
-   "Identifier": "13034A7E4",
-   "Weight": "0.01301442",
-   "Market Value": "73600",
-   "Shares Held": "115000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PORT AUTH N Y & N J",
-   "Ticker": "—",
-   "Identifier": "73358W4C5",
-   "Weight": "0.80136614",
-   "Market Value": "4531938.99",
-   "Shares Held": "4485000",
+   "Identifier": "15018WAC1",
+   "Weight": "0.04931792",
+   "Market Value": "340428.01",
+   "Shares Held": "370000",
    "Asset Category": "DBT"
   },
   {
    "Name": "PUBLIC FINANCE AUTHORITY (WI)",
    "Ticker": "—",
-   "Identifier": "744396KG6",
-   "Weight": "0.15753529",
-   "Market Value": "890904",
+   "Identifier": "74447DAG2",
+   "Weight": "0.28971422",
+   "Market Value": "1999817.6",
+   "Shares Held": "2000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PENNSYLVANIA ECONOMIC DEVELOPMENT FINANCING AUTHORITY (PA)",
+   "Ticker": "—",
+   "Identifier": "70870JKA5",
+   "Weight": "0.56932072",
+   "Market Value": "3929864.35",
+   "Shares Held": "4100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PENNSYLVANIA ECONOMIC DEVELOPMENT FINANCING AUTHORITY (PA)",
+   "Ticker": "—",
+   "Identifier": "70868YAW9",
+   "Weight": "0.13695933",
+   "Market Value": "945392.6",
    "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "SIERRA VISTA ARIZ INDL DEV AUTH",
+   "Name": "PUBLIC FIN AUTH WIS",
    "Ticker": "—",
-   "Identifier": "82652UAY8",
-   "Weight": "0.10000496",
-   "Market Value": "565554.71",
-   "Shares Held": "700000",
+   "Identifier": "74442PX67",
+   "Weight": "0.52352798",
+   "Market Value": "3613769.69",
+   "Shares Held": "3830000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "SALTLEAF CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "79575MAG5",
-   "Weight": "0.04454348",
-   "Market Value": "251905.25",
-   "Shares Held": "250000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MESQUITE TEX",
-   "Ticker": "—",
-   "Identifier": "590771BN0",
-   "Weight": "0.03112651",
-   "Market Value": "176028.72",
-   "Shares Held": "175000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LAKEWOOD RANCH STEWARDSHIP DISTRICT (FL)",
-   "Ticker": "—",
-   "Identifier": "51265KFR4",
-   "Weight": "0.01990566",
-   "Market Value": "112571.81",
-   "Shares Held": "110000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CHICAGO (IL), CITY OF",
-   "Ticker": "—",
-   "Identifier": "167486E21",
-   "Weight": "0.16883106",
-   "Market Value": "954784.6",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LOUISIANA LOCAL GOVERNMENT ENVIRONMENTAL FACILITIES AND COMMUNITY DEVELOPMENT AUTHORITY (THE) (LA)",
-   "Ticker": "—",
-   "Identifier": "54628C3B6",
-   "Weight": "0.19019974",
-   "Market Value": "1075630.19",
-   "Shares Held": "1150000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LAKE HILLS CMNTY DEV DIST FLA",
+   "Name": "LAKESIDE COMMUNITY DEVELOPMENT DISTRICT (FL)",
    "Ticker": "—",
    "Identifier": "50989QAD4",
-   "Weight": "0.15356424",
-   "Market Value": "868446.69",
+   "Weight": "0.12002808",
+   "Market Value": "828520.83",
    "Shares Held": "895000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "PUERTO RICO SALES TAX FINANCING CORP",
+   "Name": "AVE MARIA STEWARDSHIP COMMUNITY DISTRICT (FL)",
    "Ticker": "—",
-   "Identifier": "74529JQD0",
-   "Weight": "0.01748491",
-   "Market Value": "98881.8",
-   "Shares Held": "109000",
+   "Identifier": "05355ABT3",
+   "Weight": "0.38707047",
+   "Market Value": "2671840.99",
+   "Shares Held": "2790000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "MASSACHUSETTS DEVELOPMENT FINANCE AGENCY (MA)",
+   "Name": "FREDERICK (MD), COUNTY OF",
    "Ticker": "—",
-   "Identifier": "57584YN39",
-   "Weight": "0.37208356",
-   "Market Value": "2104231.66",
-   "Shares Held": "2615000",
+   "Identifier": "355697CF8",
+   "Weight": "0.06906944",
+   "Market Value": "476767.35",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CLEVELAND-CUYAHOGA COUNTY PORT AUTHORITY (OH)",
+   "Ticker": "—",
+   "Identifier": "18610PAV0",
+   "Weight": "0.07268418",
+   "Market Value": "501718.9",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CHICAGO ILL",
+   "Ticker": "—",
+   "Identifier": "167686AJ3",
+   "Weight": "0.0326146",
+   "Market Value": "225129.64",
+   "Shares Held": "228000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW YORK TRANSPORTATION DEVELOPMENT CORP (NY)",
+   "Ticker": "—",
+   "Identifier": "650116GP5",
+   "Weight": "0.33156035",
+   "Market Value": "2288669.9",
+   "Shares Held": "2200000",
    "Asset Category": "DBT"
   },
   {
    "Name": "CALIFORNIA MUNICIPAL FINANCE AUTHORITY (CA)",
    "Ticker": "—",
-   "Identifier": "130497AX8",
-   "Weight": "0.11029552",
-   "Market Value": "623750.52",
-   "Shares Held": "600000",
+   "Identifier": "130483QU7",
+   "Weight": "0.61038491",
+   "Market Value": "4213319.2",
+   "Shares Held": "4000000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "MILLSBORO (DE), TOWN OF",
+   "Name": "EAST WALLER CNTY MGMT DIST TEX",
    "Ticker": "—",
-   "Identifier": "601266AC3",
-   "Weight": "0.26420089",
-   "Market Value": "1494126.41",
-   "Shares Held": "1490000",
+   "Identifier": "275737AC8",
+   "Weight": "0.04394175",
+   "Market Value": "303317.83",
+   "Shares Held": "305000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "TWISTED OAKS POINTE CMNTY DEV DIST FLA",
+   "Name": "TAMPA (FL), CITY OF",
    "Ticker": "—",
-   "Identifier": "90184FAN5",
-   "Weight": "0.04723368",
-   "Market Value": "267119.05",
-   "Shares Held": "270000",
+   "Identifier": "875146BB7",
+   "Weight": "0.09759421",
+   "Market Value": "673666",
+   "Shares Held": "2000000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "JUSTIN TEX",
+   "Name": "WINDLER PUBLIC IMPROVEMENT AUTHORITY (CO)",
    "Ticker": "—",
-   "Identifier": "482184AS7",
-   "Weight": "0.03608375",
-   "Market Value": "204063.2",
-   "Shares Held": "200000",
+   "Identifier": "973405AD5",
+   "Weight": "0.10241182",
+   "Market Value": "706920.6",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MUSTANG RIDGE TEX",
+   "Ticker": "—",
+   "Identifier": "62822EAF2",
+   "Weight": "0.11482633",
+   "Market Value": "792614.57",
+   "Shares Held": "789000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NATIONAL FIN AUTH N H",
+   "Ticker": "—",
+   "Identifier": "63607WBR4",
+   "Weight": "0.42676521",
+   "Market Value": "2945842.89",
+   "Shares Held": "2980527.89",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WOODLANDS SECT 9 CMNTY DEV DIST",
+   "Ticker": "—",
+   "Identifier": "97968MAC1",
+   "Weight": "0.13838927",
+   "Market Value": "955263.1",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "EMERALD LAKES CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "29103YAD2",
+   "Weight": "0.1146139",
+   "Market Value": "791148.22",
+   "Shares Held": "835000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
+   "Ticker": "—",
+   "Identifier": "74442PPU3",
+   "Weight": "0.45030605",
+   "Market Value": "3108338.82",
+   "Shares Held": "3800000",
    "Asset Category": "DBT"
   },
   {
    "Name": "NEW YORK LIBERTY DEVELOPMENT CORP (NY)",
    "Ticker": "—",
    "Identifier": "649519DV4",
-   "Weight": "0.34399972",
-   "Market Value": "1945410.05",
+   "Weight": "0.2740896",
+   "Market Value": "1891965.12",
    "Shares Held": "2650000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "AQUARION WTR AUTH CONN",
+   "Name": "SOMERSET BAY CMNTY DEV DIST FLA",
    "Ticker": "—",
-   "Identifier": "03843TCJ8",
-   "Weight": "0.02268924",
-   "Market Value": "128313.7",
+   "Identifier": "83461CAG6",
+   "Weight": "0.08642727",
+   "Market Value": "596583.71",
+   "Shares Held": "635000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NORTHRIDGE CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "66668PAB4",
+   "Weight": "0.03907789",
+   "Market Value": "269743.96",
+   "Shares Held": "270000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SOUTH CAROLINA JOBS-ECONOMIC DEVELOPMENT AUTHORITY (SC)",
+   "Ticker": "—",
+   "Identifier": "837031ZK2",
+   "Weight": "0.0811031",
+   "Market Value": "559832.42",
+   "Shares Held": "585000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PLAZA AT NOAH'S ARK COMMUNITY IMPROVEMENT DISTRICT (MO)",
+   "Ticker": "—",
+   "Identifier": "72813LAM1",
+   "Weight": "0.10071699",
+   "Market Value": "695221.71",
+   "Shares Held": "725000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HICKORY CHASE COMMUNITY AUTHORITY (OH)",
+   "Ticker": "—",
+   "Identifier": "428861AD0",
+   "Weight": "0.18588551",
+   "Market Value": "1283116.58",
+   "Shares Held": "1285000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SOUTH CAROLINA JOBS-ECONOMIC DEVELOPMENT AUTHORITY (SC)",
+   "Ticker": "—",
+   "Identifier": "837031ZL0",
+   "Weight": "0.13806936",
+   "Market Value": "953054.85",
+   "Shares Held": "1100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "UTAH INFRASTRUCTURE AGENCY (UT)",
+   "Ticker": "—",
+   "Identifier": "917467DC3",
+   "Weight": "0.07103487",
+   "Market Value": "490334.2",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "DEL WEBB OAK CREEK CMNTY DEV DIST FLA",
+   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
    "Ticker": "—",
-   "Identifier": "245509AF1",
-   "Weight": "0.09872248",
-   "Market Value": "558301.93",
-   "Shares Held": "565000",
+   "Identifier": "74443DKZ3",
+   "Weight": "0.23367421",
+   "Market Value": "1612988.8",
+   "Shares Held": "2000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LAKEWOOD RANCH STEWARDSHIP DISTRICT (FL)",
+   "Ticker": "—",
+   "Identifier": "51265KBS6",
+   "Weight": "0.18321831",
+   "Market Value": "1264705.63",
+   "Shares Held": "1250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WISCONSIN HEALTH AND EDUCATIONAL FACILITIES AUTHORITY (WI)",
+   "Ticker": "—",
+   "Identifier": "97712JRZ8",
+   "Weight": "0.15825187",
+   "Market Value": "1092369.12",
+   "Shares Held": "1165000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CMFA SPECIAL FINANCE AGENCY VII (CA)",
+   "Ticker": "—",
+   "Identifier": "12574UAA2",
+   "Weight": "0.29976882",
+   "Market Value": "2069221.76",
+   "Shares Held": "3200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MARION RANCH CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "570001AC1",
+   "Weight": "0.10512654",
+   "Market Value": "725659.58",
+   "Shares Held": "745000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CUMBERLAND COUNTY MUNICIPAL AUTHORITY (PA)",
+   "Ticker": "—",
+   "Identifier": "230614PN3",
+   "Weight": "0.13456919",
+   "Market Value": "928894.1",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "COLORADO HEALTH FACILITIES AUTHORITY (CO)",
+   "Ticker": "—",
+   "Identifier": "19648FLZ5",
+   "Weight": "0.07709353",
+   "Market Value": "532155.42",
+   "Shares Held": "550000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC ENERGY AUTHORITY OF KENTUCKY (KY)",
+   "Ticker": "—",
+   "Identifier": "74440DFQ2",
+   "Weight": "0.5887782",
+   "Market Value": "4064174",
+   "Shares Held": "4000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PENNSYLVANIA ECONOMIC DEVELOPMENT FINANCING AUTHORITY (PA)",
+   "Ticker": "—",
+   "Identifier": "70869PNK9",
+   "Weight": "0.24311784",
+   "Market Value": "1678175.6",
+   "Shares Held": "2000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SOLAERIS CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "83409XAF7",
+   "Weight": "0.04555586",
+   "Market Value": "314459.58",
+   "Shares Held": "320000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LOS ANGELES CITY DEPARTMENT OF AIRPORTS (CA)",
+   "Ticker": "—",
+   "Identifier": "544446AZ0",
+   "Weight": "0.444321",
+   "Market Value": "3067025.7",
+   "Shares Held": "3000000",
    "Asset Category": "DBT"
   },
   {
@@ -356,893 +446,740 @@
    "Asset Category": "EC"
   },
   {
-   "Name": "PUTNAM INVESTMENT FUNDS",
+   "Name": "TERRA LAGO CMNTY DEV DIST FLA",
    "Ticker": "—",
-   "Identifier": "74680A869",
-   "Weight": "4.16283158",
-   "Market Value": "23541921.38",
-   "Shares Held": "23541921.38",
-   "Asset Category": "STIV"
-  },
-  {
-   "Name": "LOWRY CROSSING TEX",
-   "Ticker": "—",
-   "Identifier": "54877WAD8",
-   "Weight": "0.27149867",
-   "Market Value": "1535397.31",
-   "Shares Held": "1507000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "DISTRICT COLUMBIA",
-   "Ticker": "—",
-   "Identifier": "25483VYC2",
-   "Weight": "0.10066504",
-   "Market Value": "569287.6",
-   "Shares Held": "700000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WOODCREEK CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "97925TAG9",
-   "Weight": "0.08402052",
-   "Market Value": "475158.4",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "EA MCKINNON GROVES CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "26832JAD9",
-   "Weight": "0.11595119",
-   "Market Value": "655734.88",
-   "Shares Held": "680000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PARKSIDE TRAILS CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "70147QAD1",
-   "Weight": "0.12392496",
-   "Market Value": "700828.65",
-   "Shares Held": "725000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LAKEWOOD RANCH STEWARDSHIP DISTRICT (FL)",
-   "Ticker": "—",
-   "Identifier": "51265KBP2",
-   "Weight": "0.44085627",
-   "Market Value": "2493159.66",
-   "Shares Held": "2530000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "OHIO STATE HIGHER EDUCATIONAL FACILITY COMMISSION (OH)",
-   "Ticker": "—",
-   "Identifier": "67756DRV0",
-   "Weight": "0.11857204",
-   "Market Value": "670556.48",
-   "Shares Held": "750000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "EAST PALM DRIVE CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "27425AAG2",
-   "Weight": "0.0555232",
-   "Market Value": "313998.5",
-   "Shares Held": "320000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CALIFORNIA MUNICIPAL FINANCE AUTHORITY (CA)",
-   "Ticker": "—",
-   "Identifier": "130497AY6",
-   "Weight": "0.20293974",
-   "Market Value": "1147678.29",
-   "Shares Held": "1100000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUERTO RICO SALES TAX FINANCING CORP",
-   "Ticker": "—",
-   "Identifier": "74529JQC2",
-   "Weight": "0.00721907",
-   "Market Value": "40825.78",
-   "Shares Held": "42000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SEMINOLE COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (FL)",
-   "Ticker": "—",
-   "Identifier": "816686AL3",
-   "Weight": "0.11283834",
-   "Market Value": "638130.89",
-   "Shares Held": "830000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NEW HOPE CULTURAL EDUCATION FACILITIES FINANCE CORP (TX)",
-   "Ticker": "—",
-   "Identifier": "64542UDA9",
-   "Weight": "0.0389211",
-   "Market Value": "220109.18",
+   "Identifier": "88104DAB7",
+   "Weight": "0.03571264",
+   "Market Value": "246514.5",
    "Shares Held": "250000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "STERLING RANCH COMMUNITY AUTHORITY BOARD (CO)",
+   "Name": "ILLINOIS FINANCE AUTHORITY (IL)",
    "Ticker": "—",
-   "Identifier": "85950TAA5",
-   "Weight": "0.07739734",
-   "Market Value": "437702.58",
-   "Shares Held": "424000",
+   "Identifier": "45203KAP0",
+   "Weight": "0.7142168",
+   "Market Value": "4930042.15",
+   "Shares Held": "5500000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "MILLSBORO (DE), TOWN OF",
+   "Name": "CSCDA COMMUNITY IMPROVEMENT AUTHORITY (CA)",
    "Ticker": "—",
-   "Identifier": "601266AD1",
-   "Weight": "0.34539292",
-   "Market Value": "1953288.94",
-   "Shares Held": "1995000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BRIDLE CREEK CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "108860AD9",
-   "Weight": "0.08546646",
-   "Market Value": "483335.59",
-   "Shares Held": "475000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WISCONSIN HEALTH AND EDUCATIONAL FACILITIES AUTHORITY (WI)",
-   "Ticker": "—",
-   "Identifier": "97712JJF1",
-   "Weight": "0.27236102",
-   "Market Value": "1540274.1",
+   "Identifier": "126292AX9",
+   "Weight": "0.15368533",
+   "Market Value": "1060847.55",
    "Shares Held": "1500000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "MICHIGAN FINANCE AUTHORITY (MI)",
+   "Name": "SOLAERIS CMNTY DEV DIST FLA",
    "Ticker": "—",
-   "Identifier": "594479GQ4",
-   "Weight": "0.13886138",
-   "Market Value": "785298.1",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "GAS WORX CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "367200AD4",
-   "Weight": "0.04730265",
-   "Market Value": "267509.07",
-   "Shares Held": "265000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "GRAND RAPIDS CITY ECONOMIC DEVELOPMENT CORP (MI)",
-   "Ticker": "—",
-   "Identifier": "386246HK1",
-   "Weight": "0.17755687",
-   "Market Value": "1004131.4",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "HAM LAKE (MN), CITY OF",
-   "Ticker": "—",
-   "Identifier": "406511AC9",
-   "Weight": "0.14650505",
-   "Market Value": "828525.1",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MARICOPA COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (THE) (AZ)",
-   "Ticker": "—",
-   "Identifier": "56681NJD0",
-   "Weight": "0.67928199",
-   "Market Value": "3841520.56",
-   "Shares Held": "3700000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "KENTUCKY ECONOMIC DEVELOPMENT FINANCE AUTHORITY (KY)",
-   "Ticker": "—",
-   "Identifier": "49126PFF2",
-   "Weight": "0.3377274",
-   "Market Value": "1909938.4",
-   "Shares Held": "2000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WILLOWBROOK CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "971227AF0",
-   "Weight": "0.02635074",
-   "Market Value": "149020.47",
-   "Shares Held": "150000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SUFFOLK CITY INDUSTRIAL DEVELOPMENT AUTHORITY (VA)",
-   "Ticker": "—",
-   "Identifier": "86482NAJ4",
-   "Weight": "0.26478458",
-   "Market Value": "1497427.35",
-   "Shares Held": "1500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "METROPOLITAN DEVELOPMENT AND HOUSING AGENCY (TN)",
-   "Ticker": "—",
-   "Identifier": "591874AB8",
-   "Weight": "0.22307596",
-   "Market Value": "1261554",
-   "Shares Held": "1250000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "ANNA (TX), CITY OF",
-   "Ticker": "—",
-   "Identifier": "035713BF2",
-   "Weight": "0.02328019",
-   "Market Value": "131655.68",
-   "Shares Held": "131000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NEW JERSEY ECONOMIC DEVELOPMENT AUTHORITY (NJ)",
-   "Ticker": "—",
-   "Identifier": "64577QAF8",
-   "Weight": "0.17681682",
-   "Market Value": "999946.2",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MEDINA CNTY TEX",
-   "Ticker": "—",
-   "Identifier": "584735AQ7",
-   "Weight": "0.07570046",
-   "Market Value": "428106.28",
-   "Shares Held": "430000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PRINCETON TEX",
-   "Ticker": "—",
-   "Identifier": "742400DQ4",
-   "Weight": "0.08399954",
-   "Market Value": "475039.76",
-   "Shares Held": "475000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WASHINGTON ST HSG FIN COMMN",
-   "Ticker": "—",
-   "Identifier": "93978LGP5",
-   "Weight": "0.46321806",
-   "Market Value": "2619621.5",
-   "Shares Held": "2500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
-   "Ticker": "—",
-   "Identifier": "74442PAV7",
-   "Weight": "0.26524109",
-   "Market Value": "1500009",
-   "Shares Held": "1500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NEW JERSEY ECONOMIC DEVELOPMENT AUTHORITY (NJ)",
-   "Ticker": "—",
-   "Identifier": "64578CBW0",
-   "Weight": "0.15316524",
-   "Market Value": "866190.24",
-   "Shares Held": "865000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WEST CENT OHIO PORT AUTH",
-   "Ticker": "—",
-   "Identifier": "95184AAB1",
-   "Weight": "0.09283804",
-   "Market Value": "525023.83",
-   "Shares Held": "755000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SKYRIDGE PEGASUS INFRASTRUCTURE FING DIST UTAH",
-   "Ticker": "—",
-   "Identifier": "83089AAA5",
-   "Weight": "0.12354548",
-   "Market Value": "698682.6",
-   "Shares Held": "700000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "FLORIDA DEV FIN CORP",
-   "Ticker": "—",
-   "Identifier": "34061UHZ4",
-   "Weight": "0.3266954",
-   "Market Value": "1847549.48",
-   "Shares Held": "2250000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "DAYTON TEX",
-   "Ticker": "—",
-   "Identifier": "240094AM4",
-   "Weight": "0.11472179",
-   "Market Value": "648782.29",
-   "Shares Held": "650000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
-   "Ticker": "—",
-   "Identifier": "74442PPU3",
-   "Weight": "0.567558",
-   "Market Value": "3209691.66",
-   "Shares Held": "3800000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "ARIZONA INDL DEV AUTH",
-   "Ticker": "—",
-   "Identifier": "04052MAA8",
-   "Weight": "0.11906128",
-   "Market Value": "673323.23",
-   "Shares Held": "675000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WARM SPRINGS RESERVATION (OR)",
-   "Ticker": "—",
-   "Identifier": "934312AQ2",
-   "Weight": "0.12715375",
-   "Market Value": "719088.3",
-   "Shares Held": "700000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "DELAWARE ECONOMIC DEVELOPMENT AUTHORITY (DE)",
-   "Ticker": "—",
-   "Identifier": "246387RV8",
-   "Weight": "0.12376878",
-   "Market Value": "699945.4",
-   "Shares Held": "700000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WASHINGTON (OH), COUNTY OF",
-   "Ticker": "—",
-   "Identifier": "938154DX6",
-   "Weight": "0.13689403",
-   "Market Value": "774172.2",
-   "Shares Held": "750000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTH CAROLINA JOBS-ECONOMIC DEVELOPMENT AUTHORITY (SC)",
-   "Ticker": "—",
-   "Identifier": "83704MBT2",
-   "Weight": "0.13759682",
-   "Market Value": "778146.66",
-   "Shares Held": "900000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MASSACHUSETTS DEVELOPMENT FINANCE AGENCY (MA)",
-   "Ticker": "—",
-   "Identifier": "57584YN21",
-   "Weight": "0.11370353",
-   "Market Value": "643023.75",
-   "Shares Held": "750000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FIN AUTH WIS",
-   "Ticker": "—",
-   "Identifier": "74448FAA9",
-   "Weight": "0.43185294",
-   "Market Value": "2442243.38",
-   "Shares Held": "2375000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUERTO RICO SALES TAX FINANCING CORP",
-   "Ticker": "—",
-   "Identifier": "74529JQE8",
-   "Weight": "0.02113909",
-   "Market Value": "119547.17",
-   "Shares Held": "141000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CONNECTICUT STATE HEALTH AND EDUCATIONAL FACILITIES AUTHORITY (CT)",
-   "Ticker": "—",
-   "Identifier": "20774YJ32",
-   "Weight": "0.17209923",
-   "Market Value": "973267",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CENTERVILLE (OH), CITY OF",
-   "Ticker": "—",
-   "Identifier": "152241AZ8",
-   "Weight": "0.34017075",
-   "Market Value": "1923756.2",
-   "Shares Held": "2000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "IOWA FINANCE AUTHORITY (IA)",
-   "Ticker": "—",
-   "Identifier": "46247SFF6",
-   "Weight": "0.27291973",
-   "Market Value": "1543433.78",
-   "Shares Held": "1400000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CMFA SPECIAL FINANCE AGENCY I (CA)",
-   "Ticker": "—",
-   "Identifier": "12574TAB3",
-   "Weight": "0.46983396",
-   "Market Value": "2657036.2",
-   "Shares Held": "3500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "AMERICAN AIRLINES INC",
-   "Ticker": "—",
-   "Identifier": "650116EZ5",
-   "Weight": "0.19549307",
-   "Market Value": "1105565.38",
-   "Shares Held": "1150000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CUMBERLAND COUNTY MUNICIPAL AUTHORITY (PA)",
-   "Ticker": "—",
-   "Identifier": "230614PN3",
-   "Weight": "0.1714211",
-   "Market Value": "969432",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "POINT PHASE 1 PUB INFRASTRUCTURE DIST NO 1 UTAH",
-   "Ticker": "—",
-   "Identifier": "73058EAC1",
-   "Weight": "0.19222658",
-   "Market Value": "1087092.51",
-   "Shares Held": "1050000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WARM SPRINGS RESERVATION (OR)",
-   "Ticker": "—",
-   "Identifier": "934312AL3",
-   "Weight": "0.06639669",
-   "Market Value": "375490.94",
-   "Shares Held": "360000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WOODLAND CROSSING CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "979583AC5",
-   "Weight": "0.0208536",
-   "Market Value": "117932.64",
-   "Shares Held": "115000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MANSFIELD TEX",
-   "Ticker": "—",
-   "Identifier": "56439QAC9",
-   "Weight": "0.15424436",
-   "Market Value": "872292.95",
-   "Shares Held": "850000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MASSACHUSETTS ST DEV FIN AGY",
-   "Ticker": "—",
-   "Identifier": "57585BTD0",
-   "Weight": "0.28335798",
-   "Market Value": "1602464.85",
-   "Shares Held": "1500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BALDWIN COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (THE) (AL)",
-   "Ticker": "—",
-   "Identifier": "05786PAA1",
-   "Weight": "0.22786153",
-   "Market Value": "1288617.63",
-   "Shares Held": "1250000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LANCASTER INDUSTRIAL DEVELOPMENT AUTHORITY (PA)",
-   "Ticker": "—",
-   "Identifier": "514349CX5",
-   "Weight": "0.17638205",
-   "Market Value": "997487.46",
-   "Shares Held": "1150000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
-   "Ticker": "—",
-   "Identifier": "74448GAA7",
-   "Weight": "0.50154103",
-   "Market Value": "2836348.09",
-   "Shares Held": "2760219.31",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "TRAVIS CNTY TEX DEV AUTH",
-   "Ticker": "—",
-   "Identifier": "89441ABH9",
-   "Weight": "0.07348382",
-   "Market Value": "415570.55",
-   "Shares Held": "420000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "FEED ML CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "31434PAD7",
-   "Weight": "0.10496374",
-   "Market Value": "593597.88",
-   "Shares Held": "600000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "DENVER COLO CITY & CNTY",
-   "Ticker": "—",
-   "Identifier": "249182TF3",
-   "Weight": "1.10310578",
-   "Market Value": "6238357.01",
-   "Shares Held": "5675000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NEW JERSEY ECONOMIC DEVELOPMENT AUTHORITY (NJ)",
-   "Ticker": "—",
-   "Identifier": "64578CBU4",
-   "Weight": "0.354273",
-   "Market Value": "2003508.2",
-   "Shares Held": "2000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "FLORIDA LOC GOVT FIN COMMN",
-   "Ticker": "—",
-   "Identifier": "34077UAH3",
-   "Weight": "0.06512517",
-   "Market Value": "368300.17",
-   "Shares Held": "350000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "TRANQUILITY CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "89300NAD1",
-   "Weight": "0.10265755",
-   "Market Value": "580555.8",
-   "Shares Held": "600000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "COLUMBIA (DC), DISTRICT OF",
-   "Ticker": "—",
-   "Identifier": "25483VWC4",
-   "Weight": "0.0390916",
-   "Market Value": "221073.43",
-   "Shares Held": "250000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "KISSIMMEE PK CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "497859AA6",
-   "Weight": "0.1439861",
-   "Market Value": "814279.76",
-   "Shares Held": "800000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FIN AUTH WIS",
-   "Ticker": "—",
-   "Identifier": "74441XJJ9",
-   "Weight": "0.21473418",
-   "Market Value": "1214379",
-   "Shares Held": "1200000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "TOLOMATO COMMUNITY DEVELOPMENT DISTRICT (FL)",
-   "Ticker": "—",
-   "Identifier": "889560FB9",
-   "Weight": "0.06108612",
-   "Market Value": "345458.27",
-   "Shares Held": "360000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "FOX BRANCH RANCH CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "351322AD4",
-   "Weight": "0.08383007",
-   "Market Value": "474081.37",
-   "Shares Held": "490000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NEW YORK TRANSPORTATION DEVELOPMENT CORP (NY)",
-   "Ticker": "—",
-   "Identifier": "650116GY6",
-   "Weight": "0.80295191",
-   "Market Value": "4540906.92",
-   "Shares Held": "4400000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PRINCETON TEX",
-   "Ticker": "—",
-   "Identifier": "742400DW1",
-   "Weight": "0.07883076",
-   "Market Value": "445808.97",
-   "Shares Held": "445000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BOARD OF TRADE OF THE CITY OF CHICAGO, INC.",
-   "Ticker": "—",
-   "Identifier": "BBG01Z2DZR39",
-   "Weight": "0.10916648",
-   "Market Value": "617365.55",
-   "Shares Held": "-140",
-   "Asset Category": "DIR"
-  },
-  {
-   "Name": "JAMES CITY COUNTY ECONOMIC DEVELOPMENT AUTHORITY (VA)",
-   "Ticker": "—",
-   "Identifier": "47029WEG8",
-   "Weight": "0.19208444",
-   "Market Value": "1086288.7",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTH CAROLINA JOBS-ECONOMIC DEVELOPMENT AUTHORITY (SC)",
-   "Ticker": "—",
-   "Identifier": "83704MBV7",
-   "Weight": "0.1810652",
-   "Market Value": "1023971.93",
-   "Shares Held": "1530000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CALIFORNIA COMMUNITY HOUSING AGENCY",
-   "Ticker": "—",
-   "Identifier": "13013FAR5",
-   "Weight": "0.47804426",
-   "Market Value": "2703467.63",
-   "Shares Held": "3275000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "RIVER LANDING CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "76828JAM0",
-   "Weight": "0.0959186",
-   "Market Value": "542445.23",
-   "Shares Held": "555000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SAINT PAUL HOUSING AND REDEVELOPMENT AUTHORITY (MN)",
-   "Ticker": "—",
-   "Identifier": "852297DB3",
-   "Weight": "0.44056499",
-   "Market Value": "2491512.38",
-   "Shares Held": "2750000",
+   "Identifier": "83409XAJ9",
+   "Weight": "0.08343772",
+   "Market Value": "575947.62",
+   "Shares Held": "615000",
    "Asset Category": "DBT"
   },
   {
    "Name": "PENNSYLVANIA ECONOMIC DEVELOPMENT FINANCING AUTHORITY (PA)",
    "Ticker": "—",
    "Identifier": "70868YAY5",
-   "Weight": "0.46320639",
-   "Market Value": "2619555.5",
-   "Shares Held": "2500000",
+   "Weight": "0.80622734",
+   "Market Value": "5565165.65",
+   "Shares Held": "5500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ARLINGTON HIGHER EDUCATION FINANCE CORP (TX)",
+   "Ticker": "—",
+   "Identifier": "041807CE6",
+   "Weight": "0.31549662",
+   "Market Value": "2177786.4",
+   "Shares Held": "2400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
+   "Ticker": "—",
+   "Identifier": "74442EEH9",
+   "Weight": "0.05565807",
+   "Market Value": "384192.35",
+   "Shares Held": "455000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ST. JOHNS COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (FL)",
+   "Ticker": "—",
+   "Identifier": "79041LAQ1",
+   "Weight": "0.080083",
+   "Market Value": "552790.95",
+   "Shares Held": "750000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "FOREST LAKE (MN), CITY OF",
+   "Ticker": "—",
+   "Identifier": "345856AU2",
+   "Weight": "0.08609127",
+   "Market Value": "594264.35",
+   "Shares Held": "615000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
+   "Ticker": "—",
+   "Identifier": "74442PZR9",
+   "Weight": "0.01459233",
+   "Market Value": "100726.81",
+   "Shares Held": "95000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "COLORADO HEALTH FACILITIES AUTHORITY (CO)",
+   "Ticker": "—",
+   "Identifier": "19648FRW6",
+   "Weight": "0.19540295",
+   "Market Value": "1348812.81",
+   "Shares Held": "1700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PHILADELPHIA AUTHORITY FOR INDUSTRIAL DEVELOPMENT (PA)",
+   "Ticker": "—",
+   "Identifier": "71781XGT4",
+   "Weight": "0.04021555",
+   "Market Value": "277596.86",
+   "Shares Held": "1387984.295",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PRINCETON TEX",
+   "Ticker": "—",
+   "Identifier": "742400DW1",
+   "Weight": "0.06033196",
+   "Market Value": "416454.94",
+   "Shares Held": "445000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "IOWA FIN AUTH",
+   "Ticker": "—",
+   "Identifier": "46247SFV1",
+   "Weight": "0.44409219",
+   "Market Value": "3065446.3",
+   "Shares Held": "3500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "GARDENS AT HAMMOCK BEACH CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "36549DAB9",
+   "Weight": "0.0435682",
+   "Market Value": "300739.3",
+   "Shares Held": "305000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "OHIO STATE HIGHER EDUCATIONAL FACILITY COMMISSION (OH)",
+   "Ticker": "—",
+   "Identifier": "67756DE36",
+   "Weight": "0.41696599",
+   "Market Value": "2878201.59",
+   "Shares Held": "3300000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SOUTH CAROLINA JOBS-ECONOMIC DEVELOPMENT AUTHORITY (SC)",
+   "Ticker": "—",
+   "Identifier": "837032CB5",
+   "Weight": "1.49107258",
+   "Market Value": "10292463.99",
+   "Shares Held": "10000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MINNESOTA HIGHER EDUCATION FACILITIES AUTHORITY (MN)",
+   "Ticker": "—",
+   "Identifier": "60416H2R4",
+   "Weight": "0.09610906",
+   "Market Value": "663414.4",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SAN MARCOS TEX",
+   "Ticker": "—",
+   "Identifier": "798801AQ9",
+   "Weight": "0.18978472",
+   "Market Value": "1310031.71",
+   "Shares Held": "1300000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ATLANTA DEVELOPMENT AUTHORITY (THE) (GA)",
+   "Ticker": "—",
+   "Identifier": "04777LDW3",
+   "Weight": "0.0142172",
+   "Market Value": "98137.43",
+   "Shares Held": "100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SOUTH CAROLINA JOBS-ECONOMIC DEVELOPMENT AUTHORITY (SC)",
+   "Ticker": "—",
+   "Identifier": "83704MBT2",
+   "Weight": "0.11151665",
+   "Market Value": "769768.74",
+   "Shares Held": "900000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PILOT POINT TEX",
+   "Ticker": "—",
+   "Identifier": "721614BE4",
+   "Weight": "0.02616524",
+   "Market Value": "180611.44",
+   "Shares Held": "180000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CAPITAL TRUST AGENCY (FL)",
+   "Ticker": "—",
+   "Identifier": "14054CDF3",
+   "Weight": "0.12467831",
+   "Market Value": "860620.1",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CALIFORNIA COMMUNITY CHOICE FINANCING AUTHORITY (CA)",
+   "Ticker": "—",
+   "Identifier": "13013JDB9",
+   "Weight": "2.67933125",
+   "Market Value": "18494686.84",
+   "Shares Held": "17950000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "OHIO STATE HIGHER EDUCATIONAL FACILITY COMMISSION (OH)",
+   "Ticker": "—",
+   "Identifier": "67756DJ98",
+   "Weight": "0.20454242",
+   "Market Value": "1411900.09",
+   "Shares Held": "1475000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ARLINGTON HIGHER EDUCATION FINANCE CORP (TX)",
+   "Ticker": "—",
+   "Identifier": "041807JW9",
+   "Weight": "0.13145211",
+   "Market Value": "907377.79",
+   "Shares Held": "1100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WOODLAND PRESV CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "97966AAC9",
+   "Weight": "0.06755628",
+   "Market Value": "466322.45",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "METROPOLITAN GOVT NASHVILLE & DAVIDSON CNTY TENN HEALTH & EDL FACS BRD",
+   "Ticker": "—",
+   "Identifier": "592029AR3",
+   "Weight": "0.10573501",
+   "Market Value": "729859.7",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NORTHRIDGE CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "66668PAC2",
+   "Weight": "0.03724009",
+   "Market Value": "257058.11",
+   "Shares Held": "265000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ST. JOHNS COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (FL)",
+   "Ticker": "—",
+   "Identifier": "79041LAM0",
+   "Weight": "0.05391041",
+   "Market Value": "372128.72",
+   "Shares Held": "400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MARICOPA COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (THE) (AZ)",
+   "Ticker": "—",
+   "Identifier": "56681NJD0",
+   "Weight": "0.55063612",
+   "Market Value": "3800889.75",
+   "Shares Held": "3700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MEDINA CNTY TEX",
+   "Ticker": "—",
+   "Identifier": "584735AQ7",
+   "Weight": "0.05971915",
+   "Market Value": "412224.88",
+   "Shares Held": "430000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CHICAGO (IL), CITY OF",
+   "Ticker": "—",
+   "Identifier": "167486E21",
+   "Weight": "0.13150186",
+   "Market Value": "907721.2",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MATAGORDA COUNTY NAVIGATION DISTRICT N.1 (TX)",
+   "Ticker": "—",
+   "Identifier": "576528CY7",
+   "Weight": "0.45002962",
+   "Market Value": "3106430.7",
+   "Shares Held": "3000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SOUTHEAST ENERGY AUTHORITY (AL)",
+   "Ticker": "—",
+   "Identifier": "84136HBT9",
+   "Weight": "0.18391862",
+   "Market Value": "1269539.63",
+   "Shares Held": "1250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WEST CENT OHIO PORT AUTH",
+   "Ticker": "—",
+   "Identifier": "95184AAB1",
+   "Weight": "0.07383029",
+   "Market Value": "509630.21",
+   "Shares Held": "755000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "COLUMBIA (DC), DISTRICT OF",
+   "Ticker": "—",
+   "Identifier": "25483VXR0",
+   "Weight": "0.06156013",
+   "Market Value": "424932.65",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NY NYCGEN 5.5 05/01/2050",
+   "Ticker": "—",
+   "Identifier": "64972JWL8",
+   "Weight": "1.88083311",
+   "Market Value": "12982873.75",
+   "Shares Held": "12500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "FRANKLIN COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (PA)",
+   "Ticker": "—",
+   "Identifier": "353273BX2",
+   "Weight": "0.08817216",
+   "Market Value": "608628.15",
+   "Shares Held": "665000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PENNSYLVANIA HIGHER EDUCATIONAL FACILITIES AUTHORITY (PA)",
+   "Ticker": "—",
+   "Identifier": "709181BZ3",
+   "Weight": "0.14386714",
+   "Market Value": "993075.3",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MESQUITE TEX",
+   "Ticker": "—",
+   "Identifier": "590771BN0",
+   "Weight": "0.0243544",
+   "Market Value": "168111.76",
+   "Shares Held": "175000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "GUNTER TEX",
+   "Ticker": "—",
+   "Identifier": "40314PAR2",
+   "Weight": "0.06594679",
+   "Market Value": "455212.55",
+   "Shares Held": "475000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PRINCETON TEX",
+   "Ticker": "—",
+   "Identifier": "742400DH4",
+   "Weight": "0.0727794",
+   "Market Value": "502376.2",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUERTO RICO SALES TAX FINANCING CORP",
+   "Ticker": "—",
+   "Identifier": "74529JPU3",
+   "Weight": "0.0168045",
+   "Market Value": "115996.84",
+   "Shares Held": "116000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "RIVER LANDING CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "76828JAM0",
+   "Weight": "0.07495929",
+   "Market Value": "517423.34",
+   "Shares Held": "555000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PROVIDENCE VLG TEX",
+   "Ticker": "—",
+   "Identifier": "743816AG5",
+   "Weight": "0.12351131",
+   "Market Value": "852564.62",
+   "Shares Held": "910000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
+   "Ticker": "—",
+   "Identifier": "74448UAB4",
+   "Weight": "0.43121374",
+   "Market Value": "2976549.9",
+   "Shares Held": "3000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "COLUMBIA (DC), DISTRICT OF",
+   "Ticker": "—",
+   "Identifier": "25483VWC4",
+   "Weight": "0.03089088",
+   "Market Value": "213231.23",
+   "Shares Held": "250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUERTO RICO SALES TAX FINANCING CORP",
+   "Ticker": "—",
+   "Identifier": "74529JPV1",
+   "Weight": "0.00819768",
+   "Market Value": "56586.32",
+   "Shares Held": "59000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SKYRIDGE PEGASUS INFRASTRUCTURE FING DIST UTAH",
+   "Ticker": "—",
+   "Identifier": "83089AAA5",
+   "Weight": "0.09746042",
+   "Market Value": "672742.49",
+   "Shares Held": "700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
+   "Ticker": "—",
+   "Identifier": "74448UAC2",
+   "Weight": "0.32782135",
+   "Market Value": "2262860.65",
+   "Shares Held": "2125000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC FIN AUTH WIS",
+   "Ticker": "—",
+   "Identifier": "74442EEG1",
+   "Weight": "0.132852",
+   "Market Value": "917040.8",
+   "Shares Held": "1040000",
    "Asset Category": "DBT"
   },
   {
    "Name": "MASSACHUSETTS DEVELOPMENT FINANCE AGENCY (MA)",
    "Ticker": "—",
    "Identifier": "57585AAB6",
-   "Weight": "0.0000036",
+   "Weight": "0.00000295",
    "Market Value": "20.35",
    "Shares Held": "2035000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "MARICOPA COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (THE) (AZ)",
+   "Name": "GUNTER TEX",
    "Ticker": "—",
-   "Identifier": "56681NAN7",
-   "Weight": "0.26529758",
-   "Market Value": "1500328.5",
-   "Shares Held": "1500000",
+   "Identifier": "40314PAS0",
+   "Weight": "0.10306906",
+   "Market Value": "711457.35",
+   "Shares Held": "750000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "MEDINA CNTY TEX",
+   "Name": "WILKES-BARRE FINANCE AUTHORITY (PA)",
    "Ticker": "—",
-   "Identifier": "584735AN4",
-   "Weight": "0.23056935",
-   "Market Value": "1303931.09",
-   "Shares Held": "1371000",
+   "Identifier": "968254CB6",
+   "Weight": "0.13390228",
+   "Market Value": "924290.61",
+   "Shares Held": "1165000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "PILOT POINT TEX",
+   "Name": "KISSIMMEE PK CMNTY DEV DIST FLA",
    "Ticker": "—",
-   "Identifier": "721614BM6",
-   "Weight": "0.04457826",
-   "Market Value": "252101.93",
-   "Shares Held": "255000",
+   "Identifier": "497859AA6",
+   "Weight": "0.11467041",
+   "Market Value": "791538.32",
+   "Shares Held": "800000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MILLSBORO (DE), TOWN OF",
+   "Ticker": "—",
+   "Identifier": "601266AC3",
+   "Weight": "0.2157002",
+   "Market Value": "1488919.15",
+   "Shares Held": "1490000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ARANSAS PASS TEX",
+   "Ticker": "—",
+   "Identifier": "038636AB2",
+   "Weight": "0.0252903",
+   "Market Value": "174572.01",
+   "Shares Held": "185000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SOUTH CAROLINA JOBS-ECONOMIC DEVELOPMENT AUTHORITY (SC)",
+   "Ticker": "—",
+   "Identifier": "83704MAL0",
+   "Weight": "0.26890125",
+   "Market Value": "1856151.4",
+   "Shares Held": "2000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PARKSIDE TRAILS CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "70147QAD1",
+   "Weight": "0.09892484",
+   "Market Value": "682850.97",
+   "Shares Held": "725000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LAKEWOOD RANCH STEWARDSHIP DISTRICT (FL)",
+   "Ticker": "—",
+   "Identifier": "51265KEN4",
+   "Weight": "0.05752712",
+   "Market Value": "397093.9",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MINNESOTA MUNICIPAL GAS AGENCY (MN)",
+   "Ticker": "—",
+   "Identifier": "60406XAJ0",
+   "Weight": "0.36787348",
+   "Market Value": "2539329.5",
+   "Shares Held": "2500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "TERRA LAGO CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "88104DAG6",
+   "Weight": "0.09731044",
+   "Market Value": "671707.21",
+   "Shares Held": "725000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HIGHLAND TRAILS CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "430813AG0",
+   "Weight": "0.02228403",
+   "Market Value": "153820.52",
+   "Shares Held": "165000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "VISTA COMMUNITY DEVELOPMENT DISTRICT (CA)",
+   "Ticker": "—",
+   "Identifier": "92853QAD9",
+   "Weight": "0.02470038",
+   "Market Value": "170499.96",
+   "Shares Held": "175000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
+   "Ticker": "—",
+   "Identifier": "74442EEF3",
+   "Weight": "0.05651936",
+   "Market Value": "390137.59",
+   "Shares Held": "410000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BOARD OF TRADE OF THE CITY OF CHICAGO, INC.",
+   "Ticker": "—",
+   "Identifier": "BBG0210FTLH5",
+   "Weight": "0.04591381",
+   "Market Value": "316930.41",
+   "Shares Held": "-141",
+   "Asset Category": "DIR"
+  },
+  {
+   "Name": "ARLINGTON HIGHER EDUCATION FINANCE CORP (TX)",
+   "Ticker": "—",
+   "Identifier": "041807JV1",
+   "Weight": "0.12787447",
+   "Market Value": "882682.29",
+   "Shares Held": "1050000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "TARRANT COUNTY CULTURAL EDUCATION FACILITIES FINANCE CORP (TX)",
+   "Ticker": "—",
+   "Identifier": "87638RKB2",
+   "Weight": "0.23495411",
+   "Market Value": "1621823.63",
+   "Shares Held": "1620000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "DISTRICT COLUMBIA",
+   "Ticker": "—",
+   "Identifier": "25483VYC2",
+   "Weight": "0.07786086",
+   "Market Value": "537452.09",
+   "Shares Held": "700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CSCDA COMMUNITY IMPROVEMENT AUTHORITY (CA)",
+   "Ticker": "—",
+   "Identifier": "126292BB6",
+   "Weight": "0.26243",
+   "Market Value": "1811482.12",
+   "Shares Held": "2800000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NASHVILLE AND DAVIDSON COUNTY HEALTH AND EDUCATION FACILITIES BOARD OF THE METROPOLITAN GOVERNMENT (TN)",
+   "Ticker": "—",
+   "Identifier": "592041YV3",
+   "Weight": "0.32778272",
+   "Market Value": "2262594",
+   "Shares Held": "3000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ARKANSAS DEVELOPMENT FINANCE AUTHORITY (AR)",
+   "Ticker": "—",
+   "Identifier": "04108WCK6",
+   "Weight": "0.14885739",
+   "Market Value": "1027521.6",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PBR CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "69317QAA3",
+   "Weight": "0.13117124",
+   "Market Value": "905439",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "KENTUCKY ECONOMIC DEVELOPMENT FINANCE AUTHORITY (KY)",
+   "Ticker": "—",
+   "Identifier": "49126PFF2",
+   "Weight": "0.27494643",
+   "Market Value": "1897879.6",
+   "Shares Held": "2000000",
    "Asset Category": "DBT"
   },
   {
    "Name": "VENICE FLA",
    "Ticker": "—",
    "Identifier": "922687AE8",
-   "Weight": "0.10953393",
-   "Market Value": "619443.56",
+   "Weight": "0.08648692",
+   "Market Value": "596995.44",
    "Shares Held": "625000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BEAUMONT CITY HOUSING AUTHORITY (TX)",
-   "Ticker": "—",
-   "Identifier": "07451AAA4",
-   "Weight": "0.23267008",
-   "Market Value": "1315811.26",
-   "Shares Held": "1340000",
    "Asset Category": "DBT"
   },
   {
    "Name": "CHICAGO CITY BOARD OF EDUCATION (IL)",
    "Ticker": "—",
-   "Identifier": "167505ZF6",
-   "Weight": "0.66571659",
-   "Market Value": "3764804.61",
-   "Shares Held": "3725000",
+   "Identifier": "167505ZM1",
+   "Weight": "0.62240523",
+   "Market Value": "4296292.17",
+   "Shares Held": "4650000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "TOLOMATO COMMUNITY DEVELOPMENT DISTRICT (FL)",
+   "Name": "COLUMBIA (DC), DISTRICT OF",
    "Ticker": "—",
-   "Identifier": "889560FA1",
-   "Weight": "0.15077541",
-   "Market Value": "852675.12",
-   "Shares Held": "880000",
+   "Identifier": "25483VSG0",
+   "Weight": "0.41213143",
+   "Market Value": "2844829.96",
+   "Shares Held": "3170000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "FLORIDA DEVELOPMENT FINANCE CORP (FL)",
+   "Name": "OHIO AIR QUALITY DEVELOPMENT AUTHORITY (OH)",
    "Ticker": "—",
-   "Identifier": "34061QBU0",
-   "Weight": "0.56678596",
-   "Market Value": "3205325.55",
-   "Shares Held": "3500000",
+   "Identifier": "67754AAD6",
+   "Weight": "0.24098757",
+   "Market Value": "1663470.91",
+   "Shares Held": "1700000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "LAKEWOOD RANCH STEWARDSHIP DISTRICT (FL)",
+   "Name": "DC METAPT 4 10/01/2053",
    "Ticker": "—",
-   "Identifier": "51265KBS6",
-   "Weight": "0.22354022",
-   "Market Value": "1264179.5",
-   "Shares Held": "1250000",
+   "Identifier": "592643DJ6",
+   "Weight": "0.22646548",
+   "Market Value": "1563228.94",
+   "Shares Held": "1935000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "JAMES CITY COUNTY ECONOMIC DEVELOPMENT AUTHORITY (VA)",
+   "Name": "CALIFORNIA INFRASTRUCTURE ECONOMIC DEVELOPMENT BANK (CA)",
    "Ticker": "—",
-   "Identifier": "47029WED5",
-   "Weight": "0.32290821",
-   "Market Value": "1826131.95",
-   "Shares Held": "2250000",
+   "Identifier": "13034A7E4",
+   "Weight": "0.01099566",
+   "Market Value": "75900",
+   "Shares Held": "115000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "LAKE FLORES CMNTY DEV DIST FLA",
+   "Name": "ARIZONA INDUSTRIAL DEVELOPMENT AUTHORITY (THE) (AZ)",
    "Ticker": "—",
-   "Identifier": "509682AD2",
-   "Weight": "0.21202146",
-   "Market Value": "1199037.84",
-   "Shares Held": "1200000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MCLENDON-CHISHOLM TEX",
-   "Ticker": "—",
-   "Identifier": "582153BK7",
-   "Weight": "0.11675824",
-   "Market Value": "660298.97",
-   "Shares Held": "675000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "COLORADO HEALTH FACILITIES AUTHORITY (CO)",
-   "Ticker": "—",
-   "Identifier": "19648FLZ5",
-   "Weight": "0.09571762",
-   "Market Value": "541308.63",
-   "Shares Held": "550000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "RIVERWALK CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "76951PAL7",
-   "Weight": "0.07807762",
-   "Market Value": "441549.72",
-   "Shares Held": "450000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "AQUARION WTR AUTH CONN",
-   "Ticker": "—",
-   "Identifier": "03843TCH2",
-   "Weight": "0.02354762",
-   "Market Value": "133168.05",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "DEKALB COUNTY DEVELOPMENT AUTHORITY (GA)",
-   "Ticker": "—",
-   "Identifier": "240463KE8",
-   "Weight": "0.12638242",
-   "Market Value": "714726.24",
-   "Shares Held": "800000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LOUISIANA PUBLIC FACILITIES AUTHORITY (LA)",
-   "Ticker": "—",
-   "Identifier": "546399SZ0",
-   "Weight": "0.2002638",
-   "Market Value": "1132545.15",
-   "Shares Held": "1100000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
-   "Ticker": "—",
-   "Identifier": "74447DAG2",
-   "Weight": "0.35935619",
-   "Market Value": "2032255",
+   "Identifier": "04052BQV9",
+   "Weight": "0.22206091",
+   "Market Value": "1532825.4",
    "Shares Held": "2000000",
    "Asset Category": "DBT"
   },
@@ -1250,35 +1187,557 @@
    "Name": "VERANO 4 CMNTY DEV DIST FLA",
    "Ticker": "—",
    "Identifier": "92337SAF6",
-   "Weight": "0.06734239",
-   "Market Value": "380839.16",
+   "Weight": "0.05413584",
+   "Market Value": "373684.8",
    "Shares Held": "375000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "WINDSOR CAY CMNTY DEV DIST FLA",
+   "Name": "CONNECTICUT STATE HEALTH AND EDUCATIONAL FACILITIES AUTHORITY (CT)",
    "Ticker": "—",
-   "Identifier": "97352AAG2",
-   "Weight": "0.08874273",
-   "Market Value": "501863.75",
-   "Shares Held": "520000",
+   "Identifier": "20774YJ32",
+   "Weight": "0.13461111",
+   "Market Value": "929183.5",
+   "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "OHIO STATE HIGHER EDUCATIONAL FACILITY COMMISSION (OH)",
+   "Name": "LOWRY CROSSING TEX",
    "Ticker": "—",
-   "Identifier": "67756DRW8",
-   "Weight": "0.28631339",
-   "Market Value": "1619178.48",
-   "Shares Held": "1800000",
+   "Identifier": "54877WAD8",
+   "Weight": "0.2163323",
+   "Market Value": "1493282.38",
+   "Shares Held": "1507000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LEE COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (FL)",
+   "Ticker": "—",
+   "Identifier": "52349EEV8",
+   "Weight": "0.06603699",
+   "Market Value": "455835.2",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "JAMES CITY COUNTY ECONOMIC DEVELOPMENT AUTHORITY (VA)",
+   "Ticker": "—",
+   "Identifier": "47029WED5",
+   "Weight": "0.25030782",
+   "Market Value": "1727806.05",
+   "Shares Held": "2250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "FL ORAMED 4 10/01/2052",
+   "Ticker": "—",
+   "Identifier": "68450LGQ2",
+   "Weight": "0.91302908",
+   "Market Value": "6302388.69",
+   "Shares Held": "7735000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WATERSET SOUTH CMNTY DEV DISTICT FLA",
+   "Ticker": "—",
+   "Identifier": "94186HAL5",
+   "Weight": "0.06448052",
+   "Market Value": "445091.3",
+   "Shares Held": "465000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CAPITAL TR AUTH FLA",
+   "Ticker": "—",
+   "Identifier": "14054WCH6",
+   "Weight": "0.24494262",
+   "Market Value": "1690771.52",
+   "Shares Held": "1720000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "IOWA FINANCE AUTHORITY (IA)",
+   "Ticker": "—",
+   "Identifier": "46247CER6",
+   "Weight": "0.19218068",
+   "Market Value": "1326570.42",
+   "Shares Held": "1400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WASHINGTON STATE HOUSING FINANCE COMMISSION (WA)",
+   "Ticker": "—",
+   "Identifier": "93978LGF7",
+   "Weight": "0.27294601",
+   "Market Value": "1884071.25",
+   "Shares Held": "2235000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NORTH LAS VEGAS NEV",
+   "Ticker": "—",
+   "Identifier": "66041HHM9",
+   "Weight": "0.09336613",
+   "Market Value": "644480.75",
+   "Shares Held": "625000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WOODLAND CROSSING CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "979583AD3",
+   "Weight": "0.03395028",
+   "Market Value": "234349.42",
+   "Shares Held": "240000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BOARD OF TRADE OF THE CITY OF CHICAGO, INC.",
+   "Ticker": "—",
+   "Identifier": "BBG02188HT52",
+   "Weight": "-0.05822106",
+   "Market Value": "-401884",
+   "Shares Held": "280",
+   "Asset Category": "DIR"
+  },
+  {
+   "Name": "BRIGHTSHORE CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "10948FAD2",
+   "Weight": "0.0446705",
+   "Market Value": "308348.17",
+   "Shares Held": "335000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CHICAGO CITY BOARD OF EDUCATION (IL)",
+   "Ticker": "—",
+   "Identifier": "167505A63",
+   "Weight": "0.14456102",
+   "Market Value": "997865",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MATCHING FUND SPECIAL PURPOSE SECURITIZATION CORP",
+   "Ticker": "—",
+   "Identifier": "57665NAG0",
+   "Weight": "0.1086548",
+   "Market Value": "750014.18",
+   "Shares Held": "750000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NORTH LAS VEGAS (NV), CITY OF",
+   "Ticker": "—",
+   "Identifier": "66041HGX6",
+   "Weight": "0.0871255",
+   "Market Value": "601403.4",
+   "Shares Held": "615000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HUNT CLUB GROVE CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "445583AF4",
+   "Weight": "0.04247288",
+   "Market Value": "293178.59",
+   "Shares Held": "310000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "FIRETHORN CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "31832AAD8",
+   "Weight": "0.07386162",
+   "Market Value": "509846.48",
+   "Shares Held": "550000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BENTON HILLS CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "083150AC6",
+   "Weight": "0.08745512",
+   "Market Value": "603678.65",
+   "Shares Held": "655000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LANCASTER (SC), COUNTY OF",
+   "Ticker": "—",
+   "Identifier": "514088BN2",
+   "Weight": "0.0435415",
+   "Market Value": "300555",
+   "Shares Held": "300000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PRINCETON TEX",
+   "Ticker": "—",
+   "Identifier": "742400DQ4",
+   "Weight": "0.06564779",
+   "Market Value": "453148.62",
+   "Shares Held": "475000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CMFA SPECIAL FINANCE AGENCY I (CA)",
+   "Ticker": "—",
+   "Identifier": "12574TAB3",
+   "Weight": "0.36712345",
+   "Market Value": "2534152.25",
+   "Shares Held": "3500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MISSOURI STATE HEALTH AND EDUCATIONAL FACILITIES AUTHORITY (MO)",
+   "Ticker": "—",
+   "Identifier": "60636AWD1",
+   "Weight": "0.49883537",
+   "Market Value": "3443323.36",
+   "Shares Held": "3965000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MASSACHUSETTS DEVELOPMENT FINANCE AGENCY (MA)",
+   "Ticker": "—",
+   "Identifier": "57583U6Q6",
+   "Weight": "0.08117063",
+   "Market Value": "560298.53",
+   "Shares Held": "675000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BUILD NYC RESOURCE CORP N Y",
+   "Ticker": "—",
+   "Identifier": "12008EYS9",
+   "Weight": "0.12366897",
+   "Market Value": "853652.88",
+   "Shares Held": "850000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "METROPOLITAN GOVERNMENT OF NASHVILLE & DAVIDSON COUNTY (TN)",
+   "Ticker": "—",
+   "Identifier": "592029AE2",
+   "Weight": "0.37495276",
+   "Market Value": "2588195.77",
+   "Shares Held": "2900000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WASHINGTON (OH), COUNTY OF",
+   "Ticker": "—",
+   "Identifier": "938154DX6",
+   "Weight": "0.11028308",
+   "Market Value": "761253.75",
+   "Shares Held": "750000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CRANDALL TEX",
+   "Ticker": "—",
+   "Identifier": "224384AS6",
+   "Weight": "0.12590369",
+   "Market Value": "869078.55",
+   "Shares Held": "920000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NORTHLAKE STEWARDSHIP DIST FLA",
+   "Ticker": "—",
+   "Identifier": "66649EAL1",
+   "Weight": "0.08791495",
+   "Market Value": "606852.72",
+   "Shares Held": "655000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LEHIGH CNTY PA INDL DEV AUTH",
+   "Ticker": "—",
+   "Identifier": "52481MAC4",
+   "Weight": "0.25361548",
+   "Market Value": "1750637.94",
+   "Shares Held": "2385000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WASHINGTON STATE HOUSING FINANCE COMMISSION (WA)",
+   "Ticker": "—",
+   "Identifier": "93978LJR8",
+   "Weight": "0.09163003",
+   "Market Value": "632496.88",
+   "Shares Held": "625000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PEACE CREEK VLG CMMTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "70459CAE2",
+   "Weight": "0.10033349",
+   "Market Value": "692574.47",
+   "Shares Held": "710000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "RAINDANCE METROPOLITAN DISTRICT N.1 (CO)",
+   "Ticker": "—",
+   "Identifier": "75087GAB8",
+   "Weight": "0.18466773",
+   "Market Value": "1274710.53",
+   "Shares Held": "1375000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "STC MET DIST NO 2 COLO",
+   "Ticker": "—",
+   "Identifier": "85780TBD4",
+   "Weight": "0.15508349",
+   "Market Value": "1070498.66",
+   "Shares Held": "1100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BALDWIN COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (THE) (AL)",
+   "Ticker": "—",
+   "Identifier": "05786PAA1",
+   "Weight": "0.18303424",
+   "Market Value": "1263435",
+   "Shares Held": "1250000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CAYMAS CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "14976TAF4",
+   "Weight": "0.04019679",
+   "Market Value": "277467.36",
+   "Shares Held": "300000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "TRANQUILITY CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "89300NAD1",
+   "Weight": "0.05354646",
+   "Market Value": "369616.52",
+   "Shares Held": "400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "UTAH INFRASTRUCTURE AGENCY (UT)",
+   "Ticker": "—",
+   "Identifier": "917467CZ3",
+   "Weight": "0.05358734",
+   "Market Value": "369898.64",
+   "Shares Held": "355000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WESTMINSTER (MD), CITY OF",
+   "Ticker": "—",
+   "Identifier": "960735AQ1",
+   "Weight": "0.09203239",
+   "Market Value": "635274.26",
+   "Shares Held": "635000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NORTHLAKE STEWARDSHIP DIST FLA",
+   "Ticker": "—",
+   "Identifier": "66649EAB3",
+   "Weight": "0.01829873",
+   "Market Value": "126311.1",
+   "Shares Held": "125000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "GRAND OAKS COMMUNITY DEVELOPMENT DISTRICT (FL)",
+   "Ticker": "—",
+   "Identifier": "430430AC2",
+   "Weight": "0.05303135",
+   "Market Value": "366060.84",
+   "Shares Held": "380000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PALM BEACH (FL), COUNTY OF",
+   "Ticker": "—",
+   "Identifier": "696547GJ1",
+   "Weight": "0.07099379",
+   "Market Value": "490050.6",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CURIOSITY CREEK CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "23128SAG2",
+   "Weight": "0.03925217",
+   "Market Value": "270946.97",
+   "Shares Held": "290000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "STUART CROSSING CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "86368SAB9",
+   "Weight": "0.03959127",
+   "Market Value": "273287.67",
+   "Shares Held": "280000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BEAUMONT CITY HOUSING AUTHORITY (TX)",
+   "Ticker": "—",
+   "Identifier": "07451AAA4",
+   "Weight": "0.18085341",
+   "Market Value": "1248381.39",
+   "Shares Held": "1340000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NATIONAL FIN AUTH N H",
+   "Ticker": "—",
+   "Identifier": "63607EAD6",
+   "Weight": "0.20662935",
+   "Market Value": "1426305.6",
+   "Shares Held": "1500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LOUISIANA LOCAL GOVERNMENT ENVIRONMENTAL FACILITIES AND COMMUNITY DEVELOPMENT AUTHORITY (THE) (LA)",
+   "Ticker": "—",
+   "Identifier": "54628C3B6",
+   "Weight": "0.14510186",
+   "Market Value": "1001598.25",
+   "Shares Held": "1150000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "AQUARION WTR AUTH CONN",
+   "Ticker": "—",
+   "Identifier": "03843TCG4",
+   "Weight": "0.01999612",
+   "Market Value": "138027.7",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LANDINGS CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "51502AAC7",
+   "Weight": "0.11696807",
+   "Market Value": "807398.43",
+   "Shares Held": "850000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NATIONAL FIN AUTH N H",
+   "Ticker": "—",
+   "Identifier": "63607YAL4",
+   "Weight": "0.18660833",
+   "Market Value": "1288106",
+   "Shares Held": "1475000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HAM LAKE (MN), CITY OF",
+   "Ticker": "—",
+   "Identifier": "406511AC9",
+   "Weight": "0.11530012",
+   "Market Value": "795885",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HARDEEVILLE S C ASSMT",
+   "Ticker": "—",
+   "Identifier": "411716AH6",
+   "Weight": "0.07345098",
+   "Market Value": "507011.95",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LOUISIANA PUBLIC FACILITIES AUTHORITY (LA)",
+   "Ticker": "—",
+   "Identifier": "546399SZ0",
+   "Weight": "0.44978373",
+   "Market Value": "3104733.39",
+   "Shares Held": "3100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MONONGALIA CNTY W VA",
+   "Ticker": "—",
+   "Identifier": "61022DAD9",
+   "Weight": "0.12992965",
+   "Market Value": "896868.63",
+   "Shares Held": "880000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "FLORIDA LOC GOVT FIN COMMN",
+   "Ticker": "—",
+   "Identifier": "34077UAH3",
+   "Weight": "0.05214426",
+   "Market Value": "359937.48",
+   "Shares Held": "350000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SEMINOLE COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (FL)",
+   "Ticker": "—",
+   "Identifier": "816686AL3",
+   "Weight": "0.08678597",
+   "Market Value": "599059.72",
+   "Shares Held": "830000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW HOPE CULTURAL EDUCATION FACILITIES FINANCE CORP (TX)",
+   "Ticker": "—",
+   "Identifier": "64542UCZ5",
+   "Weight": "0.08854465",
+   "Market Value": "611199.4",
+   "Shares Held": "700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "AMERICAN AIRLINES INC",
+   "Ticker": "—",
+   "Identifier": "899661EM0",
+   "Weight": "0.01762877",
+   "Market Value": "121686.55",
+   "Shares Held": "110000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MANSFIELD TEX",
+   "Ticker": "—",
+   "Identifier": "56439QAC9",
+   "Weight": "0.1234526",
+   "Market Value": "852159.34",
+   "Shares Held": "850000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW YORK TRANSPORTATION DEVELOPMENT CORP (NY)",
+   "Ticker": "—",
+   "Identifier": "650116JP2",
+   "Weight": "1.25447709",
+   "Market Value": "8659310.4",
+   "Shares Held": "8500000",
    "Asset Category": "DBT"
   },
   {
    "Name": "CSCDA COMMUNITY IMPROVEMENT AUTHORITY (CA)",
    "Ticker": "—",
    "Identifier": "126292AR2",
-   "Weight": "0.5958576",
-   "Market Value": "3369733.43",
+   "Weight": "0.46623899",
+   "Market Value": "3218319.51",
    "Shares Held": "4900000",
    "Asset Category": "DBT"
   },
@@ -1286,188 +1745,512 @@
    "Name": "LOWERY HILLS CMNTY DEV DIST FLA",
    "Ticker": "—",
    "Identifier": "548652AB2",
-   "Weight": "0.12864986",
-   "Market Value": "727549.25",
+   "Weight": "0.10182375",
+   "Market Value": "702861.33",
    "Shares Held": "725000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "DEERING PK STEWARDSHIP DIST FLA",
+   "Name": "ILLINOIS FINANCE AUTHORITY (IL)",
    "Ticker": "—",
-   "Identifier": "24460GAC1",
-   "Weight": "0.05506862",
-   "Market Value": "311427.72",
-   "Shares Held": "305000",
+   "Identifier": "45204FYV1",
+   "Weight": "0.12907978",
+   "Market Value": "891002.2",
+   "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "PINELLAS COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (FL)",
+   "Name": "DELAWARE ECONOMIC DEVELOPMENT AUTHORITY (DE)",
    "Ticker": "—",
-   "Identifier": "72316VAT6",
-   "Weight": "0.49056133",
-   "Market Value": "2774255",
-   "Shares Held": "2770000",
+   "Identifier": "246387RV8",
+   "Weight": "0.10005547",
+   "Market Value": "690655.42",
+   "Shares Held": "700000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "ROYSE CITY TEX",
+   "Name": "PRAIRIE CENTER METROPOLITAN DISTRICT N.3 (CO)",
    "Ticker": "—",
-   "Identifier": "780870CJ8",
-   "Weight": "0.06893023",
-   "Market Value": "389818.8",
-   "Shares Held": "400000",
+   "Identifier": "739476AG4",
+   "Weight": "0.31025388",
+   "Market Value": "2141597.22",
+   "Shares Held": "2100000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "PILOT POINT TEX",
+   "Name": "SIERRA VISTA ARIZ INDL DEV AUTH",
    "Ticker": "—",
-   "Identifier": "721614AX3",
-   "Weight": "0.01847877",
-   "Market Value": "104502.37",
-   "Shares Held": "100000",
+   "Identifier": "82652UAY8",
+   "Weight": "0.07491202",
+   "Market Value": "517097.07",
+   "Shares Held": "700000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "MASSACHUSETTS ST DEV FIN AGY",
+   "Name": "CALIFORNIA MUNICIPAL FINANCE AUTHORITY (CA)",
    "Ticker": "—",
-   "Identifier": "57585BYM4",
-   "Weight": "0.08625578",
-   "Market Value": "487799.4",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SAGEBRUSH CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "78673PAD8",
-   "Weight": "0.10177368",
-   "Market Value": "575557.26",
+   "Identifier": "130497AX8",
+   "Weight": "0.08827548",
+   "Market Value": "609341.34",
    "Shares Held": "600000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "CHARLOTTE COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (VA)",
+   "Name": "METROPOLITAN DEVELOPMENT AND HOUSING AGENCY (TN)",
    "Ticker": "—",
-   "Identifier": "16080TAL9",
-   "Weight": "0.07689561",
-   "Market Value": "434865.14",
-   "Shares Held": "425000",
+   "Identifier": "591874AB8",
+   "Weight": "0.18209685",
+   "Market Value": "1256964.5",
+   "Shares Held": "1250000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "CAPITAL TR AUTH FLA",
+   "Name": "SOUTHEAST ENERGY AUTHORITY (AL)",
    "Ticker": "—",
-   "Identifier": "14054WBW4",
-   "Weight": "0.06579999",
-   "Market Value": "372116.47",
-   "Shares Held": "390000",
+   "Identifier": "84136HDM2",
+   "Weight": "0.744955",
+   "Market Value": "5142219.5",
+   "Shares Held": "5000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "FLORIDA LOCAL GOVERNMENT FINANCE AUTHORITY (FL)",
+   "Ticker": "—",
+   "Identifier": "34077EAE6",
+   "Weight": "0.42233171",
+   "Market Value": "2915239.69",
+   "Shares Held": "3100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BELLA TARA COMMUNITY DEVELOPMENT DISTRICT (FL)",
+   "Ticker": "—",
+   "Identifier": "07820BAA6",
+   "Weight": "0.07166901",
+   "Market Value": "494711.45",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW JERSEY ECONOMIC DEVELOPMENT AUTHORITY (NJ)",
+   "Ticker": "—",
+   "Identifier": "64577QAF8",
+   "Weight": "0.14416985",
+   "Market Value": "995164.8",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SAN DIEGO CITY HOUSING AUTHORITY (CA)",
+   "Ticker": "—",
+   "Identifier": "79728FLL3",
+   "Weight": "0.13638328",
+   "Market Value": "941416.3",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "AURORA CROSSROADS METROPOLITAN DISTRICT N.2 (CO)",
+   "Ticker": "—",
+   "Identifier": "05162QAE5",
+   "Weight": "0.27495803",
+   "Market Value": "1897959.7",
+   "Shares Held": "2040000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PIMA CNTY ARIZ INDL DEV AUTH",
+   "Ticker": "—",
+   "Identifier": "72178AAF9",
+   "Weight": "0.16347603",
+   "Market Value": "1128430.1",
+   "Shares Held": "1060000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BRIDLE CREEK CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "108860AD9",
+   "Weight": "0.07028531",
+   "Market Value": "485160.16",
+   "Shares Held": "475000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "INDIANA STATE HOUSING & COMMUNITY DEVELOPMENT AUTHORITY (IN)",
+   "Ticker": "—",
+   "Identifier": "45506CCB1",
+   "Weight": "0.2027097",
+   "Market Value": "1399249.35",
+   "Shares Held": "1500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WATERFORD CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "941376AH8",
+   "Weight": "0.08734247",
+   "Market Value": "602901.06",
+   "Shares Held": "595000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "HIGHER EDUCATIONAL FACILITIES FINANCING AUTHORITY (FL)",
+   "Ticker": "—",
+   "Identifier": "34073TLP0",
+   "Weight": "0.20101916",
+   "Market Value": "1387580",
+   "Shares Held": "2000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "BRIDGEVILLE (DE), TOWN OF",
+   "Ticker": "—",
+   "Identifier": "108588AP9",
+   "Weight": "0.21628925",
+   "Market Value": "1492985.19",
+   "Shares Held": "1520000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUERTO RICO, COMMONWEALTH OF",
+   "Ticker": "—",
+   "Identifier": "74514L3N5",
+   "Weight": "0.73138323",
+   "Market Value": "5048537.31",
+   "Shares Held": "5700000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW YORK LIBERTY DEVELOPMENT CORP (NY)",
+   "Ticker": "—",
+   "Identifier": "649519EY7",
+   "Weight": "0.61589277",
+   "Market Value": "4251338.45",
+   "Shares Held": "5450000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "INDIANA FIN AUTH",
+   "Ticker": "—",
+   "Identifier": "45470EHM0",
+   "Weight": "0.11577864",
+   "Market Value": "799188.08",
+   "Shares Held": "750000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "METROPICA CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "59170TAE6",
+   "Weight": "0.05830225",
+   "Market Value": "402444.37",
+   "Shares Held": "405000",
    "Asset Category": "DBT"
   },
   {
    "Name": "LAKEWOOD RANCH STEWARDSHIP DISTRICT (FL)",
    "Ticker": "—",
    "Identifier": "51265KFZ6",
-   "Weight": "0.13425447",
-   "Market Value": "759244.76",
+   "Weight": "0.10562688",
+   "Market Value": "729113.32",
    "Shares Held": "755000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "LANCASTER COUNTY HOSPITAL AUTHORITY (PA)",
+   "Name": "HILLS OF MINNEOLA COMMUNITY DEVELOPMENT DISTRICT (FL)",
    "Ticker": "—",
-   "Identifier": "51404PAK5",
-   "Weight": "0.73259082",
-   "Market Value": "4142996.22",
-   "Shares Held": "4705000",
+   "Identifier": "431688AP5",
+   "Weight": "0.04689238",
+   "Market Value": "323685.21",
+   "Shares Held": "345000",
    "Asset Category": "DBT"
   },
   {
-   "Name": "DELTA AIR LINES INC",
+   "Name": "ALEXANDRIA VA INDL DEV AUTH",
    "Ticker": "—",
-   "Identifier": "650116CQ7",
-   "Weight": "0.76843728",
-   "Market Value": "4345717.51",
-   "Shares Held": "4405000",
+   "Identifier": "01531CAE9",
+   "Weight": "0.24319046",
+   "Market Value": "1678676.84",
+   "Shares Held": "1650000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "VILLAGE COMMUNITY DEVELOPMENT DISTRICT N.13 (FL)",
+   "Ticker": "—",
+   "Identifier": "92708HAK0",
+   "Weight": "0.39837935",
+   "Market Value": "2749903.1",
+   "Shares Held": "3790000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WASHINGTON STATE HOUSING FINANCE COMMISSION (WA)",
+   "Ticker": "—",
+   "Identifier": "939783TQ9",
+   "Weight": "0.08330139",
+   "Market Value": "575006.56",
+   "Shares Held": "575000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PINERY COML MET DIST NO 2 COLO",
+   "Ticker": "—",
+   "Identifier": "72330JAA6",
+   "Weight": "0.06221838",
+   "Market Value": "429476.4",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "KINGS CREEK I CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "495879AC2",
+   "Weight": "0.01448827",
+   "Market Value": "100008.55",
+   "Shares Held": "100000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "POINT PHASE 1 PUB INFRASTRUCTURE DIST NO 1 UTAH",
+   "Ticker": "—",
+   "Identifier": "73058EAC1",
+   "Weight": "0.15329187",
+   "Market Value": "1058131.62",
+   "Shares Held": "1050000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MICHIGAN FINANCE AUTHORITY (MI)",
+   "Ticker": "—",
+   "Identifier": "594479DD6",
+   "Weight": "0.07596556",
+   "Market Value": "524369.4",
+   "Shares Held": "600000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ENNIS TEX",
+   "Ticker": "—",
+   "Identifier": "293470AC4",
+   "Weight": "0.08710837",
+   "Market Value": "601285.13",
+   "Shares Held": "625000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "ROYSE CITY TEX",
+   "Ticker": "—",
+   "Identifier": "780870CJ8",
+   "Weight": "0.05383082",
+   "Market Value": "371579.32",
+   "Shares Held": "400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW YORK TRANSPORTATION DEVELOPMENT CORP (NY)",
+   "Ticker": "—",
+   "Identifier": "650116GY6",
+   "Weight": "0.93940092",
+   "Market Value": "6484426.24",
+   "Shares Held": "6400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "AUBREY (TX), CITY OF",
+   "Ticker": "—",
+   "Identifier": "050197BW1",
+   "Weight": "0.0209614",
+   "Market Value": "144690.75",
+   "Shares Held": "150000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "JAMES CITY COUNTY ECONOMIC DEVELOPMENT AUTHORITY (VA)",
+   "Ticker": "—",
+   "Identifier": "47029WEG8",
+   "Weight": "0.15512152",
+   "Market Value": "1070761.2",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "MARYLAND ECONOMIC DEVELOPMENT CORP (MD)",
+   "Ticker": "—",
+   "Identifier": "57420VSP9",
+   "Weight": "0.74995744",
+   "Market Value": "5176749.98",
+   "Shares Held": "5025000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
+   "Ticker": "—",
+   "Identifier": "74448GAA7",
+   "Weight": "0.40098267",
+   "Market Value": "2767873.12",
+   "Shares Held": "2760219.31",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CHICAGO (IL), CITY OF",
+   "Ticker": "—",
+   "Identifier": "167486M55",
+   "Weight": "0.42156665",
+   "Market Value": "2909958.66",
+   "Shares Held": "3150000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LAKEWOOD RANCH STEWARDSHIP DISTRICT (FL)",
+   "Ticker": "—",
+   "Identifier": "51265KFR4",
+   "Weight": "0.01626346",
+   "Market Value": "112262.22",
+   "Shares Held": "110000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WAXAHACHIE TEX",
+   "Ticker": "—",
+   "Identifier": "94411PAK6",
+   "Weight": "0.09842573",
+   "Market Value": "679405.76",
+   "Shares Held": "726000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CELINA TEX",
+   "Ticker": "—",
+   "Identifier": "15114CLR3",
+   "Weight": "0.10994836",
+   "Market Value": "758943.28",
+   "Shares Held": "800000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
+   "Ticker": "—",
+   "Identifier": "74442ELT5",
+   "Weight": "0.18638426",
+   "Market Value": "1286559.26",
+   "Shares Held": "1400000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
+   "Ticker": "—",
+   "Identifier": "744396KG6",
+   "Weight": "0.12048498",
+   "Market Value": "831674.7",
+   "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
   {
    "Name": "CHICAGO CITY BOARD OF EDUCATION (IL)",
    "Ticker": "—",
-   "Identifier": "167505A71",
-   "Weight": "0.18390789",
-   "Market Value": "1040048.1",
+   "Identifier": "167505ZF6",
+   "Weight": "0.51488744",
+   "Market Value": "3554126.43",
+   "Shares Held": "3725000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "STAMFORD CONN HSG AUTH",
+   "Ticker": "—",
+   "Identifier": "852640AK7",
+   "Weight": "0.1467749",
+   "Market Value": "1013146.8",
+   "Shares Held": "1000000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "PALM GLADES CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "696638BZ7",
+   "Weight": "0.06348154",
+   "Market Value": "438195.59",
+   "Shares Held": "430000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LOUISIANA LOCAL GOVERNMENT ENVIRONMENTAL FACILITIES AND COMMUNITY DEVELOPMENT AUTHORITY (THE) (LA)",
+   "Ticker": "—",
+   "Identifier": "54628C2Z4",
+   "Weight": "0.10387314",
+   "Market Value": "717007.73",
+   "Shares Held": "765000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "WAYPOINTE CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "94676RAC0",
+   "Weight": "0.11064163",
+   "Market Value": "763728.72",
+   "Shares Held": "800000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "CALIFORNIA SCHOOL FINANCE AUTHORITY (CA)",
+   "Ticker": "—",
+   "Identifier": "13058TPF1",
+   "Weight": "0.04991232",
+   "Market Value": "344531",
+   "Shares Held": "500000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "EA MCKINNON GROVES CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "26832JAD9",
+   "Weight": "0.0905728",
+   "Market Value": "625199.14",
+   "Shares Held": "680000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "LOUISIANA PUBLIC FACILITIES AUTHORITY (LA)",
+   "Ticker": "—",
+   "Identifier": "546399UY0",
+   "Weight": "0.04438667",
+   "Market Value": "306388.97",
+   "Shares Held": "325000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SOLAERIS CMNTY DEV DIST FLA",
+   "Ticker": "—",
+   "Identifier": "83409XAE0",
+   "Weight": "0.02547746",
+   "Market Value": "175863.89",
+   "Shares Held": "175000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "SANTA FE (NM), CITY OF",
+   "Ticker": "—",
+   "Identifier": "802170AQ3",
+   "Weight": "0.15439509",
+   "Market Value": "1065746.88",
+   "Shares Held": "1200000",
+   "Asset Category": "DBT"
+  },
+  {
+   "Name": "NEW JERSEY HEALTH CARE FACILITIES FINANCING AUTHORITY (NJ)",
+   "Ticker": "—",
+   "Identifier": "64579FWP4",
+   "Weight": "0.14487032",
+   "Market Value": "1000000",
    "Shares Held": "1000000",
    "Asset Category": "DBT"
   },
   {
    "Name": "AQUARION WTR AUTH CONN",
    "Ticker": "—",
-   "Identifier": "03843TCG4",
-   "Weight": "0.0255831",
-   "Market Value": "144679.25",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NATIONAL FINANCE AUTHORITY (NH)",
-   "Ticker": "—",
-   "Identifier": "63607WBZ6",
-   "Weight": "0.38535053",
-   "Market Value": "2179259.89",
-   "Shares Held": "2197291.52",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "ARLINGTON HIGHER EDUCATION FINANCE CORP (TX)",
-   "Ticker": "—",
-   "Identifier": "041807JW9",
-   "Weight": "0.15421427",
-   "Market Value": "872122.8",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PRINCETON TEX",
-   "Ticker": "—",
-   "Identifier": "742400DT8",
-   "Weight": "0.08237372",
-   "Market Value": "465845.32",
-   "Shares Held": "465000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PALERMO CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "696280AF3",
-   "Weight": "0.10719915",
-   "Market Value": "606239.76",
-   "Shares Held": "600000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "KISSIMMEE PK CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "497859AD0",
-   "Weight": "0.13957764",
-   "Market Value": "789348.74",
-   "Shares Held": "775000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOLAERIS CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "83409XAJ9",
-   "Weight": "0.10683366",
-   "Market Value": "604172.8",
-   "Shares Held": "615000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LEE COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (FL)",
-   "Ticker": "—",
-   "Identifier": "52349EEV8",
-   "Weight": "0.08704524",
-   "Market Value": "492264",
+   "Identifier": "03843TCJ8",
+   "Weight": "0.01766534",
+   "Market Value": "121938.95",
    "Shares Held": "500000",
    "Asset Category": "DBT"
   },
@@ -1475,792 +2258,9 @@
    "Name": "PUBLIC FINANCE AUTHORITY (WI)",
    "Ticker": "—",
    "Identifier": "74442PJR7",
-   "Weight": "0.58697344",
-   "Market Value": "3319491.16",
+   "Weight": "0.46092329",
+   "Market Value": "3181626.69",
    "Shares Held": "3425000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LT RANCH SOUTH CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "54912TAH3",
-   "Weight": "0.03949931",
-   "Market Value": "223379.1",
-   "Shares Held": "225000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PHILADELPHIA AUTHORITY FOR INDUSTRIAL DEVELOPMENT (PA)",
-   "Ticker": "—",
-   "Identifier": "71781XGR8",
-   "Weight": "0.01372672",
-   "Market Value": "77628.28",
-   "Shares Held": "75000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "KINGS CREEK I CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "495879AD0",
-   "Weight": "0.04006561",
-   "Market Value": "226581.71",
-   "Shares Held": "225000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PRINCETON TEX",
-   "Ticker": "—",
-   "Identifier": "742400EC4",
-   "Weight": "0.17282279",
-   "Market Value": "977358.9",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FIN AUTH WIS",
-   "Ticker": "—",
-   "Identifier": "74439YEU1",
-   "Weight": "0.33044806",
-   "Market Value": "1868771.8",
-   "Shares Held": "2000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LAS VEGAS NEV SPL IMPT DIST NO 816",
-   "Ticker": "—",
-   "Identifier": "51779AAQ2",
-   "Weight": "0.17229955",
-   "Market Value": "974399.83",
-   "Shares Held": "1395000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WILLOW CREEK II CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "97112BAD8",
-   "Weight": "0.06752971",
-   "Market Value": "381898.52",
-   "Shares Held": "395000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PIMA COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (THE) (AZ)",
-   "Ticker": "—",
-   "Identifier": "72178AAJ1",
-   "Weight": "0.30936551",
-   "Market Value": "1749544.34",
-   "Shares Held": "1650000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
-   "Ticker": "—",
-   "Identifier": "74442EEH9",
-   "Weight": "0.07172413",
-   "Market Value": "405619.08",
-   "Shares Held": "455000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PHOENIX CITY INDUSTRIAL DEVELOPMENT AUTHORITY (THE) (AZ)",
-   "Ticker": "—",
-   "Identifier": "71885FEB9",
-   "Weight": "0.12586544",
-   "Market Value": "711802.58",
-   "Shares Held": "750000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "UPTOWN DEVELOPMENT AUTHORITY TEX TAX INCREM",
-   "Ticker": "—",
-   "Identifier": "916856HQ3",
-   "Weight": "0.09035111",
-   "Market Value": "510959.61",
-   "Shares Held": "650000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "RAMSEY (MN), CITY OF",
-   "Ticker": "—",
-   "Identifier": "751814AA2",
-   "Weight": "0.23913998",
-   "Market Value": "1352400.3",
-   "Shares Held": "1350000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PILOT POINT TEX",
-   "Ticker": "—",
-   "Identifier": "721614BJ3",
-   "Weight": "0.04024098",
-   "Market Value": "227573.45",
-   "Shares Held": "230000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LEHIGH CNTY PA INDL DEV AUTH",
-   "Ticker": "—",
-   "Identifier": "52481MAC4",
-   "Weight": "0.32512674",
-   "Market Value": "1838678.31",
-   "Shares Held": "2385000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "GUNTER TEX",
-   "Ticker": "—",
-   "Identifier": "40314PAB7",
-   "Weight": "0.13916856",
-   "Market Value": "787035.26",
-   "Shares Held": "771000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "FLORIDA LOCAL GOVERNMENT FINANCE AUTHORITY (FL)",
-   "Ticker": "—",
-   "Identifier": "34077EAE6",
-   "Weight": "0.54982952",
-   "Market Value": "3109432.37",
-   "Shares Held": "3100000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "ILLINOIS FINANCE AUTHORITY (IL)",
-   "Ticker": "—",
-   "Identifier": "45203KAP0",
-   "Weight": "0.9007716",
-   "Market Value": "5094103.3",
-   "Shares Held": "5500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MICHIGAN FINANCE AUTHORITY (MI)",
-   "Ticker": "—",
-   "Identifier": "594479DD6",
-   "Weight": "0.09647295",
-   "Market Value": "545580.24",
-   "Shares Held": "600000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PRINCE GEORGES (MD), COUNTY OF",
-   "Ticker": "—",
-   "Identifier": "74172RBP1",
-   "Weight": "0.05317347",
-   "Market Value": "300710.16",
-   "Shares Held": "300000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "KINGS CREEK I CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "495879AC2",
-   "Weight": "0.01809798",
-   "Market Value": "102348.87",
-   "Shares Held": "100000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CAYMAS CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "14976TAF4",
-   "Weight": "0.0514335",
-   "Market Value": "290870.13",
-   "Shares Held": "300000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MIDDLETON CMNTY DEV DIST A FLA",
-   "Ticker": "—",
-   "Identifier": "596681AE6",
-   "Weight": "0.22727231",
-   "Market Value": "1285285.46",
-   "Shares Held": "1245000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "UPTOWN DEVELOPMENT AUTHORITY TEX TAX INCREM",
-   "Ticker": "—",
-   "Identifier": "916856HP5",
-   "Weight": "0.0929526",
-   "Market Value": "525671.71",
-   "Shares Held": "650000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
-   "Ticker": "—",
-   "Identifier": "74442PZR9",
-   "Weight": "0.01788134",
-   "Market Value": "101123.75",
-   "Shares Held": "95000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "EMERALD LAKES CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "29103YAD2",
-   "Weight": "0.14658205",
-   "Market Value": "828960.53",
-   "Shares Held": "835000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CALIFORNIA MUNICIPAL FINANCE AUTHORITY (CA)",
-   "Ticker": "—",
-   "Identifier": "13050WAB7",
-   "Weight": "0.46841076",
-   "Market Value": "2648987.59",
-   "Shares Held": "2960084.807",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "GAS WORX CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "367200AC6",
-   "Weight": "0.01808507",
-   "Market Value": "102275.89",
-   "Shares Held": "100000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "EAGAN MINN",
-   "Ticker": "—",
-   "Identifier": "26940AAC9",
-   "Weight": "0.12181297",
-   "Market Value": "688884.77",
-   "Shares Held": "700000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CYPRESS RESV CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "23280AAC4",
-   "Weight": "0.03742506",
-   "Market Value": "211648.67",
-   "Shares Held": "215000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "HIGHLAND TRAILS CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "430813AG0",
-   "Weight": "0.0284858",
-   "Market Value": "161094.8",
-   "Shares Held": "165000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
-   "Ticker": "—",
-   "Identifier": "74443DKZ3",
-   "Weight": "0.3037174",
-   "Market Value": "1717602.8",
-   "Shares Held": "2000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MIDA MOUNTAIN VILLAGE PUBLIC INFRASTRUCTURE DISTRICT (UT)",
-   "Ticker": "—",
-   "Identifier": "59561TAQ6",
-   "Weight": "0.22562662",
-   "Market Value": "1275978.63",
-   "Shares Held": "1525000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PIMA CNTY ARIZ INDL DEV AUTH",
-   "Ticker": "—",
-   "Identifier": "72178AAG7",
-   "Weight": "0.18932781",
-   "Market Value": "1070699.2",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PHILADELPHIA AUTHORITY FOR INDUSTRIAL DEVELOPMENT (PA)",
-   "Ticker": "—",
-   "Identifier": "71781XGT4",
-   "Weight": "0.04908643",
-   "Market Value": "277596.86",
-   "Shares Held": "1387984.295",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
-   "Ticker": "—",
-   "Identifier": "74442ELU2",
-   "Weight": "0.11666134",
-   "Market Value": "659750.95",
-   "Shares Held": "690000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTHEAST ENERGY AUTHORITY (AL)",
-   "Ticker": "—",
-   "Identifier": "84136HBC6",
-   "Weight": "0.15276795",
-   "Market Value": "863943.44",
-   "Shares Held": "860000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FIN AUTH WIS",
-   "Ticker": "—",
-   "Identifier": "74442EEG1",
-   "Weight": "0.16902042",
-   "Market Value": "955855.47",
-   "Shares Held": "1040000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CRANDALL TEX",
-   "Ticker": "—",
-   "Identifier": "224384AS6",
-   "Weight": "0.16119528",
-   "Market Value": "911602.24",
-   "Shares Held": "920000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOMERSET BAY CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "83461CAG6",
-   "Weight": "0.11053447",
-   "Market Value": "625101.87",
-   "Shares Held": "635000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "ST. JOHNS COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (FL)",
-   "Ticker": "—",
-   "Identifier": "79041LAM0",
-   "Weight": "0.0665885",
-   "Market Value": "376575.72",
-   "Shares Held": "400000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FINANCE AUTHORITY (WI)",
-   "Ticker": "—",
-   "Identifier": "74442EEF3",
-   "Weight": "0.07037942",
-   "Market Value": "398014.39",
-   "Shares Held": "410000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUERTO RICO, COMMONWEALTH OF",
-   "Ticker": "—",
-   "Identifier": "74514L3N5",
-   "Weight": "0.94550029",
-   "Market Value": "5347056",
-   "Shares Held": "5700000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NATIONAL FIN AUTH N H",
-   "Ticker": "—",
-   "Identifier": "63607WBW3",
-   "Weight": "0.16731928",
-   "Market Value": "946235.1",
-   "Shares Held": "650000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "HUNT CLUB GROVE CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "445583AF4",
-   "Weight": "0.05437191",
-   "Market Value": "307487.61",
-   "Shares Held": "310000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NATIONAL FINANCE AUTHORITY (NH)",
-   "Ticker": "—",
-   "Identifier": "63607WAU8",
-   "Weight": "0.62073139",
-   "Market Value": "3510401.36",
-   "Shares Held": "3730113.239",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "INDIANA STATE HOUSING & COMMUNITY DEVELOPMENT AUTHORITY (IN)",
-   "Ticker": "—",
-   "Identifier": "45506CCB1",
-   "Weight": "0.25908496",
-   "Market Value": "1465194.45",
-   "Shares Held": "1500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MONTGOMERY CNTY TEX",
-   "Ticker": "—",
-   "Identifier": "61371JAJ0",
-   "Weight": "0.12800713",
-   "Market Value": "723914.39",
-   "Shares Held": "741000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "TRAILS AT CROWFOOT MET DIST NO 3 COLO",
-   "Ticker": "—",
-   "Identifier": "89286RAV0",
-   "Weight": "0.12114112",
-   "Market Value": "685085.31",
-   "Shares Held": "700000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LAKEWOOD RANCH STEWARDSHIP DISTRICT (FL)",
-   "Ticker": "—",
-   "Identifier": "51265KEN4",
-   "Weight": "0.0732136",
-   "Market Value": "414042.4",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "AMERICAN AIRLINES INC",
-   "Ticker": "—",
-   "Identifier": "899661EM0",
-   "Weight": "0.02176337",
-   "Market Value": "123077.64",
-   "Shares Held": "110000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "DUPAGE (IL), COUNTY OF",
-   "Ticker": "—",
-   "Identifier": "26350TAB3",
-   "Weight": "0.08806207",
-   "Market Value": "498014.44",
-   "Shares Held": "498000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SKY DANCE MET DIST NO 2 COLO",
-   "Ticker": "—",
-   "Identifier": "83086VAA2",
-   "Weight": "0.14030621",
-   "Market Value": "793468.97",
-   "Shares Held": "790000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "METROPICA CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "59170TAE6",
-   "Weight": "0.07126243",
-   "Market Value": "403008.05",
-   "Shares Held": "405000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "GEORGETOWN TEX",
-   "Ticker": "—",
-   "Identifier": "373057AF5",
-   "Weight": "0.13618314",
-   "Market Value": "770151.95",
-   "Shares Held": "780000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WATERFORD CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "941376AH8",
-   "Weight": "0.10911058",
-   "Market Value": "617049.39",
-   "Shares Held": "595000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PIMA COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (THE) (AZ)",
-   "Ticker": "—",
-   "Identifier": "72178AAH5",
-   "Weight": "0.09344588",
-   "Market Value": "528461.35",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WASHINGTON STATE HOUSING FINANCE COMMISSION (WA)",
-   "Ticker": "—",
-   "Identifier": "93978UAA4",
-   "Weight": "0.20776863",
-   "Market Value": "1174986.96",
-   "Shares Held": "1231163.727",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PUBLIC FIN AUTH WIS",
-   "Ticker": "—",
-   "Identifier": "74442P4E2",
-   "Weight": "0.10796545",
-   "Market Value": "610573.38",
-   "Shares Held": "600000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "FIRETHORN CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "31832AAD8",
-   "Weight": "0.09442415",
-   "Market Value": "533993.74",
-   "Shares Held": "550000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WOODLANDS SECT 9 CMNTY DEV DIST",
-   "Ticker": "—",
-   "Identifier": "97968MAC1",
-   "Weight": "0.175034",
-   "Market Value": "989863.9",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MISSOURI STATE HEALTH AND EDUCATIONAL FACILITIES AUTHORITY (MO)",
-   "Ticker": "—",
-   "Identifier": "60636AWA7",
-   "Weight": "0.15257986",
-   "Market Value": "862879.76",
-   "Shares Held": "930000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "OHIO AIR QUALITY DEVELOPMENT AUTHORITY (OH)",
-   "Ticker": "—",
-   "Identifier": "67754AAD6",
-   "Weight": "0.29447161",
-   "Market Value": "1665315.41",
-   "Shares Held": "1700000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTH CAROLINA JOBS-ECONOMIC DEVELOPMENT AUTHORITY (SC)",
-   "Ticker": "—",
-   "Identifier": "837031ZK2",
-   "Weight": "0.10326805",
-   "Market Value": "584008.31",
-   "Shares Held": "585000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "ST. JOHNS COUNTY INDUSTRIAL DEVELOPMENT AUTHORITY (FL)",
-   "Ticker": "—",
-   "Identifier": "79041LAN8",
-   "Weight": "0.11658337",
-   "Market Value": "659310",
-   "Shares Held": "750000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "HOBE-ST LUCIE CONSERVANCY DIST FLA",
-   "Ticker": "—",
-   "Identifier": "434043AC9",
-   "Weight": "0.17895879",
-   "Market Value": "1012059.6",
-   "Shares Held": "1000000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PINERY COML MET DIST NO 2 COLO",
-   "Ticker": "—",
-   "Identifier": "72330JAA6",
-   "Weight": "0.07708283",
-   "Market Value": "435923.95",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CHERRY HILL COMMUNITY DEVELOPMENT AUTHORITY (VA)",
-   "Ticker": "—",
-   "Identifier": "164631AB9",
-   "Weight": "0.08851952",
-   "Market Value": "500601.45",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NATIONAL FIN AUTH N H",
-   "Ticker": "—",
-   "Identifier": "63607YAN0",
-   "Weight": "0.50939608",
-   "Market Value": "2880770.53",
-   "Shares Held": "3495000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MUSTANG RIDGE TEX",
-   "Ticker": "—",
-   "Identifier": "62822EAF2",
-   "Weight": "0.14290046",
-   "Market Value": "808140.19",
-   "Shares Held": "789000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NORTH CAROLINA MEDICAL CARE COMMISSION (NC)",
-   "Ticker": "—",
-   "Identifier": "65820YRS7",
-   "Weight": "0.24482149",
-   "Market Value": "1384530.75",
-   "Shares Held": "1500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "DENTON CNTY TEX",
-   "Ticker": "—",
-   "Identifier": "24880GAS8",
-   "Weight": "0.10881803",
-   "Market Value": "615394.92",
-   "Shares Held": "600000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "DEERING PK STEWARDSHIP DIST FLA",
-   "Ticker": "—",
-   "Identifier": "24460GAB3",
-   "Weight": "0.07329975",
-   "Market Value": "414529.6",
-   "Shares Held": "400000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NEW YORK TRANSPORTATION DEVELOPMENT CORP (NY)",
-   "Ticker": "—",
-   "Identifier": "650116GP5",
-   "Weight": "0.41249578",
-   "Market Value": "2332773.52",
-   "Shares Held": "2200000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SARASOTA COUNTY HEALTH FACILITIES AUTHORITY (FL)",
-   "Ticker": "—",
-   "Identifier": "80329UAX7",
-   "Weight": "0.2277624",
-   "Market Value": "1288057.02",
-   "Shares Held": "1285000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BAYTOWN (MN), TOWNSHIP OF",
-   "Ticker": "—",
-   "Identifier": "073225AW4",
-   "Weight": "0.06528056",
-   "Market Value": "369178.96",
-   "Shares Held": "400000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "BELLA TARA COMMUNITY DEVELOPMENT DISTRICT (FL)",
-   "Ticker": "—",
-   "Identifier": "07820BAA6",
-   "Weight": "0.08999131",
-   "Market Value": "508924.85",
-   "Shares Held": "500000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "PALM BEACH (FL), COUNTY OF",
-   "Ticker": "—",
-   "Identifier": "696547HN1",
-   "Weight": "0.16117356",
-   "Market Value": "911479.41",
-   "Shares Held": "1045000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "EAST NASSAU STEWARDSHIP DISTRICT (FL)",
-   "Ticker": "—",
-   "Identifier": "273794AQ0",
-   "Weight": "0.17157936",
-   "Market Value": "970326.96",
-   "Shares Held": "950000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "WEST PORT EAST CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "95549KAC7",
-   "Weight": "0.09842167",
-   "Market Value": "556600.77",
-   "Shares Held": "550000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "HYDE PK CMNTY DEV DIST 1 FLA",
-   "Ticker": "—",
-   "Identifier": "448642AM0",
-   "Weight": "0.08619901",
-   "Market Value": "487478.35",
-   "Shares Held": "485000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "SOUTH CAROLINA JOBS-ECONOMIC DEVELOPMENT AUTHORITY (SC)",
-   "Ticker": "—",
-   "Identifier": "837031ZL0",
-   "Weight": "0.1797463",
-   "Market Value": "1016513.19",
-   "Shares Held": "1100000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "CHICAGO (IL), CITY OF",
-   "Ticker": "—",
-   "Identifier": "167486M55",
-   "Weight": "0.52123511",
-   "Market Value": "2947723.38",
-   "Shares Held": "3150000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "LAKESIDE AT SATILLA CMNTY DEV DIST FLA",
-   "Ticker": "—",
-   "Identifier": "51210AAC0",
-   "Weight": "0.03489683",
-   "Market Value": "197350.88",
-   "Shares Held": "200000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "MARYLAND ECONOMIC DEVELOPMENT CORP (MD)",
-   "Ticker": "—",
-   "Identifier": "57420VSP9",
-   "Weight": "0.93190647",
-   "Market Value": "5270179.3",
-   "Shares Held": "5025000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NATIONAL FIN AUTH N H",
-   "Ticker": "—",
-   "Identifier": "63607YAM2",
-   "Weight": "0.25350462",
-   "Market Value": "1433636.16",
-   "Shares Held": "1650000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "NORTHLAKE STEWARDSHIP DIST FLA",
-   "Ticker": "—",
-   "Identifier": "66649EAC1",
-   "Weight": "0.06300913",
-   "Market Value": "356333.39",
-   "Shares Held": "350000",
-   "Asset Category": "DBT"
-  },
-  {
-   "Name": "KYLE TEX",
-   "Ticker": "—",
-   "Identifier": "50156CCD0",
-   "Weight": "0.0259862",
-   "Market Value": "146958.86",
-   "Shares Held": "150000",
    "Asset Category": "DBT"
   }
  ]

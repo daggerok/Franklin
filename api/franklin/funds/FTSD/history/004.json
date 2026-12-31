@@ -2,7 +2,7 @@
  "ticker": "FTSD",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3304,
+ "totalRows": 3306,
  "headers": [
   "Date",
   "Close",
@@ -2137,6 +2137,20 @@
    "Adj Close": "88.78",
    "Volume": "30100",
    "searchIndex": "2026-12-24 88.77999877929688"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "88.87",
+   "Adj Close": "88.87",
+   "Volume": "52600",
+   "searchIndex": "2026-12-28 88.87000274658203"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "88.84",
+   "Adj Close": "88.84",
+   "Volume": "113300",
+   "searchIndex": "2026-12-29 88.83999633789062"
   }
  ]
 }

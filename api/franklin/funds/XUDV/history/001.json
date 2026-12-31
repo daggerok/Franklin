@@ -2,7 +2,7 @@
  "ticker": "XUDV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 484,
+ "totalRows": 486,
  "headers": [
   "Date",
   "Close",
@@ -3397,6 +3397,20 @@
    "Adj Close": "31.76",
    "Volume": "5900",
    "searchIndex": "2026-12-24 31.759000778198242"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "31.81",
+   "Adj Close": "31.81",
+   "Volume": "8400",
+   "searchIndex": "2026-12-28 31.812000274658203"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "31.78",
+   "Adj Close": "31.78",
+   "Volume": "4600",
+   "searchIndex": "2026-12-29 31.783000946044922"
   }
  ]
 }

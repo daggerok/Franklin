@@ -11,10 +11,10 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/48365/SINGLCLASS/franklin-municipal-high-yield-etf/FTMH",
-  "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-038559, report period 2026-07-31)",
+  "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-052175, report period 2026-10-30)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/FTMH?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
-  "nportDoc": "SEC EDGAR N-PORT-P 2026-07-31"
+  "nportDoc": "SEC EDGAR N-PORT-P 2026-10-30"
  },
  "identifiers": {
   "cusip": "746729789",
@@ -34,7 +34,7 @@
  },
  "marketPrice": {
   "display": "$10.79",
-  "value": 10.785,
+  "value": 10.79,
   "asOfDate": "2026-12-24",
   "source": "official product page Market Price"
  },
@@ -53,10 +53,10 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 5.57,
-  "dividendYieldText": "5.57%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 24 2026",
-  "dividendYieldAsOfDate": "2026-12-24",
+  "dividendYield": 5.54,
+  "dividendYieldText": "5.54%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 29 2026",
+  "dividendYieldAsOfDate": "2026-12-29",
   "secYield": 5.03,
   "secYieldText": "5.03%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -175,7 +175,7 @@
   "exDate": "Dec 1 2026"
  },
  "holdings": {
-  "totalRows": 504,
+  "totalRows": 572,
   "pageSize": 250,
   "pageCount": 3,
   "pages": [
@@ -183,18 +183,18 @@
    "./holdings/002.json",
    "./holdings/003.json"
   ],
-  "asOfDate": "2026-07-31",
-  "asOf": "Jul 31 2026",
-  "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-038559, report period 2026-07-31)"
+  "asOfDate": "2026-10-30",
+  "asOf": "Oct 30 2026",
+  "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-052175, report period 2026-10-30)"
  },
  "history": {
-  "totalRows": 293,
+  "totalRows": 295,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 24 2026",
+  "asOf": "Dec 29 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

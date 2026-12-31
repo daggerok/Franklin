@@ -2,7 +2,7 @@
  "ticker": "FLLA",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2062,
+ "totalRows": 2064,
  "headers": [
   "Date",
   "Close",
@@ -443,6 +443,20 @@
    "Adj Close": "23.79",
    "Volume": "44000",
    "searchIndex": "2026-12-24 23.790000915527344"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "23.68",
+   "Adj Close": "23.68",
+   "Volume": "71400",
+   "searchIndex": "2026-12-28 23.68000030517578"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "23.71",
+   "Adj Close": "23.71",
+   "Volume": "30700",
+   "searchIndex": "2026-12-29 23.709999084472656"
   }
  ]
 }

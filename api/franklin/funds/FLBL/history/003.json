@@ -2,7 +2,7 @@
  "ticker": "FLBL",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2154,
+ "totalRows": 2156,
  "headers": [
   "Date",
   "Close",
@@ -1087,6 +1087,20 @@
    "Adj Close": "22.49",
    "Volume": "75000",
    "searchIndex": "2026-12-24 22.489999771118164"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "22.39",
+   "Adj Close": "22.39",
+   "Volume": "1232100",
+   "searchIndex": "2026-12-28 22.389999389648438"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "22.40",
+   "Adj Close": "22.40",
+   "Volume": "159200",
+   "searchIndex": "2026-12-29 22.399999618530273"
   }
  ]
 }

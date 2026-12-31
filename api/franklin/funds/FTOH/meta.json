@@ -28,9 +28,9 @@
   "net": 0.35
  },
  "nav": {
-  "display": "$7.89",
-  "value": 7.89,
-  "asOfDate": "2026-12-24"
+  "display": "$7.92",
+  "value": 7.92,
+  "asOfDate": "2026-12-28"
  },
  "marketPrice": {
   "display": "$7.90",
@@ -42,21 +42,21 @@
  "premiumDiscount": {
   "display": "0.13%",
   "value": 0.13,
-  "asOfDate": "2026-12-24",
+  "asOfDate": "2026-12-28",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$90.88 M",
-  "value": 90880000,
-  "asOfDate": "2026-12-27",
+  "display": "$91.18 M",
+  "value": 91180000,
+  "asOfDate": "2026-12-28",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 4.54,
-  "dividendYieldText": "4.54%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 24 2026",
-  "dividendYieldAsOfDate": "2026-12-24",
+  "dividendYield": 4.51,
+  "dividendYieldText": "4.51%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 29 2026",
+  "dividendYieldAsOfDate": "2026-12-29",
   "secYield": 4.33,
   "secYieldText": "4.33%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -66,9 +66,9 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytdAsOf": "Dec 24 2026",
-   "ytd": -2,
-   "ytdText": "-2.00%",
+   "ytdAsOf": "Dec 28 2026",
+   "ytd": -1.62,
+   "ytdText": "-1.62%",
    "yr1": 0.44,
    "yr1Text": "0.44%",
    "yr3": 3.03,
@@ -191,13 +191,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-041664, report period 2026-08-31)"
  },
  "history": {
-  "totalRows": 283,
+  "totalRows": 285,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 24 2026",
+  "asOf": "Dec 29 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

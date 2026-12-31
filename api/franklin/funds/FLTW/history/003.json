@@ -2,7 +2,7 @@
  "ticker": "FLTW",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2267,
+ "totalRows": 2269,
  "headers": [
   "Date",
   "Close",
@@ -1878,6 +1878,20 @@
    "Adj Close": "78.96",
    "Volume": "61700",
    "searchIndex": "2026-12-24 78.95999908447266"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "79.45",
+   "Adj Close": "79.45",
+   "Volume": "202100",
+   "searchIndex": "2026-12-28 79.44999694824219"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "79.89",
+   "Adj Close": "79.89",
+   "Volume": "85700",
+   "searchIndex": "2026-12-29 79.88999938964844"
   }
  ]
 }

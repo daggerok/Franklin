@@ -11,10 +11,10 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/39500/SINGLCLASS/putnam-bdc-income-etf/PBDC",
-  "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-038482, report period 2026-07-31)",
+  "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-052173, report period 2026-10-30)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/PBDC?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
-  "nportDoc": "SEC EDGAR N-PORT-P 2026-07-31"
+  "nportDoc": "SEC EDGAR N-PORT-P 2026-10-30"
  },
  "identifiers": {
   "cusip": "746729508",
@@ -53,10 +53,10 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 11.2,
-  "dividendYieldText": "11.20%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 24 2026",
-  "dividendYieldAsOfDate": "2026-12-24",
+  "dividendYield": 11.17,
+  "dividendYieldText": "11.17%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 29 2026",
+  "dividendYieldAsOfDate": "2026-12-29",
   "secYield": 11.22,
   "secYieldText": "11.22%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -190,25 +190,25 @@
   "exDate": "Oct 6 2026"
  },
  "holdings": {
-  "totalRows": 23,
+  "totalRows": 26,
   "pageSize": 250,
   "pageCount": 1,
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-07-31",
-  "asOf": "Jul 31 2026",
-  "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-038482, report period 2026-07-31)"
+  "asOfDate": "2026-10-30",
+  "asOf": "Oct 30 2026",
+  "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-052173, report period 2026-10-30)"
  },
  "history": {
-  "totalRows": 1063,
+  "totalRows": 1065,
   "pageSize": 1000,
   "pageCount": 2,
   "pages": [
    "./history/001.json",
    "./history/002.json"
   ],
-  "asOf": "Dec 24 2026",
+  "asOf": "Dec 29 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

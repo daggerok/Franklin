@@ -2,7 +2,7 @@
  "ticker": "YCLO",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 142,
+ "totalRows": 144,
  "headers": [
   "Date",
   "Close",
@@ -1003,6 +1003,20 @@
    "Adj Close": "24.79",
    "Volume": "100",
    "searchIndex": "2026-12-24 24.790000915527344"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "24.79",
+   "Adj Close": "24.79",
+   "Volume": "100",
+   "searchIndex": "2026-12-28 24.790000915527344"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "24.80",
+   "Adj Close": "24.80",
+   "Volume": "100",
+   "searchIndex": "2026-12-29 24.799999237060547"
   }
  ]
 }

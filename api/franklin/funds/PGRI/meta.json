@@ -28,33 +28,33 @@
   "net": 0.55
  },
  "nav": {
-  "display": "$24.96",
-  "value": 24.96,
-  "asOfDate": "2026-12-24"
+  "display": "$24.93",
+  "value": 24.93,
+  "asOfDate": "2026-12-28"
  },
  "marketPrice": {
-  "display": "$25.10",
-  "value": 25.0977,
-  "asOfDate": "2026-12-24",
+  "display": "$24.99",
+  "value": 24.99,
+  "asOfDate": "2026-12-28",
   "source": "official product page Market Price"
  },
- "closePriceAsOfDate": "Dec 24 2026",
+ "closePriceAsOfDate": "Dec 28 2026",
  "premiumDiscount": {
-  "display": "0.56%",
-  "value": 0.56,
-  "asOfDate": "2026-12-24",
+  "display": "0.24%",
+  "value": 0.24,
+  "asOfDate": "2026-12-28",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$6.24 M",
-  "value": 6240000,
-  "asOfDate": "2026-12-27",
+  "display": "$6.23 M",
+  "value": 6230000,
+  "asOfDate": "2026-12-28",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 0.98,
-  "dividendYieldText": "0.98%",
+  "dividendYield": 0.99,
+  "dividendYieldText": "0.99%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "dividendYieldAsOfDate": null,
   "secYield": null,
@@ -97,9 +97,9 @@
   }
  },
  "distributions": {
-  "frequency": "Annually",
-  "frequencyCode": "12 - Annually",
-  "paymentsPerYear": 1,
+  "frequency": "Semi-annually",
+  "frequencyCode": "06 - Semi-annually",
+  "paymentsPerYear": 2,
   "headers": [
    "Ex-Date",
    "Dividend"
@@ -131,13 +131,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-025233, report period 2026-04-30)"
  },
  "history": {
-  "totalRows": 295,
+  "totalRows": 297,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 24 2026",
+  "asOf": "Dec 29 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

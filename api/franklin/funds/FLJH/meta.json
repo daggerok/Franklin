@@ -28,33 +28,33 @@
   "net": 0.09
  },
  "nav": {
-  "display": "$42.41",
-  "value": 42.41,
-  "asOfDate": "2026-12-24"
+  "display": "$42.29",
+  "value": 42.29,
+  "asOfDate": "2026-12-28"
  },
  "marketPrice": {
-  "display": "$42.70",
-  "value": 42.6997,
-  "asOfDate": "2026-12-24",
+  "display": "$42.79",
+  "value": 42.79,
+  "asOfDate": "2026-12-28",
   "source": "official product page Market Price"
  },
- "closePriceAsOfDate": "Dec 24 2026",
+ "closePriceAsOfDate": "Dec 28 2026",
  "premiumDiscount": {
-  "display": "0.68%",
-  "value": 0.68,
-  "asOfDate": "2026-12-24",
+  "display": "1.18%",
+  "value": 1.18,
+  "asOfDate": "2026-12-28",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
  },
  "aum": {
-  "display": "$203.55 M",
-  "value": 203550000,
-  "asOfDate": "2026-12-27",
+  "display": "$203.01 M",
+  "value": 203010000,
+  "asOfDate": "2026-12-28",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 2.64,
-  "dividendYieldText": "2.64%",
+  "dividendYield": 2.62,
+  "dividendYieldText": "2.62%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "dividendYieldAsOfDate": null,
   "secYield": null,
@@ -66,9 +66,9 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytdAsOf": "Dec 24 2026",
-   "ytd": 19.46,
-   "ytdText": "19.46%",
+   "ytdAsOf": "Dec 28 2026",
+   "ytd": 19.74,
+   "ytdText": "19.74%",
    "yr1": 19.25,
    "yr1Text": "19.25%",
    "yr3": 24.14,
@@ -187,7 +187,7 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-047371, report period 2026-09-30)"
  },
  "history": {
-  "totalRows": 2296,
+  "totalRows": 2298,
   "pageSize": 1000,
   "pageCount": 3,
   "pages": [
@@ -195,7 +195,7 @@
    "./history/002.json",
    "./history/003.json"
   ],
-  "asOf": "Dec 24 2026",
+  "asOf": "Dec 29 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

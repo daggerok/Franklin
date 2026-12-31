@@ -22,15 +22,15 @@
   "benchmark": "Bloomberg Municipal Bond Index"
  },
  "expenseRatio": {
-  "display": "0.35%",
-  "value": 0.35,
+  "display": "0.36%",
+  "value": 0.36,
   "gross": 0.36,
-  "net": 0.35
+  "net": 0.36
  },
  "nav": {
-  "display": "$8.26",
-  "value": 8.26,
-  "asOfDate": "2026-12-24"
+  "display": "$8.31",
+  "value": 8.31,
+  "asOfDate": "2026-12-29"
  },
  "marketPrice": {
   "display": "$8.28",
@@ -42,21 +42,21 @@
  "premiumDiscount": {
   "display": "0.24%",
   "value": 0.24,
-  "asOfDate": "2026-12-24",
+  "asOfDate": "2026-12-29",
   "source": "computed from market price / official NAV, same date",
-  "priceSource": "official product page closing Market Price"
+  "priceSource": "Yahoo Finance regular-session close of the NAV date"
  },
  "aum": {
-  "display": "$213.36 M",
-  "value": 213360000,
-  "asOfDate": "2026-12-27",
+  "display": "$226.79 M",
+  "value": 226790000,
+  "asOfDate": "2026-12-29",
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 4.31,
-  "dividendYieldText": "4.31%",
-  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 24 2026",
-  "dividendYieldAsOfDate": "2026-12-24",
+  "dividendYield": 4.29,
+  "dividendYieldText": "4.29%",
+  "dividendYieldKind": "Distribution Rate at NAV published on the official Franklin fund page as of Dec 29 2026",
+  "dividendYieldAsOfDate": "2026-12-29",
   "secYield": 4.04,
   "secYieldText": "4.04%",
   "secYieldKind": "SEC Yield (30 Day) published on the official product page as of Nov 30 2026"
@@ -66,9 +66,9 @@
   "performanceAsOf": "2026-11-30",
   "monthEnd": {
    "asOfDate": "Nov 30 2026",
-   "ytdAsOf": null,
-   "ytd": null,
-   "ytdText": "—",
+   "ytdAsOf": "Dec 29 2026",
+   "ytd": -1.38,
+   "ytdText": "-1.38%",
    "yr1": 0.26,
    "yr1Text": "0.26%",
    "yr3": 2.98,
@@ -191,13 +191,13 @@
   "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-041662, report period 2026-08-31)"
  },
  "history": {
-  "totalRows": 283,
+  "totalRows": 285,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 24 2026",
+  "asOf": "Dec 29 2026",
   "source": "Yahoo Finance public chart API"
  }
 }

@@ -11,10 +11,10 @@
   "site": "https://www.franklintempleton.com",
   "catalog": "https://www.franklintempleton.com/investments/options/exchange-traded-funds",
   "fundPage": "https://www.franklintempleton.com/investments/options/exchange-traded-funds/products/39499/SINGLCLASS/putnam-emerging-markets-ex-china-etf/PEMX",
-  "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-038479, report period 2026-07-31)",
+  "holdingsSource": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-052174, report period 2026-10-30)",
   "historySource": "Yahoo Finance public chart API",
   "yahooChart": "https://query1.finance.yahoo.com/v8/finance/chart/PEMX?period1=0&period2=..&interval=1d&events=div%7Csplit&includeAdjustedClose=true",
-  "nportDoc": "SEC EDGAR N-PORT-P 2026-07-31"
+  "nportDoc": "SEC EDGAR N-PORT-P 2026-10-30"
  },
  "identifiers": {
   "cusip": "746729847",
@@ -40,8 +40,8 @@
  },
  "closePriceAsOfDate": "Dec 24 2026",
  "premiumDiscount": {
-  "display": "0.68%",
-  "value": 0.68,
+  "display": "0.69%",
+  "value": 0.69,
   "asOfDate": "2026-12-24",
   "source": "computed from market price / official NAV, same date",
   "priceSource": "official product page closing Market Price"
@@ -53,8 +53,8 @@
   "source": "official product page Total Net Assets"
  },
  "yields": {
-  "dividendYield": 6.63,
-  "dividendYieldText": "6.63%",
+  "dividendYield": 6.65,
+  "dividendYieldText": "6.65%",
   "dividendYieldKind": "indicated yield computed by the updater: regular distributions of a year / last close (special and old distributions left out)",
   "dividendYieldAsOfDate": null,
   "secYield": null,
@@ -125,24 +125,24 @@
   "exDate": "Dec 19 2025"
  },
  "holdings": {
-  "totalRows": 48,
+  "totalRows": 53,
   "pageSize": 250,
   "pageCount": 1,
   "pages": [
    "./holdings/001.json"
   ],
-  "asOfDate": "2026-07-31",
-  "asOf": "Jul 31 2026",
-  "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-038479, report period 2026-07-31)"
+  "asOfDate": "2026-10-30",
+  "asOf": "Oct 30 2026",
+  "source": "SEC EDGAR Form N-PORT-P (accession 0000940400-26-052174, report period 2026-10-30)"
  },
  "history": {
-  "totalRows": 897,
+  "totalRows": 899,
   "pageSize": 1000,
   "pageCount": 1,
   "pages": [
    "./history/001.json"
   ],
-  "asOf": "Dec 24 2026",
+  "asOf": "Dec 29 2026",
   "source": "Yahoo Finance public chart API"
  }
 }
